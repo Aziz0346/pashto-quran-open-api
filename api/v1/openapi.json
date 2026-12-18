@@ -1,0 +1,144 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Pashto Quran Open API",
+    "version": "1.0.0",
+    "description": "Free, open-source Pashto Quran translation API: ayah-by-ayah Pashto audio with Arabic text and Pashto, English, Dari and Urdu translations. Hosted on Cloudflare R2. No API key, no account.",
+    "license": {
+      "name": "MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://api.pushtodictionary.com"
+    }
+  ],
+  "paths": {
+    "/v1/index.json": {
+      "get": {
+        "summary": "API index",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v1/surahs.json": {
+      "get": {
+        "summary": "List all 114 surahs",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v1/surahs/{surah}.json": {
+      "get": {
+        "summary": "Surah with all ayahs",
+        "parameters": [
+          {
+            "name": "surah",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 114
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v1/ayahs/{surah}/{ayah}.json": {
+      "get": {
+        "summary": "Single ayah",
+        "parameters": [
+          {
+            "name": "surah",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 114
+            }
+          },
+          {
+            "name": "ayah",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v1/juz/{juz}.json": {
+      "get": {
+        "summary": "Juz ayah list",
+        "parameters": [
+          {
+            "name": "juz",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 30
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/audio/{surah}/{file}.mp3": {
+      "get": {
+        "summary": "Pashto audio MP3, zero-padded e.g. /audio/112/112001.mp3",
+        "parameters": [
+          {
+            "name": "surah",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "file",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "MP3",
+            "content": {
+              "audio/mpeg": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Pashto Quran Open API",
+  "version": "1.0.0",
+  "base_url": "https://api.pushtodictionary.com",
+  "description": "Free, open-source Pashto Quran translation API: ayah-by-ayah Pashto audio with Arabic text and Pashto, English, Dari and Urdu translations. Hosted on Cloudflare R2. No API key, no account.",
+  "license": "MIT for API code and documentation; dataset free to use in any application, commercial or non-commercial, with attribution to Pushto Dictionary (https://pushtodictionary.com). Translation texts are credited to their respective translators.",
+  "attribution": "Pushto Dictionary — pushtodictionary.com",
+  "counts": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "audio_files": 6236,
+    "audio_bytes": 302302864,
+    "audio_duration_seconds": 75575.7
+  },
+  "audio": {
+    "language": "Pashto",
+    "format": "mp3",
+    "bitrate_kbps": 32,
+    "sample_rate_hz": 16000,
+    "channels": 2,
+    "url_template": "https://api.pushtodictionary.com/audio/{surah:03d}/{surah:03d}{ayah:03d}.mp3",
+    "example": "https://api.pushtodictionary.com/audio/112/112001.mp3"
+  },
+  "endpoints": {
+    "index": "https://api.pushtodictionary.com/v1/index.json",
+    "surahs": "https://api.pushtodictionary.com/v1/surahs.json",
+    "surah": "https://api.pushtodictionary.com/v1/surahs/{surah}.json",
+    "ayah": "https://api.pushtodictionary.com/v1/ayahs/{surah}/{ayah}.json",
+    "juz": "https://api.pushtodictionary.com/v1/juz/{juz}.json",
+    "openapi": "https://api.pushtodictionary.com/v1/openapi.json",
+    "full_metadata_json": "https://api.pushtodictionary.com/v1/metadata.json",
+    "full_metadata_csv": "https://api.pushtodictionary.com/v1/metadata.csv",
+    "sqlite_database": "https://api.pushtodictionary.com/v1/pashto_quran.db",
+    "docs": "https://api.pushtodictionary.com/",
+    "license": "https://api.pushtodictionary.com/v1/LICENSE.md",
+    "combined_playlist": "https://api.pushtodictionary.com/v1/combined/{surah}.json",
+    "recitations": "https://api.pushtodictionary.com/v1/recitations.json",
+    "player_demo": "https://api.pushtodictionary.com/v1/player.html",
+    "player_guide": "https://api.pushtodictionary.com/v1/PLAYER.md",
+    "offline_packs": "https://api.pushtodictionary.com/v1/downloads.json",
+    "offline_guide": "https://api.pushtodictionary.com/v1/OFFLINE.md",
+    "highlighting_guide": "https://api.pushtodictionary.com/v1/HIGHLIGHTING.md"
+  },
+  "translators": {
+    "pashto": [
+      "Qiyamuddin Kashaf",
+      "Abdul Wali",
+      "Zakaria Abulsalam",
+      "Pashto Sarfaraz"
+    ],
+    "english": [
+      "Saheeh International",
+      "Mustafa Khattab",
+      "Abdel Haleem"
+    ],
+    "dari": "Naser Makarem Shirazi",
+    "urdu": "Fatah Muhammad Jalandhari"
+  },
+  "audio_narrator": "Not credited in source material",
+  "playback": {
+    "unit": "one MP3 per ayah",
+    "start_at_ayah": "Queue the surah items and start at index ayah_number-1 (Pashto only) or (ayah_number-1)*2 (Arabic+Pashto combined). See /v1/PLAYER.md"
+  }
+}

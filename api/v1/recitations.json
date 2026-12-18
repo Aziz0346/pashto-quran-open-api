@@ -1,0 +1,64 @@
+{
+  "description": "Arabic recitation (qari) ayah-by-ayah audio templates that combine with the Pashto translation audio. Replace {surah:03d} and {ayah:03d} with zero-padded numbers, e.g. 112001.mp3 for 112:1. Source: everyayah.com.",
+  "url_template_note": "https://everyayah.com/data/{folder}/{surah:03d}{ayah:03d}.mp3",
+  "pashto_translation_template": "https://api.pushtodictionary.com/audio/{surah:03d}/{surah:03d}{ayah:03d}.mp3",
+  "combined_playlist_endpoint": "https://api.pushtodictionary.com/v1/combined/{surah}.json",
+  "recitations": [
+    {
+      "id": "alafasy",
+      "name": "Mishary Rashid Alafasy",
+      "bitrate_kbps": 128,
+      "folder": "Alafasy_128kbps",
+      "url_template": "https://everyayah.com/data/Alafasy_128kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "husary",
+      "name": "Mahmoud Khalil Al-Husary",
+      "bitrate_kbps": 128,
+      "folder": "Husary_128kbps",
+      "url_template": "https://everyayah.com/data/Husary_128kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "abdul-basit",
+      "name": "Abdul Basit Abdul Samad (Murattal)",
+      "bitrate_kbps": 192,
+      "folder": "Abdul_Basit_Murattal_192kbps",
+      "url_template": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "minshawi",
+      "name": "Mohamed Siddiq El-Minshawi (Murattal)",
+      "bitrate_kbps": 128,
+      "folder": "Minshawy_Murattal_128kbps",
+      "url_template": "https://everyayah.com/data/Minshawy_Murattal_128kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "maher-al-muaiqly",
+      "name": "Maher Al-Muaiqly",
+      "bitrate_kbps": 128,
+      "folder": "MaherAlMuaiqly128kbps",
+      "url_template": "https://everyayah.com/data/MaherAlMuaiqly128kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "saud-ash-shuraym",
+      "name": "Saud Ash-Shuraym",
+      "bitrate_kbps": 128,
+      "folder": "Saood_ash-Shuraym_128kbps",
+      "url_template": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "ahmed-al-ajamy",
+      "name": "Ahmed ibn Ali Al-Ajamy",
+      "bitrate_kbps": 128,
+      "folder": "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net",
+      "url_template": "https://everyayah.com/data/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net/{surah:03d}{ayah:03d}.mp3"
+    },
+    {
+      "id": "hudhaify",
+      "name": "Ali Al-Hudhaify",
+      "bitrate_kbps": 128,
+      "folder": "Hudhaify_128kbps",
+      "url_template": "https://everyayah.com/data/Hudhaify_128kbps/{surah:03d}{ayah:03d}.mp3"
+    }
+  ]
+}

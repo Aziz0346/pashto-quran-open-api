@@ -1,0 +1,115 @@
+surah_number,surah_slug,surah_name_en,surah_name_ar,surah_meaning_en,surah_ayah_count,revelation_type,juz_start,juz_end,mushaf_page_start,mushaf_page_end,audio_bytes,audio_duration_seconds,api_url
+1,al-fatihah,Al-Fatihah,الفاتحة,The Opening,7,Meccan,1,1,1,1,129024,32.3,https://api.pushtodictionary.com/v1/surahs/1.json
+2,al-baqarah,Al-Baqarah,البقرة,The Cow,286,Medinan,1,3,2,49,23868240,5967.1,https://api.pushtodictionary.com/v1/surahs/2.json
+3,ali-imran,Ali 'Imran,آل عمران,Family of Imran,200,Medinan,3,4,50,76,14376240,3594.1,https://api.pushtodictionary.com/v1/surahs/3.json
+4,an-nisa,An-Nisa,النساء,The Women,176,Medinan,4,6,77,106,14097280,3524.3,https://api.pushtodictionary.com/v1/surahs/4.json
+5,al-maidah,Al-Ma'idah,المائدة,The Table Spread,120,Medinan,6,7,106,127,10275840,2569.0,https://api.pushtodictionary.com/v1/surahs/5.json
+6,al-anam,Al-An'am,الأنعام,The Cattle,165,Meccan,7,8,128,150,12077568,3019.4,https://api.pushtodictionary.com/v1/surahs/6.json
+7,al-araf,Al-A'raf,الأعراف,The Heights,206,Meccan,8,9,151,176,13451904,3363.0,https://api.pushtodictionary.com/v1/surahs/7.json
+8,al-anfal,Al-Anfal,الأنفال,The Spoils of War,75,Medinan,9,10,177,186,5070528,1267.6,https://api.pushtodictionary.com/v1/surahs/8.json
+9,at-tawbah,At-Tawbah,التوبة,The Repentance,129,Medinan,10,11,187,207,10342800,2585.7,https://api.pushtodictionary.com/v1/surahs/9.json
+10,yunus,Yunus,يونس,Jonah,109,Meccan,11,11,208,221,7253232,1813.3,https://api.pushtodictionary.com/v1/surahs/10.json
+11,hud,Hud,هود,Hud,123,Meccan,11,12,221,235,7837168,1959.3,https://api.pushtodictionary.com/v1/surahs/11.json
+12,yusuf,Yusuf,يوسف,Joseph,111,Meccan,12,13,235,248,6768864,1692.2,https://api.pushtodictionary.com/v1/surahs/12.json
+13,ar-rad,Ar-Ra'd,الرعد,The Thunder,43,Medinan,13,13,249,255,3624192,906.0,https://api.pushtodictionary.com/v1/surahs/13.json
+14,ibrahim,Ibrahim,إبراهيم,Abraham,52,Meccan,13,13,255,261,3296592,824.1,https://api.pushtodictionary.com/v1/surahs/14.json
+15,al-hijr,Al-Hijr,الحجر,The Rocky Tract,99,Meccan,14,14,262,267,2708784,677.2,https://api.pushtodictionary.com/v1/surahs/15.json
+16,an-nahl,An-Nahl,النحل,The Bee,128,Meccan,14,14,267,281,7286224,1821.6,https://api.pushtodictionary.com/v1/surahs/16.json
+17,al-isra,Al-Isra,الإسراء,The Night Journey,111,Meccan,15,15,282,293,5663520,1415.9,https://api.pushtodictionary.com/v1/surahs/17.json
+18,al-kahf,Al-Kahf,الكهف,The Cave,110,Meccan,15,16,293,304,5872896,1468.2,https://api.pushtodictionary.com/v1/surahs/18.json
+19,maryam,Maryam,مريم,Mary,98,Meccan,16,16,305,312,3489408,872.4,https://api.pushtodictionary.com/v1/surahs/19.json
+20,ta-ha,Ta-Ha,طه,Ta-Ha,135,Meccan,16,16,312,321,5009760,1252.4,https://api.pushtodictionary.com/v1/surahs/20.json
+21,al-anbiya,Al-Anbiya,الأنبياء,The Prophets,112,Meccan,17,17,322,331,4530096,1132.5,https://api.pushtodictionary.com/v1/surahs/21.json
+22,al-hajj,Al-Hajj,الحج,The Pilgrimage,78,Medinan,17,17,332,341,4678128,1169.5,https://api.pushtodictionary.com/v1/surahs/22.json
+23,al-muminun,Al-Mu'minun,المؤمنون,The Believers,118,Meccan,18,18,342,349,4028112,1007.0,https://api.pushtodictionary.com/v1/surahs/23.json
+24,an-nur,An-Nur,النور,The Light,64,Medinan,18,18,350,359,4863024,1215.8,https://api.pushtodictionary.com/v1/surahs/24.json
+25,al-furqan,Al-Furqan,الفرقان,The Criterion,77,Meccan,18,19,359,366,3591792,897.9,https://api.pushtodictionary.com/v1/surahs/25.json
+26,ash-shuara,Ash-Shu'ara,الشعراء,The Poets,227,Meccan,19,19,367,376,5081856,1270.5,https://api.pushtodictionary.com/v1/surahs/26.json
+27,an-naml,An-Naml,النمل,The Ant,93,Meccan,19,20,377,385,4317120,1079.3,https://api.pushtodictionary.com/v1/surahs/27.json
+28,al-qasas,Al-Qasas,القصص,The Stories,88,Meccan,20,20,385,396,5150016,1287.5,https://api.pushtodictionary.com/v1/surahs/28.json
+29,al-ankabut,Al-Ankabut,العنكبوت,The Spider,69,Meccan,20,21,396,404,3595968,899.0,https://api.pushtodictionary.com/v1/surahs/29.json
+30,ar-rum,Ar-Rum,الروم,The Romans,60,Meccan,21,21,404,410,2918976,729.7,https://api.pushtodictionary.com/v1/surahs/30.json
+31,luqman,Luqman,لقمان,Luqman,34,Meccan,21,21,411,414,1952640,488.2,https://api.pushtodictionary.com/v1/surahs/31.json
+32,as-sajdah,As-Sajdah,السجدة,The Prostration,30,Meccan,21,21,415,417,1434240,358.6,https://api.pushtodictionary.com/v1/surahs/32.json
+33,al-ahzab,Al-Ahzab,الأحزاب,The Combined Forces,73,Medinan,21,22,418,427,4687328,1171.8,https://api.pushtodictionary.com/v1/surahs/33.json
+34,saba,Saba,سبإ,Sheba,54,Meccan,22,22,428,434,3194928,798.7,https://api.pushtodictionary.com/v1/surahs/34.json
+35,fatir,Fatir,فاطر,Originator,45,Meccan,22,22,434,440,2997504,749.4,https://api.pushtodictionary.com/v1/surahs/35.json
+36,ya-sin,Ya-Sin,يس,Ya-Sin,83,Meccan,22,23,440,445,2772704,693.2,https://api.pushtodictionary.com/v1/surahs/36.json
+37,as-saffat,As-Saffat,الصافات,Those Who Set The Ranks,182,Meccan,23,23,446,452,3744704,936.2,https://api.pushtodictionary.com/v1/surahs/37.json
+38,sad,Sad,ص,Sad,88,Meccan,23,23,453,458,2979344,744.8,https://api.pushtodictionary.com/v1/surahs/38.json
+39,az-zumar,Az-Zumar,الزمر,The Troops,75,Meccan,23,24,458,467,4432320,1108.1,https://api.pushtodictionary.com/v1/surahs/39.json
+40,ghafir,Ghafir,غافر,The Forgiver,85,Meccan,24,24,467,476,4532944,1133.2,https://api.pushtodictionary.com/v1/surahs/40.json
+41,fussilat,Fussilat,فصلت,Explained in Detail,54,Meccan,24,25,477,482,3044880,761.2,https://api.pushtodictionary.com/v1/surahs/41.json
+42,ash-shura,Ash-Shura,الشورى,Consultation,53,Meccan,25,25,483,489,3234096,808.5,https://api.pushtodictionary.com/v1/surahs/42.json
+43,az-zukhruf,Az-Zukhruf,الزخرف,Gold Adornments,89,Meccan,25,25,489,495,3413360,853.3,https://api.pushtodictionary.com/v1/surahs/43.json
+44,ad-dukhan,Ad-Dukhan,الدخان,The Smoke,59,Meccan,25,25,496,498,1357408,339.4,https://api.pushtodictionary.com/v1/surahs/44.json
+45,al-jathiyah,Al-Jathiyah,الجاثية,The Crouching,37,Meccan,25,25,499,502,1877616,469.4,https://api.pushtodictionary.com/v1/surahs/45.json
+46,al-ahqaf,Al-Ahqaf,الأحقاف,The Wind-Curved Sandhills,35,Meccan,26,26,502,506,2489184,622.3,https://api.pushtodictionary.com/v1/surahs/46.json
+47,muhammad,Muhammad,محمد,Muhammad,38,Medinan,26,26,507,510,2220048,555.0,https://api.pushtodictionary.com/v1/surahs/47.json
+48,al-fath,Al-Fath,الفتح,The Victory,29,Medinan,26,26,511,515,2095200,523.8,https://api.pushtodictionary.com/v1/surahs/48.json
+49,al-hujurat,Al-Hujurat,الحجرات,The Rooms,18,Medinan,26,26,515,517,1152112,288.0,https://api.pushtodictionary.com/v1/surahs/49.json
+50,qaf,Qaf,ق,Qaf,45,Meccan,26,26,518,520,1491408,372.9,https://api.pushtodictionary.com/v1/surahs/50.json
+51,adh-dhariyat,Adh-Dhariyat,الذاريات,The Winnowing Winds,60,Meccan,26,27,520,523,1516320,379.1,https://api.pushtodictionary.com/v1/surahs/51.json
+52,at-tur,At-Tur,الطور,The Mount,49,Meccan,27,27,523,525,1311696,327.9,https://api.pushtodictionary.com/v1/surahs/52.json
+53,an-najm,An-Najm,النجم,The Star,62,Meccan,27,27,526,528,1428048,357.0,https://api.pushtodictionary.com/v1/surahs/53.json
+54,al-qamar,Al-Qamar,القمر,The Moon,55,Meccan,27,27,528,531,1599984,400.0,https://api.pushtodictionary.com/v1/surahs/54.json
+55,ar-rahman,Ar-Rahman,الرحمن,The Most Merciful,78,Medinan,27,27,531,534,1703520,425.9,https://api.pushtodictionary.com/v1/surahs/55.json
+56,al-waqiah,Al-Waqi'ah,الواقعة,The Inevitable,96,Meccan,27,27,534,537,1640144,410.0,https://api.pushtodictionary.com/v1/surahs/56.json
+57,al-hadid,Al-Hadid,الحديد,The Iron,29,Medinan,27,27,537,541,2215872,554.0,https://api.pushtodictionary.com/v1/surahs/57.json
+58,al-mujadila,Al-Mujadila,المجادلة,The Pleading Woman,22,Medinan,28,28,542,545,1651104,412.8,https://api.pushtodictionary.com/v1/surahs/58.json
+59,al-hashr,Al-Hashr,الحشر,The Exile,24,Medinan,28,28,545,548,1688976,422.2,https://api.pushtodictionary.com/v1/surahs/59.json
+60,al-mumtahanah,Al-Mumtahanah,الممتحنة,She That Is To Be Examined,13,Medinan,28,28,549,551,1369296,342.3,https://api.pushtodictionary.com/v1/surahs/60.json
+61,as-saff,As-Saff,الصف,The Ranks,14,Medinan,28,28,551,552,794304,198.6,https://api.pushtodictionary.com/v1/surahs/61.json
+62,al-jumuah,Al-Jumu'ah,الجمعة,Friday,11,Medinan,28,28,553,554,618768,154.7,https://api.pushtodictionary.com/v1/surahs/62.json
+63,al-munafiqun,Al-Munafiqun,المنافقون,The Hypocrites,11,Medinan,28,28,554,555,689328,172.3,https://api.pushtodictionary.com/v1/surahs/63.json
+64,at-taghabun,At-Taghabun,التغابن,Mutual Disillusion,18,Medinan,28,28,556,557,1047312,261.8,https://api.pushtodictionary.com/v1/surahs/64.json
+65,at-talaq,At-Talaq,الطلاق,Divorce,12,Medinan,28,28,558,559,1089792,272.4,https://api.pushtodictionary.com/v1/surahs/65.json
+66,at-tahrim,At-Tahrim,التحريم,Prohibition,12,Medinan,28,28,560,561,971568,242.9,https://api.pushtodictionary.com/v1/surahs/66.json
+67,al-mulk,Al-Mulk,الملك,The Sovereignty,30,Meccan,29,29,562,564,1234512,308.6,https://api.pushtodictionary.com/v1/surahs/67.json
+68,al-qalam,Al-Qalam,القلم,The Pen,52,Meccan,29,29,564,566,1270080,317.5,https://api.pushtodictionary.com/v1/surahs/68.json
+69,al-haqqah,Al-Haqqah,الحاقة,The Reality,52,Meccan,29,29,566,568,1002096,250.5,https://api.pushtodictionary.com/v1/surahs/69.json
+70,al-maarij,Al-Ma'arij,المعارج,The Ascending Stairways,44,Meccan,29,29,568,570,876928,219.2,https://api.pushtodictionary.com/v1/surahs/70.json
+71,nuh,Nuh,نوح,Noah,28,Meccan,29,29,570,571,794880,198.7,https://api.pushtodictionary.com/v1/surahs/71.json
+72,al-jinn,Al-Jinn,الجن,The Jinn,28,Meccan,29,29,572,573,1066176,266.5,https://api.pushtodictionary.com/v1/surahs/72.json
+73,al-muzzammil,Al-Muzzammil,المزمل,The Enshrouded One,20,Meccan,29,29,574,575,773856,193.5,https://api.pushtodictionary.com/v1/surahs/73.json
+74,al-muddathir,Al-Muddathir,المدثر,The Cloaked One,56,Meccan,29,29,575,577,964208,241.1,https://api.pushtodictionary.com/v1/surahs/74.json
+75,al-qiyamah,Al-Qiyamah,القيامة,The Resurrection,40,Meccan,29,29,577,578,713664,178.4,https://api.pushtodictionary.com/v1/surahs/75.json
+76,al-insan,Al-Insan,الإنسان,Man,31,Medinan,29,29,578,580,991584,247.9,https://api.pushtodictionary.com/v1/surahs/76.json
+77,al-mursalat,Al-Mursalat,المرسلات,The Emissaries,50,Meccan,29,29,580,581,784784,196.2,https://api.pushtodictionary.com/v1/surahs/77.json
+78,an-naba,An-Naba,النبأ,The Tidings,40,Meccan,30,30,582,583,771264,192.8,https://api.pushtodictionary.com/v1/surahs/78.json
+79,an-naziat,An-Nazi'at,النازعات,Those Who Drag Forth,46,Meccan,30,30,583,584,789696,197.4,https://api.pushtodictionary.com/v1/surahs/79.json
+80,abasa,Abasa,عبس,He Frowned,42,Meccan,30,30,585,586,551808,138.0,https://api.pushtodictionary.com/v1/surahs/80.json
+81,at-takwir,At-Takwir,التكوير,The Overthrowing,29,Meccan,30,30,586,586,437616,109.4,https://api.pushtodictionary.com/v1/surahs/81.json
+82,al-infitar,Al-Infitar,الانفطار,The Cleaving,19,Meccan,30,30,587,587,334800,83.7,https://api.pushtodictionary.com/v1/surahs/82.json
+83,al-mutaffifin,Al-Mutaffifin,المطففين,Defrauding,36,Meccan,30,30,587,589,673472,168.4,https://api.pushtodictionary.com/v1/surahs/83.json
+84,al-inshiqaq,Al-Inshiqaq,الانشقاق,The Splitting Open,25,Meccan,30,30,589,590,479376,119.8,https://api.pushtodictionary.com/v1/surahs/84.json
+85,al-buruj,Al-Buruj,البروج,The Mansions of the Stars,22,Meccan,30,30,590,590,480672,120.2,https://api.pushtodictionary.com/v1/surahs/85.json
+86,at-tariq,At-Tariq,الطارق,The Nightcomer,17,Meccan,30,30,591,591,268848,67.2,https://api.pushtodictionary.com/v1/surahs/86.json
+87,al-ala,Al-A'la,الأعلى,The Most High,19,Meccan,30,30,591,592,306576,76.6,https://api.pushtodictionary.com/v1/surahs/87.json
+88,al-ghashiyah,Al-Ghashiyah,الغاشية,The Overwhelming,26,Meccan,30,30,592,593,357264,89.3,https://api.pushtodictionary.com/v1/surahs/88.json
+89,al-fajr,Al-Fajr,الفجر,The Dawn,30,Meccan,30,30,593,594,620352,155.1,https://api.pushtodictionary.com/v1/surahs/89.json
+90,al-balad,Al-Balad,البلد,The City,20,Meccan,30,30,594,595,338496,84.6,https://api.pushtodictionary.com/v1/surahs/90.json
+91,ash-shams,Ash-Shams,الشمس,The Sun,15,Meccan,30,30,595,595,337968,84.5,https://api.pushtodictionary.com/v1/surahs/91.json
+92,al-layl,Al-Layl,الليل,The Night,21,Meccan,30,30,595,596,347040,86.8,https://api.pushtodictionary.com/v1/surahs/92.json
+93,ad-duha,Ad-Duha,الضحى,The Morning Hours,11,Meccan,30,30,596,596,179280,44.8,https://api.pushtodictionary.com/v1/surahs/93.json
+94,ash-sharh,Ash-Sharh,الشرح,The Relief,8,Meccan,30,30,596,597,116640,29.2,https://api.pushtodictionary.com/v1/surahs/94.json
+95,at-tin,At-Tin,التين,The Fig,8,Meccan,30,30,597,597,162576,40.6,https://api.pushtodictionary.com/v1/surahs/95.json
+96,al-alaq,Al-Alaq,العلق,The Clot,19,Meccan,30,30,597,598,338256,84.6,https://api.pushtodictionary.com/v1/surahs/96.json
+97,al-qadr,Al-Qadr,القدر,The Power,5,Meccan,30,30,598,598,94608,23.7,https://api.pushtodictionary.com/v1/surahs/97.json
+98,al-bayyinah,Al-Bayyinah,البينة,The Clear Proof,8,Medinan,30,30,598,599,356256,89.1,https://api.pushtodictionary.com/v1/surahs/98.json
+99,az-zalzalah,Az-Zalzalah,الزلزلة,The Earthquake,8,Medinan,30,30,599,599,172512,43.1,https://api.pushtodictionary.com/v1/surahs/99.json
+100,al-adiyat,Al-Adiyat,العاديات,The Chargers,11,Meccan,30,30,599,600,201312,50.3,https://api.pushtodictionary.com/v1/surahs/100.json
+101,al-qariah,Al-Qari'ah,القارعة,The Calamity,11,Meccan,30,30,600,600,162144,40.5,https://api.pushtodictionary.com/v1/surahs/101.json
+102,at-takathur,At-Takathur,التكاثر,Competition,8,Meccan,30,30,600,600,180288,45.1,https://api.pushtodictionary.com/v1/surahs/102.json
+103,al-asr,Al-Asr,العصر,Time,3,Meccan,30,30,601,601,55872,14.0,https://api.pushtodictionary.com/v1/surahs/103.json
+104,al-humazah,Al-Humazah,الهمزة,The Slanderer,9,Meccan,30,30,601,601,186480,46.6,https://api.pushtodictionary.com/v1/surahs/104.json
+105,al-fil,Al-Fil,الفيل,The Elephant,5,Meccan,30,30,601,601,81936,20.5,https://api.pushtodictionary.com/v1/surahs/105.json
+106,quraysh,Quraysh,قريش,Quraysh,4,Meccan,30,30,602,602,68976,17.2,https://api.pushtodictionary.com/v1/surahs/106.json
+107,al-maun,Al-Ma'un,الماعون,Small Kindnesses,7,Meccan,30,30,602,602,99504,24.9,https://api.pushtodictionary.com/v1/surahs/107.json
+108,al-kawthar,Al-Kawthar,الكوثر,Abundance,3,Meccan,30,30,602,602,69120,17.3,https://api.pushtodictionary.com/v1/surahs/108.json
+109,al-kafirun,Al-Kafirun,الكافرون,The Disbelievers,6,Meccan,30,30,603,603,96624,24.2,https://api.pushtodictionary.com/v1/surahs/109.json
+110,an-nasr,An-Nasr,النصر,Divine Support,3,Medinan,30,30,603,603,80352,20.1,https://api.pushtodictionary.com/v1/surahs/110.json
+111,al-masad,Al-Masad,المسد,The Palm Fibre,5,Meccan,30,30,603,603,100368,25.1,https://api.pushtodictionary.com/v1/surahs/111.json
+112,al-ikhlas,Al-Ikhlas,الإخلاص,Sincerity,4,Meccan,30,30,604,604,63216,15.8,https://api.pushtodictionary.com/v1/surahs/112.json
+113,al-falaq,Al-Falaq,الفلق,Daybreak,5,Meccan,30,30,604,604,86688,21.7,https://api.pushtodictionary.com/v1/surahs/113.json
+114,an-nas,An-Nas,الناس,Mankind,6,Meccan,30,30,604,604,86688,21.7,https://api.pushtodictionary.com/v1/surahs/114.json

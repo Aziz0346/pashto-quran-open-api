@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pashto Quran Open API — Ayah Player</title>
+<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:32px auto;padding:0 20px;line-height:1.6;color:#14201a}
+a{color:#0b6b3a}select,button{font-size:16px;padding:8px 12px;border-radius:8px;border:1px solid #b9cdc0}
+.ayah{padding:12px;border:1px solid #dbe7de;border-radius:12px;margin:10px 0;cursor:pointer}
+.ayah:hover{background:#f2f8f4}.ayah.playing{background:#e2f2e7;border-color:#0b6b3a}
+.ar{font-size:24px;direction:rtl;text-align:right}.ps{color:#33463a}.ref{font-weight:700;color:#0b6b3a}</style></head><body>
+<h1>Ayah-by-Ayah Player</h1>
+<p>Each MP3 is a <b>single ayah</b>. Click any ayah to start playback <b>from that ayah</b>, then it advances ayah by ayah.
+Choose Arabic recitation + Pashto translation, or Pashto only.</p>
+<p><label>Surah <select id="surah"></select></label>
+<label>Mode <select id="mode"><option value="both">Arabic qari + Pashto</option><option value="pashto">Pashto only</option><option value="arabic">Arabic only</option></select></label>
+<label>Qari <select id="qari"></select></label>
+<button id="stop">Stop</button></p>
+<p id="now"></p><div id="list"></div>
+<script>
+const BASE="https://api.pushtodictionary.com";
+let queue=[],pos=0,audio=new Audio(),ayahs=[];
+async function init(){
+  const s=await (await fetch(BASE+"/v1/surahs.json")).json();
+  surah.innerHTML=s.surahs.map(x=>`<option value="${x.surah_number}">${x.surah_number}. ${x.surah_name_en}</option>`).join("");
+  surah.value=112;
+  const r=await (await fetch(BASE+"/v1/recitations.json")).json();
+  qari.innerHTML=r.recitations.map(x=>`<option value="${x.folder}">${x.name}</option>`).join("");
+  load();
+}
+async function load(){
+  stopPlay();
+  const d=await (await fetch(`${BASE}/v1/surahs/${surah.value}.json`)).json();
+  ayahs=d.ayahs;
+  list.innerHTML=ayahs.map((a,i)=>`<div class="ayah" id="a${i}" onclick="playFrom(${i})">
+    <span class="ref">${a.ayah_ref}</span><div class="ar">${a.arabic_text}</div>
+    <div class="ps">${a.pashto.qiyamuddin_kashaf}</div></div>`).join("");
+}
+function buildQueue(startAyah){
+  queue=[];
+  for(let i=startAyah;i<ayahs.length;i++){
+    const a=ayahs[i],pad=n=>String(n).padStart(3,"0");
+    if(mode.value!=="pashto")queue.push({i,label:a.ayah_ref+" Arabic",
+      url:`https://everyayah.com/data/${qari.value}/${pad(a.surah_number)}${pad(a.ayah_number)}.mp3`});
+    if(mode.value!=="arabic")queue.push({i,label:a.ayah_ref+" Pashto",url:a.audio.url});
+  }
+}
+function playFrom(i){buildQueue(i);pos=0;next();}
+function next(){
+  document.querySelectorAll(".playing").forEach(e=>e.classList.remove("playing"));
+  if(pos>=queue.length){now.textContent="Finished.";return;}
+  const item=queue[pos++];
+  document.getElementById("a"+item.i).classList.add("playing");
+  document.getElementById("a"+item.i).scrollIntoView({behavior:"smooth",block:"center"});
+  now.textContent="Playing "+item.label;
+  audio.src=item.url;audio.play();
+}
+audio.onended=next;
+function stopPlay(){audio.pause();audio.removeAttribute("src");queue=[];now.textContent="";}
+stop.onclick=stopPlay;surah.onchange=load;mode.onchange=stopPlay;qari.onchange=stopPlay;
+init();
+</script></body></html>

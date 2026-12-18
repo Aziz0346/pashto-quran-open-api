@@ -1,0 +1,6 @@
+audio/
+downloads/
+*.db
+metadata.json
+metadata.csv
+__pycache__/
