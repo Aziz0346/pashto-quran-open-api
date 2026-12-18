@@ -1,0 +1,35 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 115,
+ "source_file": "115.Dua.mp3",
+ "is_dua": true,
+ "duration_seconds": 570.574,
+ "original": {
+  "bytes": 9133288,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "0d60ca3d8e287b7178fcd2631d9da1f2b0e93d0e69a19bc0b58c03d729fbb57d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/115-dua.mp3",
+   "bytes": 3423744,
+   "sha256": "fbb947307fe3ca0f04e31b709bb6eb5e21b9569d31e18f954032303f48124e00",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/115-dua.mp3",
+   "bytes": 2282688,
+   "sha256": "464ffd2593840e08cecc289502ce8b61e0905930d66309101c6939ef659b1e46",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_name_en": "Dua (supplication after completion)",
+ "surah_name_ar": "دعاء"
+}

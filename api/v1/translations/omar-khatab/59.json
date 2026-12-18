@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 59,
+ "source_file": "059.Al-Hashr.mp3",
+ "is_dua": false,
+ "duration_seconds": 960.739,
+ "original": {
+  "bytes": 15375927,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "72e31e5daee79f39d0a9f851067e795a02ec41c55b4e7af69afa8ad039ba2c80"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/059.mp3",
+   "bytes": 5764752,
+   "sha256": "98594e67d27df1f70b2fbdb84ad95d17e11693b400379619e306385cff8f542f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/059.mp3",
+   "bytes": 3843216,
+   "sha256": "c0a51fede0839ffe8bb9e0d094abf557cd51e8c419dfdd3bae95255cfaacaab6",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 59,
+ "surah_slug": "al-hashr",
+ "surah_name_en": "Al-Hashr",
+ "surah_name_ar": "الحشر",
+ "surah_meaning_en": "The Exile",
+ "ayah_count": 24,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

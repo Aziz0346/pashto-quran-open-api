@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 26,
+ "source_file": "026.Al-Shuara.mp3",
+ "is_dua": false,
+ "duration_seconds": 2895.368,
+ "original": {
+  "bytes": 46329984,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ad5d25d409a20fb528f1cf84a6cc702ddde06dbdcd4b8f7c7e77a79c6a3a3fe2"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/026.mp3",
+   "bytes": 17372448,
+   "sha256": "7b6609859945666933660ed0ad312798e06ac199f21f321a463bafd095015328",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/026.mp3",
+   "bytes": 11581776,
+   "sha256": "6c93609cf6bc1013edee1cdf12ec114372da54969d53746b0a8645c387688b85",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 26,
+ "surah_slug": "ash-shuara",
+ "surah_name_en": "Ash-Shu'ara",
+ "surah_name_ar": "الشعراء",
+ "surah_meaning_en": "The Poets",
+ "ayah_count": 227,
+ "revelation_type": "Meccan",
+ "juz_start": 19,
+ "juz_end": 19
+}

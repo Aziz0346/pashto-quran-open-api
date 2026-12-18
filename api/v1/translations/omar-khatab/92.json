@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 92,
+ "source_file": "092.Al-Lail.mp3",
+ "is_dua": false,
+ "duration_seconds": 219.828,
+ "original": {
+  "bytes": 3521351,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "7d7f705e331fa234b89ddbebfea0ec01b6677545a7528fb3521695d90d537af0"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/092.mp3",
+   "bytes": 1319328,
+   "sha256": "464dcc96b8d41cc0c47a886bac44cab3ae2f8cad29d3c2805627d051ea637cfd",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/092.mp3",
+   "bytes": 879696,
+   "sha256": "5c1d6739348630678a9684ee2727b8ff6f86eb358d67605f5aaf9deac2cd72c7",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 92,
+ "surah_slug": "al-layl",
+ "surah_name_en": "Al-Layl",
+ "surah_name_ar": "الليل",
+ "surah_meaning_en": "The Night",
+ "ayah_count": 21,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

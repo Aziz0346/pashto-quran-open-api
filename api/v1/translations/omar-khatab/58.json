@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 58,
+ "source_file": "058.Al-Mujadila.mp3",
+ "is_dua": false,
+ "duration_seconds": 981.925,
+ "original": {
+  "bytes": 15714892,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "1a27c0df5c7c1dbfae1b58c7478690ae7bc4769d554f2e352fbc1af0d40f3dc5"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/058.mp3",
+   "bytes": 5891904,
+   "sha256": "5f22018071ffc63148c4ebe66e2c26e40c10284b7e3d2db686bb7de180a60a16",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/058.mp3",
+   "bytes": 3928032,
+   "sha256": "f1a74904a5eecb671b6184be7f397c0056d00ce206831f997e2961e658749600",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 58,
+ "surah_slug": "al-mujadila",
+ "surah_name_en": "Al-Mujadila",
+ "surah_name_ar": "المجادلة",
+ "surah_meaning_en": "The Pleading Woman",
+ "ayah_count": 22,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

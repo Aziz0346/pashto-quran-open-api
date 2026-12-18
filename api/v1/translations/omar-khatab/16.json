@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 16,
+ "source_file": "016.An-Nahl.mp3",
+ "is_dua": false,
+ "duration_seconds": 4032.635,
+ "original": {
+  "bytes": 64526255,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8e204de2e0b95f50f893b2c0dad497f3d3409110a83962df934c08aef6c84f73"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/016.mp3",
+   "bytes": 24196176,
+   "sha256": "5ed67b688662093bf61675e0bb19e68030ee9a59fdc04dbb5169e50a4e9f4963",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/016.mp3",
+   "bytes": 16130880,
+   "sha256": "2290ecea05ff76ae098de6b374735e175dbdf2521b5d52f4efbdec5a628da895",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 16,
+ "surah_slug": "an-nahl",
+ "surah_name_en": "An-Nahl",
+ "surah_name_ar": "النحل",
+ "surah_meaning_en": "The Bee",
+ "ayah_count": 128,
+ "revelation_type": "Meccan",
+ "juz_start": 14,
+ "juz_end": 14
+}

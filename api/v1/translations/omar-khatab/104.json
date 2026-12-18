@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 104,
+ "source_file": "104.Al-Humaza.mp3",
+ "is_dua": false,
+ "duration_seconds": 117.585,
+ "original": {
+  "bytes": 1885458,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "2ef5b138bacd7305a1eaf6bc71513073d1070f55bdda373720e96aebee6b67c3"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/104.mp3",
+   "bytes": 705888,
+   "sha256": "182f6067a702fa79dfd979ff1968107b4dc3375f6e408161af36184f50531068",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/104.mp3",
+   "bytes": 470736,
+   "sha256": "2be5f2524955b705d7cc11087e3bc2a8cb6e78af902b497cc6b7773b1e87111b",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 104,
+ "surah_slug": "al-humazah",
+ "surah_name_en": "Al-Humazah",
+ "surah_name_ar": "الهمزة",
+ "surah_meaning_en": "The Slanderer",
+ "ayah_count": 9,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

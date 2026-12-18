@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 22,
+ "source_file": "022.Al-Hajj.mp3",
+ "is_dua": false,
+ "duration_seconds": 2654.78,
+ "original": {
+  "bytes": 42480580,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "76d1226905e69cff838c4392dc860b75d65166bc5622c1feccc541bc218098ba"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/022.mp3",
+   "bytes": 15928992,
+   "sha256": "457fbec0281295af6f08e4f27ea27700086e2f8ab759bbf98dccf05c30a1f6a6",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/022.mp3",
+   "bytes": 10619424,
+   "sha256": "fb683d01e857e807f8328b9bef64013dbc7663ef478b109a03e9ffa897b4b19c",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 22,
+ "surah_slug": "al-hajj",
+ "surah_name_en": "Al-Hajj",
+ "surah_name_ar": "الحج",
+ "surah_meaning_en": "The Pilgrimage",
+ "ayah_count": 78,
+ "revelation_type": "Medinan",
+ "juz_start": 17,
+ "juz_end": 17
+}

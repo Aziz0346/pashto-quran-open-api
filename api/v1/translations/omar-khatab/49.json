@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 49,
+ "source_file": "049.Al-Hujraat.mp3",
+ "is_dua": false,
+ "duration_seconds": 738.176,
+ "original": {
+  "bytes": 11814915,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8da1b084a3373cc250c2695afdfda33ccca30eaba7a3f6c2f99ae30f9d39e75e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/049.mp3",
+   "bytes": 4429440,
+   "sha256": "43f1088f5cef73310bc2c8654406e6fc9946c1acfd54fd02e23837f704171842",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/049.mp3",
+   "bytes": 2953008,
+   "sha256": "fc02b8143f569aff83211ea96045ea61748758e9001193855e692bf0a6af0b5d",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 49,
+ "surah_slug": "al-hujurat",
+ "surah_name_en": "Al-Hujurat",
+ "surah_name_ar": "الحجرات",
+ "surah_meaning_en": "The Rooms",
+ "ayah_count": 18,
+ "revelation_type": "Medinan",
+ "juz_start": 26,
+ "juz_end": 26
+}

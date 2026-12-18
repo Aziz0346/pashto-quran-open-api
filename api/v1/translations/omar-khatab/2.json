@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 2,
+ "source_file": "002.Al-Baqara.mp3",
+ "is_dua": false,
+ "duration_seconds": 13323.685,
+ "original": {
+  "bytes": 213183052,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "699f7aa8ec3d0dafea4fcdb17840060b1beda2d1387df2d6add771e857bc4bc3"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/002.mp3",
+   "bytes": 79942464,
+   "sha256": "8eb46f7256229a0fc4e617c4d7eabb95f25748d5b30ef805b5a26751713f1746",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/002.mp3",
+   "bytes": 53295120,
+   "sha256": "301d2801b1653e450f8bcda8981fe9f0ec9fc1dab4898c9d3b34769d0bb55a27",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 2,
+ "surah_slug": "al-baqarah",
+ "surah_name_en": "Al-Baqarah",
+ "surah_name_ar": "البقرة",
+ "surah_meaning_en": "The Cow",
+ "ayah_count": 286,
+ "revelation_type": "Medinan",
+ "juz_start": 1,
+ "juz_end": 3
+}

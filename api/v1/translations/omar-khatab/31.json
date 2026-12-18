@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 31,
+ "source_file": "031.Luqman.mp3",
+ "is_dua": false,
+ "duration_seconds": 1121.21,
+ "original": {
+  "bytes": 17943450,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "65c877400c021cba28659212b269e6bf2ee2c26e7f1571a308878de69f2681dc"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/031.mp3",
+   "bytes": 6727536,
+   "sha256": "40ef2677168d276f4f7219aefdbcbb71487fec7cfe1d85104dce51e9262ba2a7",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/031.mp3",
+   "bytes": 4485168,
+   "sha256": "2095a9c64e9dd0ffd3859032aeb4708daffcacd89780dd8e014508ac89654367",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 31,
+ "surah_slug": "luqman",
+ "surah_name_en": "Luqman",
+ "surah_name_ar": "لقمان",
+ "surah_meaning_en": "Luqman",
+ "ayah_count": 34,
+ "revelation_type": "Meccan",
+ "juz_start": 21,
+ "juz_end": 21
+}

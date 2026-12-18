@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 11,
+ "source_file": "011.Hud.mp3",
+ "is_dua": false,
+ "duration_seconds": 4276.357,
+ "original": {
+  "bytes": 68425814,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "fe0bccfbfb7c1331dbd3131849d9fd119fc4d99de287a248fbc8282a6a5865fe"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/011.mp3",
+   "bytes": 25658496,
+   "sha256": "5a6fba4995e9b53bbae95c0fc95e329dd61bdf1601dbd0064c773d1fb79d4ae9",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/011.mp3",
+   "bytes": 17105760,
+   "sha256": "260ae15e75a269b36c3283299232c30b7001c57701ba3811c6917163f9a563b1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 11,
+ "surah_slug": "hud",
+ "surah_name_en": "Hud",
+ "surah_name_ar": "هود",
+ "surah_meaning_en": "Hud",
+ "ayah_count": 123,
+ "revelation_type": "Meccan",
+ "juz_start": 11,
+ "juz_end": 12
+}

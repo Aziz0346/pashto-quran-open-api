@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 29,
+ "source_file": "029.Al-Ankaboot.mp3",
+ "is_dua": false,
+ "duration_seconds": 2077.918,
+ "original": {
+  "bytes": 33250787,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "c26a559f1e43c7ffa02e01ca524c9a58e48dba7a3d5223ec3a7dd0e73dd18733"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/029.mp3",
+   "bytes": 12467808,
+   "sha256": "4f877585dab034734eb4c93ede90098eacb975b3d9d8585e18f076dd22577d5d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/029.mp3",
+   "bytes": 8311968,
+   "sha256": "232303c914f77d21db08db61eb195624f627975b6e463b7c14b0c68a41cbca1a",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 29,
+ "surah_slug": "al-ankabut",
+ "surah_name_en": "Al-Ankabut",
+ "surah_name_ar": "العنكبوت",
+ "surah_meaning_en": "The Spider",
+ "ayah_count": 69,
+ "revelation_type": "Meccan",
+ "juz_start": 20,
+ "juz_end": 21
+}

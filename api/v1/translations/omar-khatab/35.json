@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 35,
+ "source_file": "035.Fatir.mp3",
+ "is_dua": false,
+ "duration_seconds": 1677.278,
+ "original": {
+  "bytes": 26840547,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "31a8e229bcbc2635246d5394721dff0f3cee52da31d3e142c2fdd0afa0f419e5"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/035.mp3",
+   "bytes": 10064016,
+   "sha256": "6d9ffdc5831f0a82d6342c61ee76989822ab1c7decf7a9c49a6be09b28e9b7dd",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/035.mp3",
+   "bytes": 6709392,
+   "sha256": "75b190528038b4eff591db9f369f9b4bc418d9d3e4d04c23f10663a4475b0f24",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 35,
+ "surah_slug": "fatir",
+ "surah_name_en": "Fatir",
+ "surah_name_ar": "فاطر",
+ "surah_meaning_en": "Originator",
+ "ayah_count": 45,
+ "revelation_type": "Meccan",
+ "juz_start": 22,
+ "juz_end": 22
+}

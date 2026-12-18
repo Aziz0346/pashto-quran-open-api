@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 46,
+ "source_file": "046.Al-Ahqaf.mp3",
+ "is_dua": false,
+ "duration_seconds": 1353.229,
+ "original": {
+  "bytes": 21655764,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "498f6a50c8589cf473cd33e06d67d0a3da164bfae1679c5e199aeb8d04d577ea"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/046.mp3",
+   "bytes": 8119728,
+   "sha256": "6973847f4f783deed1c9624ded05615e87f4a6d838055c85c56a1def0a529de3",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/046.mp3",
+   "bytes": 5413248,
+   "sha256": "e4acb476371b8d4436c8628b11a1e84745b95c1619e5f9779a3a5e31bc8c24f2",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 46,
+ "surah_slug": "al-ahqaf",
+ "surah_name_en": "Al-Ahqaf",
+ "surah_name_ar": "الأحقاف",
+ "surah_meaning_en": "The Wind-Curved Sandhills",
+ "ayah_count": 35,
+ "revelation_type": "Meccan",
+ "juz_start": 26,
+ "juz_end": 26
+}

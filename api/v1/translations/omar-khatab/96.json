@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 96,
+ "source_file": "096.Al-Alaq.mp3",
+ "is_dua": false,
+ "duration_seconds": 209.771,
+ "original": {
+  "bytes": 3360436,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "d8cbac0f0b50590a74b06d1108efa2ae91be58bcdd126ca27de522d64101b2de"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/096.mp3",
+   "bytes": 1258992,
+   "sha256": "e244eb2c69c5b978e0cb226bef6935f04006b0cd64bdf8a5de5b19b7dab8239f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/096.mp3",
+   "bytes": 839376,
+   "sha256": "13e1115fa95890523173401509fdc61418220f86fd6c18842d85f2667417f0b7",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 96,
+ "surah_slug": "al-alaq",
+ "surah_name_en": "Al-Alaq",
+ "surah_name_ar": "العلق",
+ "surah_meaning_en": "The Clot",
+ "ayah_count": 19,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

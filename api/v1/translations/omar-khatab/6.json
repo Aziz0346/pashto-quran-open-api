@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 6,
+ "source_file": "006.Al-Anaam.mp3",
+ "is_dua": false,
+ "duration_seconds": 6465.654,
+ "original": {
+  "bytes": 103454555,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "5641e35cda1716774b2832dcaae97b7ed204717d7b28da73b8da37a07570bb6d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/006.mp3",
+   "bytes": 38794176,
+   "sha256": "764851c52f035fee2501113d653b4effa4953719c078da0d738c3a5024adee94",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/006.mp3",
+   "bytes": 25862976,
+   "sha256": "9df67e830989b24628115c28642a48179e0d40e125c13174dd1882bcea4b1215",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 6,
+ "surah_slug": "al-anam",
+ "surah_name_en": "Al-An'am",
+ "surah_name_ar": "الأنعام",
+ "surah_meaning_en": "The Cattle",
+ "ayah_count": 165,
+ "revelation_type": "Meccan",
+ "juz_start": 7,
+ "juz_end": 8
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 66,
+ "source_file": "066.At-Tahrim.mp3",
+ "is_dua": false,
+ "duration_seconds": 566.082,
+ "original": {
+  "bytes": 9061400,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "692d2b3663847d5b415fbc13ebba9e57752f6c9e3694b3db5180a3f53edf3530"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/066.mp3",
+   "bytes": 3396816,
+   "sha256": "20dc9ca5731f8d7ce05ed2e2c753d1d50dcdfecbfcbc4ac27bc95efc06e86fe5",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/066.mp3",
+   "bytes": 2264688,
+   "sha256": "11c213b7749d545cd7bd68cb0bf4278b690ebf8ca628cecb05353b0c6fb8e397",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 66,
+ "surah_slug": "at-tahrim",
+ "surah_name_en": "At-Tahrim",
+ "surah_name_ar": "التحريم",
+ "surah_meaning_en": "Prohibition",
+ "ayah_count": 12,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

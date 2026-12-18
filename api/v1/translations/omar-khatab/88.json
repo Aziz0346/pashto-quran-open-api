@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 88,
+ "source_file": "088.Al-Ghashiya.mp3",
+ "is_dua": false,
+ "duration_seconds": 234.3,
+ "original": {
+  "bytes": 3752900,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "3065d4e0346f1f8c084d30ff641a9e1ef1f897cc00d418c205b7c3f1da232a8e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/088.mp3",
+   "bytes": 1406160,
+   "sha256": "10c5b779bb0a55346f2b89e52009cd5c66bb34a38c51ecf5df5579b75d5f305e",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/088.mp3",
+   "bytes": 937584,
+   "sha256": "f0c8fd6fa13f9095e40dada92a6665e39761efa90bf2aafc557f072c52f89d0c",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 88,
+ "surah_slug": "al-ghashiyah",
+ "surah_name_en": "Al-Ghashiyah",
+ "surah_name_ar": "الغاشية",
+ "surah_meaning_en": "The Overwhelming",
+ "ayah_count": 26,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

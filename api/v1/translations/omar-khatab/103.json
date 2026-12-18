@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 103,
+ "source_file": "103.Al-Asr.mp3",
+ "is_dua": false,
+ "duration_seconds": 60.978,
+ "original": {
+  "bytes": 979741,
+  "bitrate_kbps": 129,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "920a087df7e83a853e14cabcff11035e7c946adce0eefebad45c4959108f634d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/103.mp3",
+   "bytes": 366192,
+   "sha256": "2acfe0ea2ea213e835570f59a42ce634326547f3b9e55fe64b1ae09d7727b537",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/103.mp3",
+   "bytes": 244224,
+   "sha256": "af542018d0e4d58cab303a42e1d14d1ce1eaef6eaf7b782f4243688e8575b1da",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 103,
+ "surah_slug": "al-asr",
+ "surah_name_en": "Al-Asr",
+ "surah_name_ar": "العصر",
+ "surah_meaning_en": "Time",
+ "ayah_count": 3,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

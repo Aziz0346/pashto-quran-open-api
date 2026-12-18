@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 62,
+ "source_file": "062.Al-Jumua.mp3",
+ "is_dua": false,
+ "duration_seconds": 368.465,
+ "original": {
+  "bytes": 5899538,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "d71b61d2734d89297d32997646ec25ae3ca262a89140329598434677fd5884d1"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/062.mp3",
+   "bytes": 2211120,
+   "sha256": "982161f279c2dad72a44d225835ea1d159b2250911c06e225848d3818221ffd6",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/062.mp3",
+   "bytes": 1474128,
+   "sha256": "236f1fdbbc573f2fa9bcb7b378c138b5cd38ec3bb4349e84cde135a727f04abf",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 62,
+ "surah_slug": "al-jumuah",
+ "surah_name_en": "Al-Jumu'ah",
+ "surah_name_ar": "الجمعة",
+ "surah_meaning_en": "Friday",
+ "ayah_count": 11,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

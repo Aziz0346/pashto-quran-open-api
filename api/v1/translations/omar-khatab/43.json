@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 43,
+ "source_file": "043.Az-Zukhruf.mp3",
+ "is_dua": false,
+ "duration_seconds": 1901.984,
+ "original": {
+  "bytes": 30435832,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4adb646b7c81c160276bb871ded10f20d89ee1e034c74d8c742657d46ddec413"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/043.mp3",
+   "bytes": 11412144,
+   "sha256": "796c385363c056eaf0fcf57467cfb0ddfdf1bc044eace039db6c72e9cd5a880f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/043.mp3",
+   "bytes": 7608240,
+   "sha256": "c8c9baefc0b2d2dfd4e0ba1325614190714ab3d4431247944a64b8666c2c8072",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 43,
+ "surah_slug": "az-zukhruf",
+ "surah_name_en": "Az-Zukhruf",
+ "surah_name_ar": "الزخرف",
+ "surah_meaning_en": "Gold Adornments",
+ "ayah_count": 89,
+ "revelation_type": "Meccan",
+ "juz_start": 25,
+ "juz_end": 25
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 24,
+ "source_file": "024.Al-Noor.mp3",
+ "is_dua": false,
+ "duration_seconds": 2825.255,
+ "original": {
+  "bytes": 45208182,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "080bee4c848ba3ae0fb6b2967dd42dffc1ad1c1711469874fc13897c127fa176"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/024.mp3",
+   "bytes": 16951824,
+   "sha256": "6cb0c9ce234ccec47f039c10af4ed07fa2cb9843e2fbf6d7b7e19da17228d46c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/024.mp3",
+   "bytes": 11301408,
+   "sha256": "22da609cd6026135f8eb8ba45137e8660c665eb386cf8f9802e33d0f509f9ad3",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 24,
+ "surah_slug": "an-nur",
+ "surah_name_en": "An-Nur",
+ "surah_name_ar": "النور",
+ "surah_meaning_en": "The Light",
+ "ayah_count": 64,
+ "revelation_type": "Medinan",
+ "juz_start": 18,
+ "juz_end": 18
+}

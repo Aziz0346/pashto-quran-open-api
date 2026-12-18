@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 57,
+ "source_file": "057.Al-Hadid.mp3",
+ "is_dua": false,
+ "duration_seconds": 1293.592,
+ "original": {
+  "bytes": 20701563,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "31ba52a2b905ebd4f4c0fb415a07c536571c188e2fc04e148af9b3f4eef5d1ac"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/057.mp3",
+   "bytes": 7761888,
+   "sha256": "51ca91d7760e53ef9f3e2fb4a4a9917867f7099589a157e66ff79cc7d91e4018",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/057.mp3",
+   "bytes": 5174640,
+   "sha256": "5d73cbcc4e679aca591a2d782f373e9e7d99343e7a2470e82576f6b1f2860b51",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 57,
+ "surah_slug": "al-hadid",
+ "surah_name_en": "Al-Hadid",
+ "surah_name_ar": "الحديد",
+ "surah_meaning_en": "The Iron",
+ "ayah_count": 29,
+ "revelation_type": "Medinan",
+ "juz_start": 27,
+ "juz_end": 27
+}

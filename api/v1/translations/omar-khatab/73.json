@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 73,
+ "source_file": "073.Al-Muzzammil.mp3",
+ "is_dua": false,
+ "duration_seconds": 463.682,
+ "original": {
+  "bytes": 7423000,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "2d3a9d9d0068da3bc7559e2473c83534d587ecc13142ba3245c0e6e6ef787e4a"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/073.mp3",
+   "bytes": 2782368,
+   "sha256": "3de9b46ed07608d0bc333c871b47c2241a46db38b8e04ca187f9ee445535d0f1",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/073.mp3",
+   "bytes": 1855008,
+   "sha256": "e0a810de293fea45e175c922d14358b4e4e66ab649af0bfb05058c2277f56480",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 73,
+ "surah_slug": "al-muzzammil",
+ "surah_name_en": "Al-Muzzammil",
+ "surah_name_ar": "المزمل",
+ "surah_meaning_en": "The Enshrouded One",
+ "ayah_count": 20,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

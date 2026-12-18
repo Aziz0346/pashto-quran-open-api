@@ -17,6 +17,9 @@ non-commercial, with attribution to
 - Combined Arabic qari + Pashto playlists, ayah by ayah
 - Offline per-surah download packs (zip, SHA-256 verified)
 - SQLite database and full metadata downloads
+- **Second translation voice:** Omar Khatab's Pashto translation with
+  Qari Barkatullah Salim's Arabic recitation, one MP3 per surah
+  (114 surahs + Dua, 47.9 hours) in 48 kbps and 32 kbps renditions
 
 ## Endpoints
 
@@ -31,6 +34,10 @@ non-commercial, with attribution to
 | `GET /v1/recitations.json` | Arabic qari list |
 | `GET /v1/downloads.json` | Offline per-surah packs |
 | `GET /audio/{surah:03d}/{surah:03d}{ayah:03d}.mp3` | Pashto audio, one ayah |
+| `GET /v1/translations.json` | Translation voices list |
+| `GET /v1/translations/omar-khatab/surahs.json` | Omar Khatab translation, all surahs |
+| `GET /v1/translations/omar-khatab/{surah}.json` | Omar Khatab translation, one surah |
+| `GET /audio/omar-khatab/{48k,32k}/{surah:03d}.mp3` | Omar Khatab audio, one surah |
 | `GET /v1/openapi.json` | OpenAPI 3.1 spec |
 
 ```js
@@ -57,5 +64,7 @@ repo (about 700 MB); fetch them from the live API or the download packs.
 ## License
 
 MIT for code and documentation. Dataset free to use with attribution
-to Pushto Dictionary. Translation texts are credited to their
+to Pushto Dictionary. The Omar Khatab translation is free to use with
+attribution to Omar Khatab, Qari Barkatullah Salim and kabirstori.com,
+redistributed with the permission of Omar Khatab / the site owner. Translation texts are credited to their
 respective translators; see [LICENSE](LICENSE).

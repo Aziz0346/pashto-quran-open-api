@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 50,
+ "source_file": "050.Qaf.mp3",
+ "is_dua": false,
+ "duration_seconds": 876.573,
+ "original": {
+  "bytes": 14029262,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "b6be8675978da3a8d3422886be06a935a8f132349f08449a37a6262ec021b931"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/050.mp3",
+   "bytes": 5259744,
+   "sha256": "00aa1c2f27741dd3a21b666cdd414885c20de944eb45c3e631b420b75360792f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/050.mp3",
+   "bytes": 3506688,
+   "sha256": "4ba8197db850804feefaa4a86d51f5ca7bbbc40b3933011e11fd85c29a1c4fe1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 50,
+ "surah_slug": "qaf",
+ "surah_name_en": "Qaf",
+ "surah_name_ar": "ق",
+ "surah_meaning_en": "Qaf",
+ "ayah_count": 45,
+ "revelation_type": "Meccan",
+ "juz_start": 26,
+ "juz_end": 26
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 74,
+ "source_file": "074.Al-Muddaththir.mp3",
+ "is_dua": false,
+ "duration_seconds": 589.513,
+ "original": {
+  "bytes": 9436309,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8cedbd952508a2055dd3971fe3ed846f622bcb8c5155b9c27d0979e6aa3cb711"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/074.mp3",
+   "bytes": 3537360,
+   "sha256": "63db638ed265616fa3ad000edc1a98ac264ac8aea3307cbe1b78e0d54e089cd1",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/074.mp3",
+   "bytes": 2358432,
+   "sha256": "b9a0faa3558be9bf6d5e625bf4da61d80cf41c0b748e779475203cc0df0ac5ab",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 74,
+ "surah_slug": "al-muddathir",
+ "surah_name_en": "Al-Muddathir",
+ "surah_name_ar": "المدثر",
+ "surah_meaning_en": "The Cloaked One",
+ "ayah_count": 56,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

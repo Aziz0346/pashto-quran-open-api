@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 52,
+ "source_file": "052.At-Tur.mp3",
+ "is_dua": false,
+ "duration_seconds": 767.694,
+ "original": {
+  "bytes": 12287208,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8e6ef10ffc654636ed4e09744d7201a384553e144d0c5fb178a8cc20907c32ae"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/052.mp3",
+   "bytes": 4606416,
+   "sha256": "a91bf4ecdaec3c392e661d5254ae71057eaa2a4b9985aba92c5c6191e98e627f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/052.mp3",
+   "bytes": 3071088,
+   "sha256": "f3ceae1672d8253d161598cea7e0ba246bb18750060f0fec37257f39f58b4b13",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 52,
+ "surah_slug": "at-tur",
+ "surah_name_en": "At-Tur",
+ "surah_name_ar": "الطور",
+ "surah_meaning_en": "The Mount",
+ "ayah_count": 49,
+ "revelation_type": "Meccan",
+ "juz_start": 27,
+ "juz_end": 27
+}

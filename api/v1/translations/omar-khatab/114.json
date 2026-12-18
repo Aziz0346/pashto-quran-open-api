@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 114,
+ "source_file": "114.An-Nas.mp3",
+ "is_dua": false,
+ "duration_seconds": 89.138,
+ "original": {
+  "bytes": 1430301,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "0ae20a64ae2047b8254b276ec7bedd7887755386ccf4faed8fd6d293ccbe7ad0"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/114.mp3",
+   "bytes": 535104,
+   "sha256": "edd71bb93cfa7a53d2703ca1a88d0ac93667487e8031a3d2689480b657868d03",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/114.mp3",
+   "bytes": 356832,
+   "sha256": "46d0731bb8686dc4edfd0510aac74ae6fec54ab04793fef24a6943d9f46dc460",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 114,
+ "surah_slug": "an-nas",
+ "surah_name_en": "An-Nas",
+ "surah_name_ar": "الناس",
+ "surah_meaning_en": "Mankind",
+ "ayah_count": 6,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

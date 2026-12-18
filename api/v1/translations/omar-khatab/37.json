@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 37,
+ "source_file": "037.As-Saaffat.mp3",
+ "is_dua": false,
+ "duration_seconds": 2172.821,
+ "original": {
+  "bytes": 34769233,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "48c9a3db42bdd94b034fa1fbc0ac6b06971e45d2b452a605cf9ba1f99f308c07"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/037.mp3",
+   "bytes": 13037184,
+   "sha256": "518d5c7a050369cb2a8b7219443ae00d58776b91e3c0a2d77a29d0eee4de38b3",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/037.mp3",
+   "bytes": 8691552,
+   "sha256": "d7b72e5eff7a2ebdaf5b9a35264533c506f6e0b91231718284a235c54d39fe69",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 37,
+ "surah_slug": "as-saffat",
+ "surah_name_en": "As-Saffat",
+ "surah_name_ar": "الصافات",
+ "surah_meaning_en": "Those Who Set The Ranks",
+ "ayah_count": 182,
+ "revelation_type": "Meccan",
+ "juz_start": 23,
+ "juz_end": 23
+}

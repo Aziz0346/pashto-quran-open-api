@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 81,
+ "source_file": "081.At-Takwir.mp3",
+ "is_dua": false,
+ "duration_seconds": 262.199,
+ "original": {
+  "bytes": 4199280,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "346b153991acb423463abebccee1c2f7e3d82b9f5673abea839c40aa9a859d21"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/081.mp3",
+   "bytes": 1573488,
+   "sha256": "716e6fe56960fea9e82f56f8119142792addcd52cdd4ec60f380cc50ee4f8cf2",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/081.mp3",
+   "bytes": 1049184,
+   "sha256": "65aa8600902ab25ca4affb49b586999583ea89a125f8e21959bea7cc65e06fc9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 81,
+ "surah_slug": "at-takwir",
+ "surah_name_en": "At-Takwir",
+ "surah_name_ar": "التكوير",
+ "surah_meaning_en": "The Overthrowing",
+ "ayah_count": 29,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 98,
+ "source_file": "098.Al-Bayyina.mp3",
+ "is_dua": false,
+ "duration_seconds": 232.942,
+ "original": {
+  "bytes": 3731166,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "5fb8ad97636f500e9599aeb4d7f34946c47b26ecf47be599dfd913b9f31592b7"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/098.mp3",
+   "bytes": 1397952,
+   "sha256": "9d8282a6c376aac1fa56551aafeb13a1275814cb8c030d6100654b804ac0ae5d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/098.mp3",
+   "bytes": 932112,
+   "sha256": "0048842aea2f4b3a5dbaeb15e6cb1c07fb9bc867668c6c262214839afe84a711",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 98,
+ "surah_slug": "al-bayyinah",
+ "surah_name_en": "Al-Bayyinah",
+ "surah_name_ar": "البينة",
+ "surah_meaning_en": "The Clear Proof",
+ "ayah_count": 8,
+ "revelation_type": "Medinan",
+ "juz_start": 30,
+ "juz_end": 30
+}

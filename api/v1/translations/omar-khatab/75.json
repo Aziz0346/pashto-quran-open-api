@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 75,
+ "source_file": "075.Al-Qiyama.mp3",
+ "is_dua": false,
+ "duration_seconds": 410.339,
+ "original": {
+  "bytes": 6569527,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "57ca1d5cd5586ec228609c2e729b6c60be97f434246cda4cfec5b9b625cbd8a6"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/075.mp3",
+   "bytes": 2462400,
+   "sha256": "8483677216d63a3a63372751af23f848b45fd74e6775435f3f3b8441e4ced583",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/075.mp3",
+   "bytes": 1641744,
+   "sha256": "84dee727a61aa686afd90bd9e6f941e50436945fb4d0b5cfdb7011ddd1b85e4a",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 75,
+ "surah_slug": "al-qiyamah",
+ "surah_name_en": "Al-Qiyamah",
+ "surah_name_ar": "القيامة",
+ "surah_meaning_en": "The Resurrection",
+ "ayah_count": 40,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

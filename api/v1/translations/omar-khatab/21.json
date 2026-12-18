@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 21,
+ "source_file": "021.Al-Anbiya.mp3",
+ "is_dua": false,
+ "duration_seconds": 2507.972,
+ "original": {
+  "bytes": 40131649,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "e21a9a7fb37e27cdefd765db96d6c9b01ee5e2a4fd1202cd2011673333987562"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/021.mp3",
+   "bytes": 15048144,
+   "sha256": "b30002c7a2cf59b10dc590041e76e45d30a63a2ffa48851af4ce8b883bcc436f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/021.mp3",
+   "bytes": 10032192,
+   "sha256": "b53a4f4748c288a7d6ade1d622cb20ed9d9ff85c6ccf9b80229959cb9d92bf87",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 21,
+ "surah_slug": "al-anbiya",
+ "surah_name_en": "Al-Anbiya",
+ "surah_name_ar": "الأنبياء",
+ "surah_meaning_en": "The Prophets",
+ "ayah_count": 112,
+ "revelation_type": "Meccan",
+ "juz_start": 17,
+ "juz_end": 17
+}

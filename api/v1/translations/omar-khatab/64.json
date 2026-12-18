@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 64,
+ "source_file": "064.At-Taghabun.mp3",
+ "is_dua": false,
+ "duration_seconds": 562.947,
+ "original": {
+  "bytes": 9011244,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4fb5f37060037806518a44cb53e558bb608348774cb9358919f9d9667da5a395"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/064.mp3",
+   "bytes": 3377952,
+   "sha256": "f4b9da6c0fdab96f68a2d81aac6b07a344f0e7fc705e57e197711605e65d3f1b",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/064.mp3",
+   "bytes": 2252160,
+   "sha256": "ebef4e3924544649871bd96d99917a25a2e2eda2e6b81ae676bf27aff0635969",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 64,
+ "surah_slug": "at-taghabun",
+ "surah_name_en": "At-Taghabun",
+ "surah_name_ar": "التغابن",
+ "surah_meaning_en": "Mutual Disillusion",
+ "ayah_count": 18,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

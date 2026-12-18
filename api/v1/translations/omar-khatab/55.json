@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 55,
+ "source_file": "055.Ar-Rahman.mp3",
+ "is_dua": false,
+ "duration_seconds": 935.401,
+ "original": {
+  "bytes": 14970506,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "357bee63e79dd007641339cd8edbead46e55a3712f1c8d971b57df7b500bf496"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/055.mp3",
+   "bytes": 5612688,
+   "sha256": "0911b2c82bbcc56af8f860c304ea2d9a0a98fb31d4a5d7551f5610ac66af76e5",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/055.mp3",
+   "bytes": 3741984,
+   "sha256": "f8774f21ddf745c0c80b030894cbbb2abc816f49df2f5066966961d2d40c90b7",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 55,
+ "surah_slug": "ar-rahman",
+ "surah_name_en": "Ar-Rahman",
+ "surah_name_ar": "الرحمن",
+ "surah_meaning_en": "The Most Merciful",
+ "ayah_count": 78,
+ "revelation_type": "Medinan",
+ "juz_start": 27,
+ "juz_end": 27
+}

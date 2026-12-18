@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 30,
+ "source_file": "030.Al-Rom.mp3",
+ "is_dua": false,
+ "duration_seconds": 1743.133,
+ "original": {
+  "bytes": 27894222,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "dab89afd4dfbe0fd5584f605ffadd7afca146fe559950b855438d34da090b6e4"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/030.mp3",
+   "bytes": 10459152,
+   "sha256": "c2982ada8892807fbdc125687bb2b3ee6bf1c2a942c35f4d813170edc382a472",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/030.mp3",
+   "bytes": 6972912,
+   "sha256": "cff6735113ed94acc31d10bab68762157d17c028d3172fa371898c85e400a9c8",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 30,
+ "surah_slug": "ar-rum",
+ "surah_name_en": "Ar-Rum",
+ "surah_name_ar": "الروم",
+ "surah_meaning_en": "The Romans",
+ "ayah_count": 60,
+ "revelation_type": "Meccan",
+ "juz_start": 21,
+ "juz_end": 21
+}

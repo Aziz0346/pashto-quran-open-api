@@ -1,0 +1,4602 @@
+{
+ "count": 115,
+ "id": "omar-khatab",
+ "name": "Omar Khatab Pashto translation with Qari Barkatullah Salim",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "license": "Free to use in any application, commercial or non-commercial, with attribution to Omar Khatab, Qari Barkatullah Salim and kabirstori.com. Redistributed with the permission of Omar Khatab / the site owner.",
+ "surahs": [
+  {
+   "number": 1,
+   "source_file": "001.Al-Fatiha.mp3",
+   "is_dua": false,
+   "duration_seconds": 94.728,
+   "original": {
+    "bytes": 1519744,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "5e0ea968b00f0a62e6b716c91d56ad5477a2c71104a4b22b889f542c4bac9e99"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/001.mp3",
+     "bytes": 568656,
+     "sha256": "447f5a4d37efb97bd07dd5905bb3998b58f63534ebf8f76aa566b359b49041e3",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/001.mp3",
+     "bytes": 379296,
+     "sha256": "d0b9cde5abb6ad037275e709ba1d299911d6c14369bc3d150bbcbd78d97fc381",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 1,
+   "surah_slug": "al-fatihah",
+   "surah_name_en": "Al-Fatihah",
+   "surah_name_ar": "الفاتحة",
+   "surah_meaning_en": "The Opening",
+   "ayah_count": 7,
+   "revelation_type": "Meccan",
+   "juz_start": 1,
+   "juz_end": 1
+  },
+  {
+   "number": 2,
+   "source_file": "002.Al-Baqara.mp3",
+   "is_dua": false,
+   "duration_seconds": 13323.685,
+   "original": {
+    "bytes": 213183052,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "699f7aa8ec3d0dafea4fcdb17840060b1beda2d1387df2d6add771e857bc4bc3"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/002.mp3",
+     "bytes": 79942464,
+     "sha256": "8eb46f7256229a0fc4e617c4d7eabb95f25748d5b30ef805b5a26751713f1746",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/002.mp3",
+     "bytes": 53295120,
+     "sha256": "301d2801b1653e450f8bcda8981fe9f0ec9fc1dab4898c9d3b34769d0bb55a27",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 2,
+   "surah_slug": "al-baqarah",
+   "surah_name_en": "Al-Baqarah",
+   "surah_name_ar": "البقرة",
+   "surah_meaning_en": "The Cow",
+   "ayah_count": 286,
+   "revelation_type": "Medinan",
+   "juz_start": 1,
+   "juz_end": 3
+  },
+  {
+   "number": 3,
+   "source_file": "003.Al-E-Imran.mp3",
+   "is_dua": false,
+   "duration_seconds": 7811.874,
+   "original": {
+    "bytes": 124994082,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "07383d21a85047b11ca49b65b3a9b8c2c68de81a583bb41e24ce87420105027a"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/003.mp3",
+     "bytes": 46871568,
+     "sha256": "a8011449f34c24afd1ab867d26fbb671f065f7a9407c56c6acacc04acb38639d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/003.mp3",
+     "bytes": 31247856,
+     "sha256": "e75f42210c15fc12da184608ac280783d586c8d803c6b52ef886e7ef63b7a690",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 3,
+   "surah_slug": "ali-imran",
+   "surah_name_en": "Ali 'Imran",
+   "surah_name_ar": "آل عمران",
+   "surah_meaning_en": "Family of Imran",
+   "ayah_count": 200,
+   "revelation_type": "Medinan",
+   "juz_start": 3,
+   "juz_end": 4
+  },
+  {
+   "number": 4,
+   "source_file": "004.An-Nisa.mp3",
+   "is_dua": false,
+   "duration_seconds": 8104.864,
+   "original": {
+    "bytes": 129681912,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "e03268b3c3432d48b77f8021b16216c739cf5bc18ecbfc6e9bc8d57d3a756569"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/004.mp3",
+     "bytes": 48629520,
+     "sha256": "7f00a15961073dc1842b18803228a915f42f1079543cb2ae766081713591c425",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/004.mp3",
+     "bytes": 32419728,
+     "sha256": "6400062c668218e4f54a360f477ea1e35c7a53b7dc08f2aa2227f6b173271608",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 4,
+   "surah_slug": "an-nisa",
+   "surah_name_en": "An-Nisa",
+   "surah_name_ar": "النساء",
+   "surah_meaning_en": "The Women",
+   "ayah_count": 176,
+   "revelation_type": "Medinan",
+   "juz_start": 4,
+   "juz_end": 6
+  },
+  {
+   "number": 5,
+   "source_file": "005.Al-Maeda.mp3",
+   "is_dua": false,
+   "duration_seconds": 5933.435,
+   "original": {
+    "bytes": 94939055,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "b956d505c833e628017e080d4b3d7085e8314d551fd7544f0c2be836b441ffda"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/005.mp3",
+     "bytes": 35600976,
+     "sha256": "383f1427ced949f63cc95e20ab14723ac6e9068ba6f293f31843775a40b6460d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/005.mp3",
+     "bytes": 23734080,
+     "sha256": "f9c06200bf93d361daa047064bc6f0386ca21736d5077a8568127b0cf5be4fc9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 5,
+   "surah_slug": "al-maidah",
+   "surah_name_en": "Al-Ma'idah",
+   "surah_name_ar": "المائدة",
+   "surah_meaning_en": "The Table Spread",
+   "ayah_count": 120,
+   "revelation_type": "Medinan",
+   "juz_start": 6,
+   "juz_end": 7
+  },
+  {
+   "number": 6,
+   "source_file": "006.Al-Anaam.mp3",
+   "is_dua": false,
+   "duration_seconds": 6465.654,
+   "original": {
+    "bytes": 103454555,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "5641e35cda1716774b2832dcaae97b7ed204717d7b28da73b8da37a07570bb6d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/006.mp3",
+     "bytes": 38794176,
+     "sha256": "764851c52f035fee2501113d653b4effa4953719c078da0d738c3a5024adee94",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/006.mp3",
+     "bytes": 25862976,
+     "sha256": "9df67e830989b24628115c28642a48179e0d40e125c13174dd1882bcea4b1215",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 6,
+   "surah_slug": "al-anam",
+   "surah_name_en": "Al-An'am",
+   "surah_name_ar": "الأنعام",
+   "surah_meaning_en": "The Cattle",
+   "ayah_count": 165,
+   "revelation_type": "Meccan",
+   "juz_start": 7,
+   "juz_end": 8
+  },
+  {
+   "number": 7,
+   "source_file": "007.Al-Araf.mp3",
+   "is_dua": false,
+   "duration_seconds": 7366.356,
+   "original": {
+    "bytes": 117865788,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "5f248e31b7792435e701d24e95fb0fb1717f0024e15a0eac6e2bda20ba93e43d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/007.mp3",
+     "bytes": 44198496,
+     "sha256": "c5a60887827d87be75c1e79250356f4209a927920aa4640f6e982afe1efdd09e",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/007.mp3",
+     "bytes": 29465712,
+     "sha256": "f5c6dca046677baf606423d6197306b3ff9de861e212ebc534366daf36a24b2c",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 7,
+   "surah_slug": "al-araf",
+   "surah_name_en": "Al-A'raf",
+   "surah_name_ar": "الأعراف",
+   "surah_meaning_en": "The Heights",
+   "ayah_count": 206,
+   "revelation_type": "Meccan",
+   "juz_start": 8,
+   "juz_end": 9
+  },
+  {
+   "number": 8,
+   "source_file": "008.Al-Anfal.mp3",
+   "is_dua": false,
+   "duration_seconds": 2903.518,
+   "original": {
+    "bytes": 46460387,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "fba034e54f533231c5b4f0326cfd76bf73d5132fb0316e6242c04f39c05532fe"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/008.mp3",
+     "bytes": 17421408,
+     "sha256": "4f7be171644db0d2f53425bb17c3b21d47849888281e602b6a292ff3bcb32468",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/008.mp3",
+     "bytes": 11614464,
+     "sha256": "4d60acf01ee98683f7826a9648e0624a5638743b3bb5a52dd03f6491027dcae8",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 8,
+   "surah_slug": "al-anfal",
+   "surah_name_en": "Al-Anfal",
+   "surah_name_ar": "الأنفال",
+   "surah_meaning_en": "The Spoils of War",
+   "ayah_count": 75,
+   "revelation_type": "Medinan",
+   "juz_start": 9,
+   "juz_end": 10
+  },
+  {
+   "number": 9,
+   "source_file": "009.Al-Tawba.mp3",
+   "is_dua": false,
+   "duration_seconds": 5770.797,
+   "original": {
+    "bytes": 92336960,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4222e9c016e2f0f48c96ec4503e1e928f0aa8221d4bedb24faa7c91fd5759215"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/009.mp3",
+     "bytes": 34625088,
+     "sha256": "59403db3bb5c30f502d1b3638407396ef0f530aec51bdb0a4aa609e32ecbf7e5",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/009.mp3",
+     "bytes": 23083488,
+     "sha256": "c5f4e36c593558164f1198bf157460781513107d8fc0fcceb28af64c9712e32f",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 9,
+   "surah_slug": "at-tawbah",
+   "surah_name_en": "At-Tawbah",
+   "surah_name_ar": "التوبة",
+   "surah_meaning_en": "The Repentance",
+   "ayah_count": 129,
+   "revelation_type": "Medinan",
+   "juz_start": 10,
+   "juz_end": 11
+  },
+  {
+   "number": 10,
+   "source_file": "010.Yunus.mp3",
+   "is_dua": false,
+   "duration_seconds": 4004.24,
+   "original": {
+    "bytes": 64071933,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "a7037266e551aa7369714adf127ca7d4ab07141ccd825f68be54df3f8cef546e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/010.mp3",
+     "bytes": 24025680,
+     "sha256": "e45688394dfe62815bf3bdfe1d7074dc41d394db6ef5c3245122c15e5060232a",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/010.mp3",
+     "bytes": 16017264,
+     "sha256": "4b7a00a6a1233b2c83a423341ccc3cebaf442951a9ad349012ca5cc6f0e77559",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 10,
+   "surah_slug": "yunus",
+   "surah_name_en": "Yunus",
+   "surah_name_ar": "يونس",
+   "surah_meaning_en": "Jonah",
+   "ayah_count": 109,
+   "revelation_type": "Meccan",
+   "juz_start": 11,
+   "juz_end": 11
+  },
+  {
+   "number": 11,
+   "source_file": "011.Hud.mp3",
+   "is_dua": false,
+   "duration_seconds": 4276.357,
+   "original": {
+    "bytes": 68425814,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "fe0bccfbfb7c1331dbd3131849d9fd119fc4d99de287a248fbc8282a6a5865fe"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/011.mp3",
+     "bytes": 25658496,
+     "sha256": "5a6fba4995e9b53bbae95c0fc95e329dd61bdf1601dbd0064c773d1fb79d4ae9",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/011.mp3",
+     "bytes": 17105760,
+     "sha256": "260ae15e75a269b36c3283299232c30b7001c57701ba3811c6917163f9a563b1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 11,
+   "surah_slug": "hud",
+   "surah_name_en": "Hud",
+   "surah_name_ar": "هود",
+   "surah_meaning_en": "Hud",
+   "ayah_count": 123,
+   "revelation_type": "Meccan",
+   "juz_start": 11,
+   "juz_end": 12
+  },
+  {
+   "number": 12,
+   "source_file": "012.Yusuf.mp3",
+   "is_dua": false,
+   "duration_seconds": 3827.365,
+   "original": {
+    "bytes": 61241932,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4d25be0ef06bc621745bd7661ff062245252a2d35ae34bdb1da9bedc4597a15b"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/012.mp3",
+     "bytes": 22964544,
+     "sha256": "9703d1d220ce908c423a69e198ef9b4077217c4d69c8fc48f00e1a3ff651c0fd",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/012.mp3",
+     "bytes": 15309792,
+     "sha256": "2b417c5583b179afe6deb2205a733552074b874709463c4f65c4c54c7641cf37",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 12,
+   "surah_slug": "yusuf",
+   "surah_name_en": "Yusuf",
+   "surah_name_ar": "يوسف",
+   "surah_meaning_en": "Joseph",
+   "ayah_count": 111,
+   "revelation_type": "Meccan",
+   "juz_start": 12,
+   "juz_end": 13
+  },
+  {
+   "number": 13,
+   "source_file": "013.Al-Rad.mp3",
+   "is_dua": false,
+   "duration_seconds": 1934.01,
+   "original": {
+    "bytes": 30948250,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4cb04eb25cc294d220b04440adbbfc6467b12a47f65574f9512fb8470edd63ba"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/013.mp3",
+     "bytes": 11604384,
+     "sha256": "083c04400b80727255f1cca2ea99cd32800cfa6c10d5d8e24b2e517cec4d0018",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/013.mp3",
+     "bytes": 7736400,
+     "sha256": "cedae61c255a48109ab5ce3ee0afffd026f463413fe25c3c3e427b66408291b9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 13,
+   "surah_slug": "ar-rad",
+   "surah_name_en": "Ar-Ra'd",
+   "surah_name_ar": "الرعد",
+   "surah_meaning_en": "The Thunder",
+   "ayah_count": 43,
+   "revelation_type": "Medinan",
+   "juz_start": 13,
+   "juz_end": 13
+  },
+  {
+   "number": 14,
+   "source_file": "014.Ibrahim.mp3",
+   "is_dua": false,
+   "duration_seconds": 1868.625,
+   "original": {
+    "bytes": 29902098,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "53bcb55e9e24d75057e3f8039a1fcb2265f62a06c3f50717e61ed9cffa9acc6c"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/014.mp3",
+     "bytes": 11212128,
+     "sha256": "3e7e2b1817580ba87a5152d74b61142a67fa2ed122cf4a431e86ee00a6931faf",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/014.mp3",
+     "bytes": 7474896,
+     "sha256": "daecb7436af2f7e53262f233f1430780c2b5897a56aad969bf08448a95c68636",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 14,
+   "surah_slug": "ibrahim",
+   "surah_name_en": "Ibrahim",
+   "surah_name_ar": "إبراهيم",
+   "surah_meaning_en": "Abraham",
+   "ayah_count": 52,
+   "revelation_type": "Meccan",
+   "juz_start": 13,
+   "juz_end": 13
+  },
+  {
+   "number": 15,
+   "source_file": "015.Al-Hijr.mp3",
+   "is_dua": false,
+   "duration_seconds": 1534.075,
+   "original": {
+    "bytes": 24549295,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "a01cf4cfb40312cf41366f75b4c25450da94d5d85bfdef913072157e1d0584d9"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/015.mp3",
+     "bytes": 9204768,
+     "sha256": "f991a196b6fe5d26e787467606726f28ee8a4cceb168796e99690228f28088c7",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/015.mp3",
+     "bytes": 6136560,
+     "sha256": "fcc17aa25550787250713de9db57a76aaac37461b2d5e45c3bab762ab496274e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 15,
+   "surah_slug": "al-hijr",
+   "surah_name_en": "Al-Hijr",
+   "surah_name_ar": "الحجر",
+   "surah_meaning_en": "The Rocky Tract",
+   "ayah_count": 99,
+   "revelation_type": "Meccan",
+   "juz_start": 14,
+   "juz_end": 14
+  },
+  {
+   "number": 16,
+   "source_file": "016.An-Nahl.mp3",
+   "is_dua": false,
+   "duration_seconds": 4032.635,
+   "original": {
+    "bytes": 64526255,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8e204de2e0b95f50f893b2c0dad497f3d3409110a83962df934c08aef6c84f73"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/016.mp3",
+     "bytes": 24196176,
+     "sha256": "5ed67b688662093bf61675e0bb19e68030ee9a59fdc04dbb5169e50a4e9f4963",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/016.mp3",
+     "bytes": 16130880,
+     "sha256": "2290ecea05ff76ae098de6b374735e175dbdf2521b5d52f4efbdec5a628da895",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 16,
+   "surah_slug": "an-nahl",
+   "surah_name_en": "An-Nahl",
+   "surah_name_ar": "النحل",
+   "surah_meaning_en": "The Bee",
+   "ayah_count": 128,
+   "revelation_type": "Meccan",
+   "juz_start": 14,
+   "juz_end": 14
+  },
+  {
+   "number": 17,
+   "source_file": "017.Bani-Israel.mp3",
+   "is_dua": false,
+   "duration_seconds": 3343.368,
+   "original": {
+    "bytes": 53497984,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "c8d79649671bcd53a660bb9c81ed7352d8b8ebac09c3765eb2096744f68123ac"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/017.mp3",
+     "bytes": 20060496,
+     "sha256": "521a726f15e1c74df454297e6db34348fc844445189bc0c677efabea0f99ae51",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/017.mp3",
+     "bytes": 13373856,
+     "sha256": "0dce228a47e234397e2764458b0f2b88ab6911d7e5792b890f0a5cfb69c06982",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 17,
+   "surah_slug": "al-isra",
+   "surah_name_en": "Al-Isra",
+   "surah_name_ar": "الإسراء",
+   "surah_meaning_en": "The Night Journey",
+   "ayah_count": 111,
+   "revelation_type": "Meccan",
+   "juz_start": 15,
+   "juz_end": 15
+  },
+  {
+   "number": 18,
+   "source_file": "018.Al-Kahf.mp3",
+   "is_dua": false,
+   "duration_seconds": 3366.33,
+   "original": {
+    "bytes": 53865370,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "84c19fe4f2ca743ee0664466fe227c6d0072d4ced5f7ab0bf0af7ecfed89f820"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/018.mp3",
+     "bytes": 20198304,
+     "sha256": "9d18f45185f79de91329be77c27661e43969dd3f55fd4c30c9531a6d791810b5",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/018.mp3",
+     "bytes": 13465584,
+     "sha256": "54755a6fea654800a0541d6a27838bebb1f27d10a00e3eedddddb20797e522f1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 18,
+   "surah_slug": "al-kahf",
+   "surah_name_en": "Al-Kahf",
+   "surah_name_ar": "الكهف",
+   "surah_meaning_en": "The Cave",
+   "ayah_count": 110,
+   "revelation_type": "Meccan",
+   "juz_start": 15,
+   "juz_end": 16
+  },
+  {
+   "number": 19,
+   "source_file": "019.Maryam.mp3",
+   "is_dua": false,
+   "duration_seconds": 2075.828,
+   "original": {
+    "bytes": 33217351,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "845b544ebb5c7ba292bbffbb850afaa2d107bf739a90d2be3f990e050475aac8"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/019.mp3",
+     "bytes": 12455280,
+     "sha256": "fd9f7a735508e747d97192dca44e7c59c9e5c2050bde72c6965fc776e66e78db",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/019.mp3",
+     "bytes": 8303616,
+     "sha256": "6821de09af4f35f584b863ee0ef5cb930971fa66f11fc316c92dbb25ec5a3901",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 19,
+   "surah_slug": "maryam",
+   "surah_name_en": "Maryam",
+   "surah_name_ar": "مريم",
+   "surah_meaning_en": "Mary",
+   "ayah_count": 98,
+   "revelation_type": "Meccan",
+   "juz_start": 16,
+   "juz_end": 16
+  },
+  {
+   "number": 20,
+   "source_file": "020.Ta-Ha.mp3",
+   "is_dua": false,
+   "duration_seconds": 2828.286,
+   "original": {
+    "bytes": 45256665,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "82fd91b1c8400707816b0d849eac4fb45c00d1534867eefb5bd5c4bd17269e83"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/020.mp3",
+     "bytes": 16969968,
+     "sha256": "d02d9e8e5a04fb984e9befd81b0c6c150072027dbedb01861f8f5728d9df150f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/020.mp3",
+     "bytes": 11313504,
+     "sha256": "3f1f1cb4b6a199dff560d7286dccf608bb04ff67c9ac8a904611d659cedc029e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 20,
+   "surah_slug": "ta-ha",
+   "surah_name_en": "Ta-Ha",
+   "surah_name_ar": "طه",
+   "surah_meaning_en": "Ta-Ha",
+   "ayah_count": 135,
+   "revelation_type": "Meccan",
+   "juz_start": 16,
+   "juz_end": 16
+  },
+  {
+   "number": 21,
+   "source_file": "021.Al-Anbiya.mp3",
+   "is_dua": false,
+   "duration_seconds": 2507.972,
+   "original": {
+    "bytes": 40131649,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "e21a9a7fb37e27cdefd765db96d6c9b01ee5e2a4fd1202cd2011673333987562"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/021.mp3",
+     "bytes": 15048144,
+     "sha256": "b30002c7a2cf59b10dc590041e76e45d30a63a2ffa48851af4ce8b883bcc436f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/021.mp3",
+     "bytes": 10032192,
+     "sha256": "b53a4f4748c288a7d6ade1d622cb20ed9d9ff85c6ccf9b80229959cb9d92bf87",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 21,
+   "surah_slug": "al-anbiya",
+   "surah_name_en": "Al-Anbiya",
+   "surah_name_ar": "الأنبياء",
+   "surah_meaning_en": "The Prophets",
+   "ayah_count": 112,
+   "revelation_type": "Meccan",
+   "juz_start": 17,
+   "juz_end": 17
+  },
+  {
+   "number": 22,
+   "source_file": "022.Al-Hajj.mp3",
+   "is_dua": false,
+   "duration_seconds": 2654.78,
+   "original": {
+    "bytes": 42480580,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "76d1226905e69cff838c4392dc860b75d65166bc5622c1feccc541bc218098ba"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/022.mp3",
+     "bytes": 15928992,
+     "sha256": "457fbec0281295af6f08e4f27ea27700086e2f8ab759bbf98dccf05c30a1f6a6",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/022.mp3",
+     "bytes": 10619424,
+     "sha256": "fb683d01e857e807f8328b9bef64013dbc7663ef478b109a03e9ffa897b4b19c",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 22,
+   "surah_slug": "al-hajj",
+   "surah_name_en": "Al-Hajj",
+   "surah_name_ar": "الحج",
+   "surah_meaning_en": "The Pilgrimage",
+   "ayah_count": 78,
+   "revelation_type": "Medinan",
+   "juz_start": 17,
+   "juz_end": 17
+  },
+  {
+   "number": 23,
+   "source_file": "023.Al-Mumenoon.mp3",
+   "is_dua": false,
+   "duration_seconds": 2247.819,
+   "original": {
+    "bytes": 35969194,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "adbdc112c02a07fb432144a5554b2329cb633422b662c01bdaf3be5f02063eff"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/023.mp3",
+     "bytes": 13487184,
+     "sha256": "83f941937825a0596b79140b3a0431bda503e74374deb9c4dba6977a49c62ff4",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/023.mp3",
+     "bytes": 8991648,
+     "sha256": "14cdc12396f58d6f2f8fc920c513e788a4a88173d78ca0de91b81a5e5f97641c",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 23,
+   "surah_slug": "al-muminun",
+   "surah_name_en": "Al-Mu'minun",
+   "surah_name_ar": "المؤمنون",
+   "surah_meaning_en": "The Believers",
+   "ayah_count": 118,
+   "revelation_type": "Meccan",
+   "juz_start": 18,
+   "juz_end": 18
+  },
+  {
+   "number": 24,
+   "source_file": "024.Al-Noor.mp3",
+   "is_dua": false,
+   "duration_seconds": 2825.255,
+   "original": {
+    "bytes": 45208182,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "080bee4c848ba3ae0fb6b2967dd42dffc1ad1c1711469874fc13897c127fa176"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/024.mp3",
+     "bytes": 16951824,
+     "sha256": "6cb0c9ce234ccec47f039c10af4ed07fa2cb9843e2fbf6d7b7e19da17228d46c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/024.mp3",
+     "bytes": 11301408,
+     "sha256": "22da609cd6026135f8eb8ba45137e8660c665eb386cf8f9802e33d0f509f9ad3",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 24,
+   "surah_slug": "an-nur",
+   "surah_name_en": "An-Nur",
+   "surah_name_ar": "النور",
+   "surah_meaning_en": "The Light",
+   "ayah_count": 64,
+   "revelation_type": "Medinan",
+   "juz_start": 18,
+   "juz_end": 18
+  },
+  {
+   "number": 25,
+   "source_file": "025.Al-Furqan.mp3",
+   "is_dua": false,
+   "duration_seconds": 2010.235,
+   "original": {
+    "bytes": 32167855,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "812c2b2a09f31291a0cd2386119e948bca8b25a82fa0a437ab766d7dd5244389"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/025.mp3",
+     "bytes": 12061728,
+     "sha256": "7f2ab1943c73c3bd77a5af5d92ac039716c71bd205064c6ce8bcddc98b75b64d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/025.mp3",
+     "bytes": 8041248,
+     "sha256": "e2114998dee64e336060c4c9d78cc3bbef1a57729249f90a03cc3315d175435a",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 25,
+   "surah_slug": "al-furqan",
+   "surah_name_en": "Al-Furqan",
+   "surah_name_ar": "الفرقان",
+   "surah_meaning_en": "The Criterion",
+   "ayah_count": 77,
+   "revelation_type": "Meccan",
+   "juz_start": 18,
+   "juz_end": 19
+  },
+  {
+   "number": 26,
+   "source_file": "026.Al-Shuara.mp3",
+   "is_dua": false,
+   "duration_seconds": 2895.368,
+   "original": {
+    "bytes": 46329984,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ad5d25d409a20fb528f1cf84a6cc702ddde06dbdcd4b8f7c7e77a79c6a3a3fe2"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/026.mp3",
+     "bytes": 17372448,
+     "sha256": "7b6609859945666933660ed0ad312798e06ac199f21f321a463bafd095015328",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/026.mp3",
+     "bytes": 11581776,
+     "sha256": "6c93609cf6bc1013edee1cdf12ec114372da54969d53746b0a8645c387688b85",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 26,
+   "surah_slug": "ash-shuara",
+   "surah_name_en": "Ash-Shu'ara",
+   "surah_name_ar": "الشعراء",
+   "surah_meaning_en": "The Poets",
+   "ayah_count": 227,
+   "revelation_type": "Meccan",
+   "juz_start": 19,
+   "juz_end": 19
+  },
+  {
+   "number": 27,
+   "source_file": "027.Al-Naml.mp3",
+   "is_dua": false,
+   "duration_seconds": 2526.832,
+   "original": {
+    "bytes": 40433416,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "d5e6879310c1435237cc8e387d6939fbb302a5dc58e4565e0df469125da9ea0a"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/027.mp3",
+     "bytes": 15161328,
+     "sha256": "d5062e00af6c1d7ab129aca63cc1ccac56a27beb16e8a23e070fa6f35996d80c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/027.mp3",
+     "bytes": 10107648,
+     "sha256": "641ad222bdf1c0a12e9c01727cb4e16b8466965ed093ef684e2a5232e09b55d3",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 27,
+   "surah_slug": "an-naml",
+   "surah_name_en": "An-Naml",
+   "surah_name_ar": "النمل",
+   "surah_meaning_en": "The Ant",
+   "ayah_count": 93,
+   "revelation_type": "Meccan",
+   "juz_start": 19,
+   "juz_end": 20
+  },
+  {
+   "number": 28,
+   "source_file": "028.Al-Qasas.mp3",
+   "is_dua": false,
+   "duration_seconds": 2959.917,
+   "original": {
+    "bytes": 47362761,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "f54f1ca14b1320d358af1eb02e92a5bed17f680f204d03928d3cca4b8ba9fe47"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/028.mp3",
+     "bytes": 17759808,
+     "sha256": "6ec1debfe7d9474c76bde40965d9775b743cc54684dfed49d9b85830211e4d84",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/028.mp3",
+     "bytes": 11839968,
+     "sha256": "62e8a3e3f793c75556cc8128e040acd50744896a32a4f2ebf130c72b536df0eb",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 28,
+   "surah_slug": "al-qasas",
+   "surah_name_en": "Al-Qasas",
+   "surah_name_ar": "القصص",
+   "surah_meaning_en": "The Stories",
+   "ayah_count": 88,
+   "revelation_type": "Meccan",
+   "juz_start": 20,
+   "juz_end": 20
+  },
+  {
+   "number": 29,
+   "source_file": "029.Al-Ankaboot.mp3",
+   "is_dua": false,
+   "duration_seconds": 2077.918,
+   "original": {
+    "bytes": 33250787,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "c26a559f1e43c7ffa02e01ca524c9a58e48dba7a3d5223ec3a7dd0e73dd18733"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/029.mp3",
+     "bytes": 12467808,
+     "sha256": "4f877585dab034734eb4c93ede90098eacb975b3d9d8585e18f076dd22577d5d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/029.mp3",
+     "bytes": 8311968,
+     "sha256": "232303c914f77d21db08db61eb195624f627975b6e463b7c14b0c68a41cbca1a",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 29,
+   "surah_slug": "al-ankabut",
+   "surah_name_en": "Al-Ankabut",
+   "surah_name_ar": "العنكبوت",
+   "surah_meaning_en": "The Spider",
+   "ayah_count": 69,
+   "revelation_type": "Meccan",
+   "juz_start": 20,
+   "juz_end": 21
+  },
+  {
+   "number": 30,
+   "source_file": "030.Al-Rom.mp3",
+   "is_dua": false,
+   "duration_seconds": 1743.133,
+   "original": {
+    "bytes": 27894222,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "dab89afd4dfbe0fd5584f605ffadd7afca146fe559950b855438d34da090b6e4"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/030.mp3",
+     "bytes": 10459152,
+     "sha256": "c2982ada8892807fbdc125687bb2b3ee6bf1c2a942c35f4d813170edc382a472",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/030.mp3",
+     "bytes": 6972912,
+     "sha256": "cff6735113ed94acc31d10bab68762157d17c028d3172fa371898c85e400a9c8",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 30,
+   "surah_slug": "ar-rum",
+   "surah_name_en": "Ar-Rum",
+   "surah_name_ar": "الروم",
+   "surah_meaning_en": "The Romans",
+   "ayah_count": 60,
+   "revelation_type": "Meccan",
+   "juz_start": 21,
+   "juz_end": 21
+  },
+  {
+   "number": 31,
+   "source_file": "031.Luqman.mp3",
+   "is_dua": false,
+   "duration_seconds": 1121.21,
+   "original": {
+    "bytes": 17943450,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "65c877400c021cba28659212b269e6bf2ee2c26e7f1571a308878de69f2681dc"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/031.mp3",
+     "bytes": 6727536,
+     "sha256": "40ef2677168d276f4f7219aefdbcbb71487fec7cfe1d85104dce51e9262ba2a7",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/031.mp3",
+     "bytes": 4485168,
+     "sha256": "2095a9c64e9dd0ffd3859032aeb4708daffcacd89780dd8e014508ac89654367",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 31,
+   "surah_slug": "luqman",
+   "surah_name_en": "Luqman",
+   "surah_name_ar": "لقمان",
+   "surah_meaning_en": "Luqman",
+   "ayah_count": 34,
+   "revelation_type": "Meccan",
+   "juz_start": 21,
+   "juz_end": 21
+  },
+  {
+   "number": 32,
+   "source_file": "032.As-Sajda.mp3",
+   "is_dua": false,
+   "duration_seconds": 830.049,
+   "original": {
+    "bytes": 13284877,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "9823d021780a0ccb881e4f29d744a90d56efd0e7e0e704b242d1652cc01fe68e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/032.mp3",
+     "bytes": 4980672,
+     "sha256": "397291154e2c38807d8a3598603777c4ed8c4995838428fdd1f452f915a2c2a1",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/032.mp3",
+     "bytes": 3320496,
+     "sha256": "1333b44cade3279d6f90ac93645d83a74254075bcba507a7fd31b4fb9d588f5b",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 32,
+   "surah_slug": "as-sajdah",
+   "surah_name_en": "As-Sajdah",
+   "surah_name_ar": "السجدة",
+   "surah_meaning_en": "The Prostration",
+   "ayah_count": 30,
+   "revelation_type": "Meccan",
+   "juz_start": 21,
+   "juz_end": 21
+  },
+  {
+   "number": 33,
+   "source_file": "033.Al-Ahzab.mp3",
+   "is_dua": false,
+   "duration_seconds": 2759.218,
+   "original": {
+    "bytes": 44151581,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "d441a81e5a44fd0c8d56dc98f89c729533baf1019ce882d7b7fcebfee074bad6"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/033.mp3",
+     "bytes": 16555680,
+     "sha256": "170df649df33c27d37fe448b241a462cd3e1dfe86905e44eddc3b94cd4670744",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/033.mp3",
+     "bytes": 11037168,
+     "sha256": "2165b7dcbf83d1b1a85276d281cab264853dbdd436b82ca6f1847a8ecd49a3b4",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 33,
+   "surah_slug": "al-ahzab",
+   "surah_name_en": "Al-Ahzab",
+   "surah_name_ar": "الأحزاب",
+   "surah_meaning_en": "The Combined Forces",
+   "ayah_count": 73,
+   "revelation_type": "Medinan",
+   "juz_start": 21,
+   "juz_end": 22
+  },
+  {
+   "number": 34,
+   "source_file": "034.Saba.mp3",
+   "is_dua": false,
+   "duration_seconds": 1793.758,
+   "original": {
+    "bytes": 28704227,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "9708e31939bbcc05199b85f8c72141ca4cf24d9ac124240541a3f53fde039c49"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/034.mp3",
+     "bytes": 10762848,
+     "sha256": "417dd8cfaf2987514760b74eab4609afe044bd2f9dd9db50eb0c0687cb8e797e",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/034.mp3",
+     "bytes": 7175376,
+     "sha256": "2451a7fcb1e0da1acb62886b10a4b774d73a2a20266e1ebde3a26dce09478dae",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 34,
+   "surah_slug": "saba",
+   "surah_name_en": "Saba",
+   "surah_name_ar": "سبإ",
+   "surah_meaning_en": "Sheba",
+   "ayah_count": 54,
+   "revelation_type": "Meccan",
+   "juz_start": 22,
+   "juz_end": 22
+  },
+  {
+   "number": 35,
+   "source_file": "035.Fatir.mp3",
+   "is_dua": false,
+   "duration_seconds": 1677.278,
+   "original": {
+    "bytes": 26840547,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "31a8e229bcbc2635246d5394721dff0f3cee52da31d3e142c2fdd0afa0f419e5"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/035.mp3",
+     "bytes": 10064016,
+     "sha256": "6d9ffdc5831f0a82d6342c61ee76989822ab1c7decf7a9c49a6be09b28e9b7dd",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/035.mp3",
+     "bytes": 6709392,
+     "sha256": "75b190528038b4eff591db9f369f9b4bc418d9d3e4d04c23f10663a4475b0f24",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 35,
+   "surah_slug": "fatir",
+   "surah_name_en": "Fatir",
+   "surah_name_ar": "فاطر",
+   "surah_meaning_en": "Originator",
+   "ayah_count": 45,
+   "revelation_type": "Meccan",
+   "juz_start": 22,
+   "juz_end": 22
+  },
+  {
+   "number": 36,
+   "source_file": "036.Ya-Seen.mp3",
+   "is_dua": false,
+   "duration_seconds": 1607.166,
+   "original": {
+    "bytes": 25718745,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "73ed3c294b3c04e658880783a0ed5eedcee32673c50085a0332a1624823404e2"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/036.mp3",
+     "bytes": 9643248,
+     "sha256": "5442a373ed2474e9fb90790c30a18967bae65a326225128e01e472271407c0ad",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/036.mp3",
+     "bytes": 6429024,
+     "sha256": "dec42ccf0a0d289e614003b2b73e76f40b22f8765afea01ccddb517522636ced",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 36,
+   "surah_slug": "ya-sin",
+   "surah_name_en": "Ya-Sin",
+   "surah_name_ar": "يس",
+   "surah_meaning_en": "Ya-Sin",
+   "ayah_count": 83,
+   "revelation_type": "Meccan",
+   "juz_start": 22,
+   "juz_end": 23
+  },
+  {
+   "number": 37,
+   "source_file": "037.As-Saaffat.mp3",
+   "is_dua": false,
+   "duration_seconds": 2172.821,
+   "original": {
+    "bytes": 34769233,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "48c9a3db42bdd94b034fa1fbc0ac6b06971e45d2b452a605cf9ba1f99f308c07"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/037.mp3",
+     "bytes": 13037184,
+     "sha256": "518d5c7a050369cb2a8b7219443ae00d58776b91e3c0a2d77a29d0eee4de38b3",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/037.mp3",
+     "bytes": 8691552,
+     "sha256": "d7b72e5eff7a2ebdaf5b9a35264533c506f6e0b91231718284a235c54d39fe69",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 37,
+   "surah_slug": "as-saffat",
+   "surah_name_en": "As-Saffat",
+   "surah_name_ar": "الصافات",
+   "surah_meaning_en": "Those Who Set The Ranks",
+   "ayah_count": 182,
+   "revelation_type": "Meccan",
+   "juz_start": 23,
+   "juz_end": 23
+  },
+  {
+   "number": 38,
+   "source_file": "038.Sad.mp3",
+   "is_dua": false,
+   "duration_seconds": 1757.239,
+   "original": {
+    "bytes": 28119920,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "e0bd485c69c0b51017074c02feb76fcd442453ab1db3c4098ad2aad97d646261"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/038.mp3",
+     "bytes": 10543680,
+     "sha256": "8ef59c852c62b663cc3ff4dc036b85e13c06f5f57022516abe6a0ccd51019ac1",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/038.mp3",
+     "bytes": 7029216,
+     "sha256": "5cbf5e47fba27656f31fa9d1b9cdddefbff9ecb05969c7299f616c90232e1ddb",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 38,
+   "surah_slug": "sad",
+   "surah_name_en": "Sad",
+   "surah_name_ar": "ص",
+   "surah_meaning_en": "Sad",
+   "ayah_count": 88,
+   "revelation_type": "Meccan",
+   "juz_start": 23,
+   "juz_end": 23
+  },
+  {
+   "number": 39,
+   "source_file": "039.Az-Zumar.mp3",
+   "is_dua": false,
+   "duration_seconds": 2436.135,
+   "original": {
+    "bytes": 38982262,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "f601c56376471eee148876e46d46f9deb04a9bc0431fa386f8646edd5285c49a"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/039.mp3",
+     "bytes": 14617152,
+     "sha256": "dbd12ed97556f4909c4c18aeeaf8fd992e1012b4f32ad602befe045f79bc8b65",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/039.mp3",
+     "bytes": 9744912,
+     "sha256": "af0a298018c19afb72ba52e0d2a57694bd304356ce9050d8e8fa61aa6dc7ddee",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 39,
+   "surah_slug": "az-zumar",
+   "surah_name_en": "Az-Zumar",
+   "surah_name_ar": "الزمر",
+   "surah_meaning_en": "The Troops",
+   "ayah_count": 75,
+   "revelation_type": "Meccan",
+   "juz_start": 23,
+   "juz_end": 24
+  },
+  {
+   "number": 40,
+   "source_file": "040.Momen.mp3",
+   "is_dua": false,
+   "duration_seconds": 2590.754,
+   "original": {
+    "bytes": 41456162,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ee2e8066804e5daaffbfba06aa953a19aefd22a19609ee5e56a14eb98b173856"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/040.mp3",
+     "bytes": 15544800,
+     "sha256": "d463d7d2f0208e99aac926592edba9fad32d1b15e3b17aa8aacc913e7baad368",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/040.mp3",
+     "bytes": 10363392,
+     "sha256": "b9e033fefa912df4a46e822b03e869555d71324224e108a6286fc4b887d27f7d",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 40,
+   "surah_slug": "ghafir",
+   "surah_name_en": "Ghafir",
+   "surah_name_ar": "غافر",
+   "surah_meaning_en": "The Forgiver",
+   "ayah_count": 85,
+   "revelation_type": "Meccan",
+   "juz_start": 24,
+   "juz_end": 24
+  },
+  {
+   "number": 41,
+   "source_file": "041.H-Mim-A-Sajda.mp3",
+   "is_dua": false,
+   "duration_seconds": 1776.152,
+   "original": {
+    "bytes": 28422523,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "f92dc81783815f613c34ef8bf9a35745dfeb0a1307679ae390f5fc7def18917e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/041.mp3",
+     "bytes": 10657152,
+     "sha256": "0f09548d3c043129183226ed83ecc02af57d5951074dbf0b38cccc804d41cefa",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/041.mp3",
+     "bytes": 7104960,
+     "sha256": "dab30bc17f9d29f389ecb2f694f0464a524aeb0d3d024ae8cde3fa9a957c76e9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 41,
+   "surah_slug": "fussilat",
+   "surah_name_en": "Fussilat",
+   "surah_name_ar": "فصلت",
+   "surah_meaning_en": "Explained in Detail",
+   "ayah_count": 54,
+   "revelation_type": "Meccan",
+   "juz_start": 24,
+   "juz_end": 25
+  },
+  {
+   "number": 42,
+   "source_file": "042.Ash-Shura.mp3",
+   "is_dua": false,
+   "duration_seconds": 1827.796,
+   "original": {
+    "bytes": 29248828,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "2084072b9018893bf39f282d4aba2c37ca45165bada81c15c6f5b9bbad6b945f"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/042.mp3",
+     "bytes": 10967040,
+     "sha256": "d0c0e612c31a2c61fa2695b71f74212ab5c73381a06df3afe5a8a37a41695cbe",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/042.mp3",
+     "bytes": 7311456,
+     "sha256": "9165fc2809082d6d2819d5933aa646e1393f04d02c3f6b527185c802898c7dc1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 42,
+   "surah_slug": "ash-shura",
+   "surah_name_en": "Ash-Shura",
+   "surah_name_ar": "الشورى",
+   "surah_meaning_en": "Consultation",
+   "ayah_count": 53,
+   "revelation_type": "Meccan",
+   "juz_start": 25,
+   "juz_end": 25
+  },
+  {
+   "number": 43,
+   "source_file": "043.Az-Zukhruf.mp3",
+   "is_dua": false,
+   "duration_seconds": 1901.984,
+   "original": {
+    "bytes": 30435832,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4adb646b7c81c160276bb871ded10f20d89ee1e034c74d8c742657d46ddec413"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/043.mp3",
+     "bytes": 11412144,
+     "sha256": "796c385363c056eaf0fcf57467cfb0ddfdf1bc044eace039db6c72e9cd5a880f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/043.mp3",
+     "bytes": 7608240,
+     "sha256": "c8c9baefc0b2d2dfd4e0ba1325614190714ab3d4431247944a64b8666c2c8072",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 43,
+   "surah_slug": "az-zukhruf",
+   "surah_name_en": "Az-Zukhruf",
+   "surah_name_ar": "الزخرف",
+   "surah_meaning_en": "Gold Adornments",
+   "ayah_count": 89,
+   "revelation_type": "Meccan",
+   "juz_start": 25,
+   "juz_end": 25
+  },
+  {
+   "number": 44,
+   "source_file": "044.Ad-Dukhan.mp3",
+   "is_dua": false,
+   "duration_seconds": 857.712,
+   "original": {
+    "bytes": 13727496,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "96c04b3a932a3fb021a14d0160cfb0c2aaa5fe0a1c1d54cd3bb38cdd60e85a3d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/044.mp3",
+     "bytes": 5146560,
+     "sha256": "818aef7c7be9a103f1aea9701f6d87b061df28c2ecfd2ac3116a378f7b3771c7",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/044.mp3",
+     "bytes": 3431232,
+     "sha256": "e251edd2ea1ee911cba2c137de82c9482f9db109ca3dbe591957f2ff86c07ec4",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 44,
+   "surah_slug": "ad-dukhan",
+   "surah_name_en": "Ad-Dukhan",
+   "surah_name_ar": "الدخان",
+   "surah_meaning_en": "The Smoke",
+   "ayah_count": 59,
+   "revelation_type": "Meccan",
+   "juz_start": 25,
+   "juz_end": 25
+  },
+  {
+   "number": 45,
+   "source_file": "045.Al-Jathiya.mp3",
+   "is_dua": false,
+   "duration_seconds": 1042.059,
+   "original": {
+    "bytes": 16677034,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ab9378b8d83b5419ed6b1410fd6d56f3f07c44604416fd657f01e23e658368d7"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/045.mp3",
+     "bytes": 6252624,
+     "sha256": "9eda34812cb747d514041ac1718070e41580b6fbd1ed2e791b4850f78be9a7c9",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/045.mp3",
+     "bytes": 4168512,
+     "sha256": "1f4127bfbb264f4761220a4c26b00f89cb7447bf1953d8f968050ea747d94a1d",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 45,
+   "surah_slug": "al-jathiyah",
+   "surah_name_en": "Al-Jathiyah",
+   "surah_name_ar": "الجاثية",
+   "surah_meaning_en": "The Crouching",
+   "ayah_count": 37,
+   "revelation_type": "Meccan",
+   "juz_start": 25,
+   "juz_end": 25
+  },
+  {
+   "number": 46,
+   "source_file": "046.Al-Ahqaf.mp3",
+   "is_dua": false,
+   "duration_seconds": 1353.229,
+   "original": {
+    "bytes": 21655764,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "498f6a50c8589cf473cd33e06d67d0a3da164bfae1679c5e199aeb8d04d577ea"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/046.mp3",
+     "bytes": 8119728,
+     "sha256": "6973847f4f783deed1c9624ded05615e87f4a6d838055c85c56a1def0a529de3",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/046.mp3",
+     "bytes": 5413248,
+     "sha256": "e4acb476371b8d4436c8628b11a1e84745b95c1619e5f9779a3a5e31bc8c24f2",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 46,
+   "surah_slug": "al-ahqaf",
+   "surah_name_en": "Al-Ahqaf",
+   "surah_name_ar": "الأحقاف",
+   "surah_meaning_en": "The Wind-Curved Sandhills",
+   "ayah_count": 35,
+   "revelation_type": "Meccan",
+   "juz_start": 26,
+   "juz_end": 26
+  },
+  {
+   "number": 47,
+   "source_file": "047.Mohammad.mp3",
+   "is_dua": false,
+   "duration_seconds": 1223.087,
+   "original": {
+    "bytes": 19573491,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8ecb0c8b0666d3665d088f28d13e7568ba9086dbca445c949261fe0b547a9c93"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/047.mp3",
+     "bytes": 7338816,
+     "sha256": "6b21f939f08d827c55b576fcd0455f7f87d9fa9616cd77c649ee8ac4adb5d688",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/047.mp3",
+     "bytes": 4892688,
+     "sha256": "38d341cbe2ea78a7299af0e95e80cc98dfd4dfe4c0dc91b9c966282f4c19c9f9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 47,
+   "surah_slug": "muhammad",
+   "surah_name_en": "Muhammad",
+   "surah_name_ar": "محمد",
+   "surah_meaning_en": "Muhammad",
+   "ayah_count": 38,
+   "revelation_type": "Medinan",
+   "juz_start": 26,
+   "juz_end": 26
+  },
+  {
+   "number": 48,
+   "source_file": "048.Al-Fath.mp3",
+   "is_dua": false,
+   "duration_seconds": 1236.383,
+   "original": {
+    "bytes": 19786232,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "79b86f498d8b4c4a002ee6982ba565df9581548061824ebd2ab68ba592faabcc"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/048.mp3",
+     "bytes": 7418592,
+     "sha256": "85e92faa8bebe46d073f88822c9f4a125a94e86d381b34b16cec8cb89c97b17d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/048.mp3",
+     "bytes": 4945824,
+     "sha256": "2580df3bef224852b3135c86276655b2418f6a5d90d88a410476480675d53a09",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 48,
+   "surah_slug": "al-fath",
+   "surah_name_en": "Al-Fath",
+   "surah_name_ar": "الفتح",
+   "surah_meaning_en": "The Victory",
+   "ayah_count": 29,
+   "revelation_type": "Medinan",
+   "juz_start": 26,
+   "juz_end": 26
+  },
+  {
+   "number": 49,
+   "source_file": "049.Al-Hujraat.mp3",
+   "is_dua": false,
+   "duration_seconds": 738.176,
+   "original": {
+    "bytes": 11814915,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8da1b084a3373cc250c2695afdfda33ccca30eaba7a3f6c2f99ae30f9d39e75e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/049.mp3",
+     "bytes": 4429440,
+     "sha256": "43f1088f5cef73310bc2c8654406e6fc9946c1acfd54fd02e23837f704171842",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/049.mp3",
+     "bytes": 2953008,
+     "sha256": "fc02b8143f569aff83211ea96045ea61748758e9001193855e692bf0a6af0b5d",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 49,
+   "surah_slug": "al-hujurat",
+   "surah_name_en": "Al-Hujurat",
+   "surah_name_ar": "الحجرات",
+   "surah_meaning_en": "The Rooms",
+   "ayah_count": 18,
+   "revelation_type": "Medinan",
+   "juz_start": 26,
+   "juz_end": 26
+  },
+  {
+   "number": 50,
+   "source_file": "050.Qaf.mp3",
+   "is_dua": false,
+   "duration_seconds": 876.573,
+   "original": {
+    "bytes": 14029262,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "b6be8675978da3a8d3422886be06a935a8f132349f08449a37a6262ec021b931"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/050.mp3",
+     "bytes": 5259744,
+     "sha256": "00aa1c2f27741dd3a21b666cdd414885c20de944eb45c3e631b420b75360792f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/050.mp3",
+     "bytes": 3506688,
+     "sha256": "4ba8197db850804feefaa4a86d51f5ca7bbbc40b3933011e11fd85c29a1c4fe1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 50,
+   "surah_slug": "qaf",
+   "surah_name_en": "Qaf",
+   "surah_name_ar": "ق",
+   "surah_meaning_en": "Qaf",
+   "ayah_count": 45,
+   "revelation_type": "Meccan",
+   "juz_start": 26,
+   "juz_end": 26
+  },
+  {
+   "number": 51,
+   "source_file": "051.Adh-Dhariyat.mp3",
+   "is_dua": false,
+   "duration_seconds": 867.195,
+   "original": {
+    "bytes": 13879215,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "1fb4f52c075a538578f47129ced4e3092421514eb5e6ff2451aa47a37ae003cc"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/051.mp3",
+     "bytes": 5203440,
+     "sha256": "77596defe7e55cb01a9caf6f8ad3b7cb4bade1168cb8d860ed326bbfd96c85d7",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/051.mp3",
+     "bytes": 3469104,
+     "sha256": "317ef683fce2d991070445b6bbd7f5d4347cc234e73196f493383c2ff57e1461",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 51,
+   "surah_slug": "adh-dhariyat",
+   "surah_name_en": "Adh-Dhariyat",
+   "surah_name_ar": "الذاريات",
+   "surah_meaning_en": "The Winnowing Winds",
+   "ayah_count": 60,
+   "revelation_type": "Meccan",
+   "juz_start": 26,
+   "juz_end": 27
+  },
+  {
+   "number": 52,
+   "source_file": "052.At-Tur.mp3",
+   "is_dua": false,
+   "duration_seconds": 767.694,
+   "original": {
+    "bytes": 12287208,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8e6ef10ffc654636ed4e09744d7201a384553e144d0c5fb178a8cc20907c32ae"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/052.mp3",
+     "bytes": 4606416,
+     "sha256": "a91bf4ecdaec3c392e661d5254ae71057eaa2a4b9985aba92c5c6191e98e627f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/052.mp3",
+     "bytes": 3071088,
+     "sha256": "f3ceae1672d8253d161598cea7e0ba246bb18750060f0fec37257f39f58b4b13",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 52,
+   "surah_slug": "at-tur",
+   "surah_name_en": "At-Tur",
+   "surah_name_ar": "الطور",
+   "surah_meaning_en": "The Mount",
+   "ayah_count": 49,
+   "revelation_type": "Meccan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 53,
+   "source_file": "053.An-Najm.mp3",
+   "is_dua": false,
+   "duration_seconds": 937.987,
+   "original": {
+    "bytes": 15011884,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "6adc6d9b7820bd1cdc328d10a52bb530bc358ec7bc35592858d2bdcb3b9bd562"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/053.mp3",
+     "bytes": 5628240,
+     "sha256": "677170288275a5ef26bcc38d46ad605c5401db669ef8ce7a77d4f4e30ce009e8",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/053.mp3",
+     "bytes": 3752208,
+     "sha256": "c966c64036c67740e91f7b097831587a67848f2ef88b57959d172490d5ddc584",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 53,
+   "surah_slug": "an-najm",
+   "surah_name_en": "An-Najm",
+   "surah_name_ar": "النجم",
+   "surah_meaning_en": "The Star",
+   "ayah_count": 62,
+   "revelation_type": "Meccan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 54,
+   "source_file": "054.Al-Qamar.mp3",
+   "is_dua": false,
+   "duration_seconds": 847.969,
+   "original": {
+    "bytes": 13571597,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "bf1027d291dabeb454e223cacd4d69fa14e10860c7c390392f289dfb824e4e5d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/054.mp3",
+     "bytes": 5088096,
+     "sha256": "88f375b6dfb6ad5485bb1f91166df4739280c6751527375caf5700921845c002",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/054.mp3",
+     "bytes": 3392208,
+     "sha256": "81c23e94aa86cbb25c024b8fa3ff9deefe88d2a4cd70f05875a5141c02f289cc",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 54,
+   "surah_slug": "al-qamar",
+   "surah_name_en": "Al-Qamar",
+   "surah_name_ar": "القمر",
+   "surah_meaning_en": "The Moon",
+   "ayah_count": 55,
+   "revelation_type": "Meccan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 55,
+   "source_file": "055.Ar-Rahman.mp3",
+   "is_dua": false,
+   "duration_seconds": 935.401,
+   "original": {
+    "bytes": 14970506,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "357bee63e79dd007641339cd8edbead46e55a3712f1c8d971b57df7b500bf496"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/055.mp3",
+     "bytes": 5612688,
+     "sha256": "0911b2c82bbcc56af8f860c304ea2d9a0a98fb31d4a5d7551f5610ac66af76e5",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/055.mp3",
+     "bytes": 3741984,
+     "sha256": "f8774f21ddf745c0c80b030894cbbb2abc816f49df2f5066966961d2d40c90b7",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 55,
+   "surah_slug": "ar-rahman",
+   "surah_name_en": "Ar-Rahman",
+   "surah_name_ar": "الرحمن",
+   "surah_meaning_en": "The Most Merciful",
+   "ayah_count": 78,
+   "revelation_type": "Medinan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 56,
+   "source_file": "056.Al-Waqia.mp3",
+   "is_dua": false,
+   "duration_seconds": 937.203,
+   "original": {
+    "bytes": 14999346,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "aade1298661178f215a867453a81cbc7ed8d7444d9102facd354a5afd484499e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/056.mp3",
+     "bytes": 5623488,
+     "sha256": "53e4124e1154dadd49d59438a893e1e1165228b5bd9a72c46b09d66e7a7342b0",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/056.mp3",
+     "bytes": 3749184,
+     "sha256": "ad1b27b8cda08d57610c8dd1b4cd98c3b28c8fcc34cea372aeadbe31ccb2323e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 56,
+   "surah_slug": "al-waqiah",
+   "surah_name_en": "Al-Waqi'ah",
+   "surah_name_ar": "الواقعة",
+   "surah_meaning_en": "The Inevitable",
+   "ayah_count": 96,
+   "revelation_type": "Meccan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 57,
+   "source_file": "057.Al-Hadid.mp3",
+   "is_dua": false,
+   "duration_seconds": 1293.592,
+   "original": {
+    "bytes": 20701563,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "31ba52a2b905ebd4f4c0fb415a07c536571c188e2fc04e148af9b3f4eef5d1ac"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/057.mp3",
+     "bytes": 7761888,
+     "sha256": "51ca91d7760e53ef9f3e2fb4a4a9917867f7099589a157e66ff79cc7d91e4018",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/057.mp3",
+     "bytes": 5174640,
+     "sha256": "5d73cbcc4e679aca591a2d782f373e9e7d99343e7a2470e82576f6b1f2860b51",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 57,
+   "surah_slug": "al-hadid",
+   "surah_name_en": "Al-Hadid",
+   "surah_name_ar": "الحديد",
+   "surah_meaning_en": "The Iron",
+   "ayah_count": 29,
+   "revelation_type": "Medinan",
+   "juz_start": 27,
+   "juz_end": 27
+  },
+  {
+   "number": 58,
+   "source_file": "058.Al-Mujadila.mp3",
+   "is_dua": false,
+   "duration_seconds": 981.925,
+   "original": {
+    "bytes": 15714892,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "1a27c0df5c7c1dbfae1b58c7478690ae7bc4769d554f2e352fbc1af0d40f3dc5"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/058.mp3",
+     "bytes": 5891904,
+     "sha256": "5f22018071ffc63148c4ebe66e2c26e40c10284b7e3d2db686bb7de180a60a16",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/058.mp3",
+     "bytes": 3928032,
+     "sha256": "f1a74904a5eecb671b6184be7f397c0056d00ce206831f997e2961e658749600",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 58,
+   "surah_slug": "al-mujadila",
+   "surah_name_en": "Al-Mujadila",
+   "surah_name_ar": "المجادلة",
+   "surah_meaning_en": "The Pleading Woman",
+   "ayah_count": 22,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 59,
+   "source_file": "059.Al-Hashr.mp3",
+   "is_dua": false,
+   "duration_seconds": 960.739,
+   "original": {
+    "bytes": 15375927,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "72e31e5daee79f39d0a9f851067e795a02ec41c55b4e7af69afa8ad039ba2c80"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/059.mp3",
+     "bytes": 5764752,
+     "sha256": "98594e67d27df1f70b2fbdb84ad95d17e11693b400379619e306385cff8f542f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/059.mp3",
+     "bytes": 3843216,
+     "sha256": "c0a51fede0839ffe8bb9e0d094abf557cd51e8c419dfdd3bae95255cfaacaab6",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 59,
+   "surah_slug": "al-hashr",
+   "surah_name_en": "Al-Hashr",
+   "surah_name_ar": "الحشر",
+   "surah_meaning_en": "The Exile",
+   "ayah_count": 24,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 60,
+   "source_file": "060.Al-Mumtahina.mp3",
+   "is_dua": false,
+   "duration_seconds": 787.887,
+   "original": {
+    "bytes": 12610291,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "931731cbb378598c3a77e6c0933379947128f3d76ec042fb093cb862a146b202"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/060.mp3",
+     "bytes": 4727664,
+     "sha256": "51126407bfef639d10fc53a5feae1b0806e9450d2e9b6afa2e47e3e14d1aec1f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/060.mp3",
+     "bytes": 3151872,
+     "sha256": "039e5ea49ef335ada48ea45965c145a44611b3efa680d93ad04a1304449eca55",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 60,
+   "surah_slug": "al-mumtahanah",
+   "surah_name_en": "Al-Mumtahanah",
+   "surah_name_ar": "الممتحنة",
+   "surah_meaning_en": "She That Is To Be Examined",
+   "ayah_count": 13,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 61,
+   "source_file": "061.As-Saff.mp3",
+   "is_dua": false,
+   "duration_seconds": 498.294,
+   "original": {
+    "bytes": 7976795,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "2524d5de93aff620df5d5fa7ded38fe627f8e299878dbe99dbc22c2d130e9d35"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/061.mp3",
+     "bytes": 2990016,
+     "sha256": "88d9f86705397bdc0b9b8d43fdc524064def9a36eee609a3df5ff245a89a72a9",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/061.mp3",
+     "bytes": 1993536,
+     "sha256": "66359b6a09a0f6384aeb247ae8f68bc299dc2a9d06d43c07494cb41f60ee492e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 61,
+   "surah_slug": "as-saff",
+   "surah_name_en": "As-Saff",
+   "surah_name_ar": "الصف",
+   "surah_meaning_en": "The Ranks",
+   "ayah_count": 14,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 62,
+   "source_file": "062.Al-Jumua.mp3",
+   "is_dua": false,
+   "duration_seconds": 368.465,
+   "original": {
+    "bytes": 5899538,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "d71b61d2734d89297d32997646ec25ae3ca262a89140329598434677fd5884d1"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/062.mp3",
+     "bytes": 2211120,
+     "sha256": "982161f279c2dad72a44d225835ea1d159b2250911c06e225848d3818221ffd6",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/062.mp3",
+     "bytes": 1474128,
+     "sha256": "236f1fdbbc573f2fa9bcb7b378c138b5cd38ec3bb4349e84cde135a727f04abf",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 62,
+   "surah_slug": "al-jumuah",
+   "surah_name_en": "Al-Jumu'ah",
+   "surah_name_ar": "الجمعة",
+   "surah_meaning_en": "Friday",
+   "ayah_count": 11,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 63,
+   "source_file": "063.Al-Munafiqoon.mp3",
+   "is_dua": false,
+   "duration_seconds": 414.493,
+   "original": {
+    "bytes": 6635982,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ca9c5bb4d65d2326db43a336d5aeefe95cc2b914fc8e3f33e1226d331a8cce75"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/063.mp3",
+     "bytes": 2487312,
+     "sha256": "311f5cf44290db3e285ecfae16f4ae44c08586dab096ee2a6548a415971014ee",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/063.mp3",
+     "bytes": 1658304,
+     "sha256": "e854197437d96552e3decfff38071864568e6a71e6bac8400ed8fa03a25386a7",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 63,
+   "surah_slug": "al-munafiqun",
+   "surah_name_en": "Al-Munafiqun",
+   "surah_name_ar": "المنافقون",
+   "surah_meaning_en": "The Hypocrites",
+   "ayah_count": 11,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 64,
+   "source_file": "064.At-Taghabun.mp3",
+   "is_dua": false,
+   "duration_seconds": 562.947,
+   "original": {
+    "bytes": 9011244,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4fb5f37060037806518a44cb53e558bb608348774cb9358919f9d9667da5a395"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/064.mp3",
+     "bytes": 3377952,
+     "sha256": "f4b9da6c0fdab96f68a2d81aac6b07a344f0e7fc705e57e197711605e65d3f1b",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/064.mp3",
+     "bytes": 2252160,
+     "sha256": "ebef4e3924544649871bd96d99917a25a2e2eda2e6b81ae676bf27aff0635969",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 64,
+   "surah_slug": "at-taghabun",
+   "surah_name_en": "At-Taghabun",
+   "surah_name_ar": "التغابن",
+   "surah_meaning_en": "Mutual Disillusion",
+   "ayah_count": 18,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 65,
+   "source_file": "065.At-Talaq.mp3",
+   "is_dua": false,
+   "duration_seconds": 607.172,
+   "original": {
+    "bytes": 9718849,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "872bfcd93c88adf8a1d6686916a41ed834a2eaf388a869b4acc2d554c9c94141"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/065.mp3",
+     "bytes": 3643344,
+     "sha256": "5fd1d0c4f095f842855e5fc8897a7f9202cb3d2b646c1c943c63e8f846ac9bee",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/065.mp3",
+     "bytes": 2428992,
+     "sha256": "91d51a273ff9ca74d02a5f83a6aec0867c119eab8d02024aac9124addaec57dc",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 65,
+   "surah_slug": "at-talaq",
+   "surah_name_en": "At-Talaq",
+   "surah_name_ar": "الطلاق",
+   "surah_meaning_en": "Divorce",
+   "ayah_count": 12,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 66,
+   "source_file": "066.At-Tahrim.mp3",
+   "is_dua": false,
+   "duration_seconds": 566.082,
+   "original": {
+    "bytes": 9061400,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "692d2b3663847d5b415fbc13ebba9e57752f6c9e3694b3db5180a3f53edf3530"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/066.mp3",
+     "bytes": 3396816,
+     "sha256": "20dc9ca5731f8d7ce05ed2e2c753d1d50dcdfecbfcbc4ac27bc95efc06e86fe5",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/066.mp3",
+     "bytes": 2264688,
+     "sha256": "11c213b7749d545cd7bd68cb0bf4278b690ebf8ca628cecb05353b0c6fb8e397",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 66,
+   "surah_slug": "at-tahrim",
+   "surah_name_en": "At-Tahrim",
+   "surah_name_ar": "التحريم",
+   "surah_meaning_en": "Prohibition",
+   "ayah_count": 12,
+   "revelation_type": "Medinan",
+   "juz_start": 28,
+   "juz_end": 28
+  },
+  {
+   "number": 67,
+   "source_file": "067.Al-Mulk.mp3",
+   "is_dua": false,
+   "duration_seconds": 671.721,
+   "original": {
+    "bytes": 10751626,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "de874a1a73f1d73122f4043997622d653e8e59671414d7328e23a54f7f71f1da"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/067.mp3",
+     "bytes": 4030704,
+     "sha256": "ea0d5d76c3e209a9129f8fafd6116c4a53349610d4fe71cde559d38aa281af66",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/067.mp3",
+     "bytes": 2687184,
+     "sha256": "b84b4ff4d35648e3fd6ddca0bf2d48135c9891a5ae7a102f3ab002c04b3e635e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 67,
+   "surah_slug": "al-mulk",
+   "surah_name_en": "Al-Mulk",
+   "surah_name_ar": "الملك",
+   "surah_meaning_en": "The Sovereignty",
+   "ayah_count": 30,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 68,
+   "source_file": "068.Al-Qalam.mp3",
+   "is_dua": false,
+   "duration_seconds": 671.982,
+   "original": {
+    "bytes": 10755806,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "cef53a0f0b12b8a75c52ca3ded7f5cfe237b4cf4f7e4ab0c4ca37102f129d883"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/068.mp3",
+     "bytes": 4032144,
+     "sha256": "8bef66e899eaf453cb05861e7d12866bed240d4b709f405be9588796155908c0",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/068.mp3",
+     "bytes": 2688192,
+     "sha256": "186b5b01f9b56ee50c9478c8b238f2a014ed4a2b1f6682ed724d51ffe5c18569",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 68,
+   "surah_slug": "al-qalam",
+   "surah_name_en": "Al-Qalam",
+   "surah_name_ar": "القلم",
+   "surah_meaning_en": "The Pen",
+   "ayah_count": 52,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 69,
+   "source_file": "069.Al-Haaqqa.mp3",
+   "is_dua": false,
+   "duration_seconds": 582.774,
+   "original": {
+    "bytes": 9328475,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "614c7134c89c401cf7ca29cad6c3c1806dfb8eb1977e516d73de14e5a42c4531"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/069.mp3",
+     "bytes": 3496896,
+     "sha256": "ec3e72cb1e5f855628cfbf3841a87033dd460a19447096649bffabc25509257a",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/069.mp3",
+     "bytes": 2331360,
+     "sha256": "0e75097cd9a28c5601c42cba9d9f1de103c751ce12759cfdb6d282f0a08fd469",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 69,
+   "surah_slug": "al-haqqah",
+   "surah_name_en": "Al-Haqqah",
+   "surah_name_ar": "الحاقة",
+   "surah_meaning_en": "The Reality",
+   "ayah_count": 52,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 70,
+   "source_file": "070.Al-Maarij.mp3",
+   "is_dua": false,
+   "duration_seconds": 504.615,
+   "original": {
+    "bytes": 8077942,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "c078950ae34e8995ac9f0939b75c8c227836ca4aa02ef19b86da3bf9e1d5cfe3"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/070.mp3",
+     "bytes": 3028032,
+     "sha256": "d1baaf3dae7fff1941a8b94dc8c287f98f25c1b64339404a8d4556c40a4fc2e7",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/070.mp3",
+     "bytes": 2018736,
+     "sha256": "4f3d1d6b3ff0a7fe75bf13d629a3d50f33430486ae7677b10937f5f652316516",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 70,
+   "surah_slug": "al-maarij",
+   "surah_name_en": "Al-Ma'arij",
+   "surah_name_ar": "المعارج",
+   "surah_meaning_en": "The Ascending Stairways",
+   "ayah_count": 44,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 71,
+   "source_file": "071.Noh.mp3",
+   "is_dua": false,
+   "duration_seconds": 489.203,
+   "original": {
+    "bytes": 7831346,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "42fe48248a97cf15a5216620e47bf7f69e5be77aac124ca8c862ce9547d2651c"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/071.mp3",
+     "bytes": 2935584,
+     "sha256": "5469f541663e28d63aca4ae7a4a668a18db1e0c777036ea49eacf09b6cba7cb1",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/071.mp3",
+     "bytes": 1957104,
+     "sha256": "e797cf6fee8bc9a1f0f5cec67e8d93c98e8460699323ff458ae76241378ad97e",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 71,
+   "surah_slug": "nuh",
+   "surah_name_en": "Nuh",
+   "surah_name_ar": "نوح",
+   "surah_meaning_en": "Noah",
+   "ayah_count": 28,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 72,
+   "source_file": "072.Al-Jinn.mp3",
+   "is_dua": false,
+   "duration_seconds": 596.331,
+   "original": {
+    "bytes": 9545396,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "9d99a17e60c7c56a7232c5a6c25b8f2533c7885cdb085538d0cf85588296bd4c"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/072.mp3",
+     "bytes": 3578256,
+     "sha256": "c56c45428bbb8f29492794734cd77747c22af772a4cd6ca55be3fadf303d3a89",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/072.mp3",
+     "bytes": 2385648,
+     "sha256": "9e2bfa360e476553cb56728e924fdbdc6841290827096610e1f1179d60afc8e8",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 72,
+   "surah_slug": "al-jinn",
+   "surah_name_en": "Al-Jinn",
+   "surah_name_ar": "الجن",
+   "surah_meaning_en": "The Jinn",
+   "ayah_count": 28,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 73,
+   "source_file": "073.Al-Muzzammil.mp3",
+   "is_dua": false,
+   "duration_seconds": 463.682,
+   "original": {
+    "bytes": 7423000,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "2d3a9d9d0068da3bc7559e2473c83534d587ecc13142ba3245c0e6e6ef787e4a"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/073.mp3",
+     "bytes": 2782368,
+     "sha256": "3de9b46ed07608d0bc333c871b47c2241a46db38b8e04ca187f9ee445535d0f1",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/073.mp3",
+     "bytes": 1855008,
+     "sha256": "e0a810de293fea45e175c922d14358b4e4e66ab649af0bfb05058c2277f56480",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 73,
+   "surah_slug": "al-muzzammil",
+   "surah_name_en": "Al-Muzzammil",
+   "surah_name_ar": "المزمل",
+   "surah_meaning_en": "The Enshrouded One",
+   "ayah_count": 20,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 74,
+   "source_file": "074.Al-Muddaththir.mp3",
+   "is_dua": false,
+   "duration_seconds": 589.513,
+   "original": {
+    "bytes": 9436309,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8cedbd952508a2055dd3971fe3ed846f622bcb8c5155b9c27d0979e6aa3cb711"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/074.mp3",
+     "bytes": 3537360,
+     "sha256": "63db638ed265616fa3ad000edc1a98ac264ac8aea3307cbe1b78e0d54e089cd1",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/074.mp3",
+     "bytes": 2358432,
+     "sha256": "b9a0faa3558be9bf6d5e625bf4da61d80cf41c0b748e779475203cc0df0ac5ab",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 74,
+   "surah_slug": "al-muddathir",
+   "surah_name_en": "Al-Muddathir",
+   "surah_name_ar": "المدثر",
+   "surah_meaning_en": "The Cloaked One",
+   "ayah_count": 56,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 75,
+   "source_file": "075.Al-Qiyama.mp3",
+   "is_dua": false,
+   "duration_seconds": 410.339,
+   "original": {
+    "bytes": 6569527,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "57ca1d5cd5586ec228609c2e729b6c60be97f434246cda4cfec5b9b625cbd8a6"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/075.mp3",
+     "bytes": 2462400,
+     "sha256": "8483677216d63a3a63372751af23f848b45fd74e6775435f3f3b8441e4ced583",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/075.mp3",
+     "bytes": 1641744,
+     "sha256": "84dee727a61aa686afd90bd9e6f941e50436945fb4d0b5cfdb7011ddd1b85e4a",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 75,
+   "surah_slug": "al-qiyamah",
+   "surah_name_en": "Al-Qiyamah",
+   "surah_name_ar": "القيامة",
+   "surah_meaning_en": "The Resurrection",
+   "ayah_count": 40,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 76,
+   "source_file": "076.Al-Dahar.mp3",
+   "is_dua": false,
+   "duration_seconds": 598.212,
+   "original": {
+    "bytes": 9575489,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8344aaaaffe455aab17d3c62ec6a8ee34da76c802b7d00f166cde961cc35c91d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/076.mp3",
+     "bytes": 3589632,
+     "sha256": "ff523033c72ef77ecd6ddf4af631f14602c2c25b4873eb575ab58033ced8e32f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/076.mp3",
+     "bytes": 2393136,
+     "sha256": "6ce1c037046fdbb6cae8b305ba4021650e5ef9c877201418fb68db62d46bd7f1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 76,
+   "surah_slug": "al-insan",
+   "surah_name_en": "Al-Insan",
+   "surah_name_ar": "الإنسان",
+   "surah_meaning_en": "Man",
+   "ayah_count": 31,
+   "revelation_type": "Medinan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 77,
+   "source_file": "077.Al-Mursalat.mp3",
+   "is_dua": false,
+   "duration_seconds": 469.507,
+   "original": {
+    "bytes": 7516204,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "25a1a7d64ee6fa8e502c4ea864f090faaae39905747aeeff8dc760dfcb791d56"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/077.mp3",
+     "bytes": 2817360,
+     "sha256": "30207b8330769703dc9c59490a12a0006a11fb8f3d066a0c6dd9634cdf4d7142",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/077.mp3",
+     "bytes": 1878336,
+     "sha256": "c718e9a650bded110bcf5aa193aeb4762ad7da6c0d777359de6433b477936ae8",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 77,
+   "surah_slug": "al-mursalat",
+   "surah_name_en": "Al-Mursalat",
+   "surah_name_ar": "المرسلات",
+   "surah_meaning_en": "The Emissaries",
+   "ayah_count": 50,
+   "revelation_type": "Meccan",
+   "juz_start": 29,
+   "juz_end": 29
+  },
+  {
+   "number": 78,
+   "source_file": "078.An-Naba.mp3",
+   "is_dua": false,
+   "duration_seconds": 457.229,
+   "original": {
+    "bytes": 7319764,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "b27fdc52b8cc6d89368cfd27100a16ba03906eab4e822916ec1de7c0836b857b"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/078.mp3",
+     "bytes": 2743632,
+     "sha256": "ed20b0a21068247b2cb439c4a5aceb3d59552c77dee55973660e71d6254b92cd",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/078.mp3",
+     "bytes": 1829232,
+     "sha256": "bb640ecc2288b601b3c22e44d0737751f380205ed54a784ed39f2cdc3e3d2c63",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 78,
+   "surah_slug": "an-naba",
+   "surah_name_en": "An-Naba",
+   "surah_name_ar": "النبأ",
+   "surah_meaning_en": "The Tidings",
+   "ayah_count": 40,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 79,
+   "source_file": "079.An-Naziat.mp3",
+   "is_dua": false,
+   "duration_seconds": 456.367,
+   "original": {
+    "bytes": 7305971,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "1d3bbeeb9ffd6d14054bec6fac0d628ac2be5aa396e0d7fb391fd8b25f07e3a2"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/079.mp3",
+     "bytes": 2738448,
+     "sha256": "c6f0cbe22fea535fb7dc07e3da9aaed107cae787bdf349ed81b37a85e95de708",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/079.mp3",
+     "bytes": 1825776,
+     "sha256": "8c137dc9e5097a17e320c711593eaf8a2ef47dab4e1b7cf04c20a4b6940512d9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 79,
+   "surah_slug": "an-naziat",
+   "surah_name_en": "An-Nazi'at",
+   "surah_name_ar": "النازعات",
+   "surah_meaning_en": "Those Who Drag Forth",
+   "ayah_count": 46,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 80,
+   "source_file": "080.Abasa.mp3",
+   "is_dua": false,
+   "duration_seconds": 354.908,
+   "original": {
+    "bytes": 5682617,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "82fc501ce51d7c3eb67115677790bf9c50aef34a14e8781c70bbaa51f75156c0"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/080.mp3",
+     "bytes": 2129760,
+     "sha256": "1240f3a1a230288a4c8f2201da5f908e7d16226904856b6e73e5bf1ffc0078e5",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/080.mp3",
+     "bytes": 1419984,
+     "sha256": "96684a698a4438e013c1166589ad85e5a5d105d9631dd2f00ee6ccf60b9ec668",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 80,
+   "surah_slug": "abasa",
+   "surah_name_en": "Abasa",
+   "surah_name_ar": "عبس",
+   "surah_meaning_en": "He Frowned",
+   "ayah_count": 42,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 81,
+   "source_file": "081.At-Takwir.mp3",
+   "is_dua": false,
+   "duration_seconds": 262.199,
+   "original": {
+    "bytes": 4199280,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "346b153991acb423463abebccee1c2f7e3d82b9f5673abea839c40aa9a859d21"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/081.mp3",
+     "bytes": 1573488,
+     "sha256": "716e6fe56960fea9e82f56f8119142792addcd52cdd4ec60f380cc50ee4f8cf2",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/081.mp3",
+     "bytes": 1049184,
+     "sha256": "65aa8600902ab25ca4affb49b586999583ea89a125f8e21959bea7cc65e06fc9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 81,
+   "surah_slug": "at-takwir",
+   "surah_name_en": "At-Takwir",
+   "surah_name_ar": "التكوير",
+   "surah_meaning_en": "The Overthrowing",
+   "ayah_count": 29,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 82,
+   "source_file": "082.Al-Infitar.mp3",
+   "is_dua": false,
+   "duration_seconds": 204.39,
+   "original": {
+    "bytes": 3274337,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "0d2bbf80143224125982898c0bf63c8dcda18012f67d39c680de7fc2cc09d6b4"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/082.mp3",
+     "bytes": 1226592,
+     "sha256": "bf4c8b271158f3dd4c4dd75ec21327a997cc3227340d5919c28cf2bcd2182a93",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/082.mp3",
+     "bytes": 817920,
+     "sha256": "57f0dde18a57b5c88c36205bdc4fde0dcb7a600032e136a1bf2f3ebca05f2e75",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 82,
+   "surah_slug": "al-infitar",
+   "surah_name_en": "Al-Infitar",
+   "surah_name_ar": "الانفطار",
+   "surah_meaning_en": "The Cleaving",
+   "ayah_count": 19,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 83,
+   "source_file": "083.Al-Mutaffifin.mp3",
+   "is_dua": false,
+   "duration_seconds": 407.309,
+   "original": {
+    "bytes": 6521044,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "77b0d28a1b28ccc36df83b33b81f455bcf4cd6b053b244d81b6a97117be9dd3d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/083.mp3",
+     "bytes": 2444112,
+     "sha256": "d92266d1475341f0cab823e5ce776eed97ba80f2f2d85293d29c050cb2722e18",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/083.mp3",
+     "bytes": 1629504,
+     "sha256": "652118fa6da77828e4129633107e31361b5abf7c22f50f7170b7acc8ed1c5b07",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 83,
+   "surah_slug": "al-mutaffifin",
+   "surah_name_en": "Al-Mutaffifin",
+   "surah_name_ar": "المطففين",
+   "surah_meaning_en": "Defrauding",
+   "ayah_count": 36,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 84,
+   "source_file": "084.Al-Inshiqaq.mp3",
+   "is_dua": false,
+   "duration_seconds": 297.308,
+   "original": {
+    "bytes": 4761017,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "8f3d2d1c1cac1c4ce13d54675fdf6294a77681ee99627caa5e1c5ab39e9b32ed"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/084.mp3",
+     "bytes": 1784160,
+     "sha256": "32bb4321121d5586273b9280112235bf6e11046536c904d1da2a27b7e3a59d51",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/084.mp3",
+     "bytes": 1189584,
+     "sha256": "f2c2adadb132b38a5fdb1198eda78012e759e3b7fbcf4c95bdc54405ee23846f",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 84,
+   "surah_slug": "al-inshiqaq",
+   "surah_name_en": "Al-Inshiqaq",
+   "surah_name_ar": "الانشقاق",
+   "surah_meaning_en": "The Splitting Open",
+   "ayah_count": 25,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 85,
+   "source_file": "085.Al-Burooj.mp3",
+   "is_dua": false,
+   "duration_seconds": 276.462,
+   "original": {
+    "bytes": 4427486,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ccc545e0af52d440e0d7ce9e8f520a30b5616704a87a922fb8f4bbd6ed74fef0"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/085.mp3",
+     "bytes": 1659024,
+     "sha256": "1f2384b50a6859edd6bf44edb3d7602c1e33a81740e56a00306c9077d853db50",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/085.mp3",
+     "bytes": 1106208,
+     "sha256": "1fda843305e3e8b5b054edb50fa2ff6be066efd651bd48dfebc71fe438cb1190",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 85,
+   "surah_slug": "al-buruj",
+   "surah_name_en": "Al-Buruj",
+   "surah_name_ar": "البروج",
+   "surah_meaning_en": "The Mansions of the Stars",
+   "ayah_count": 22,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 86,
+   "source_file": "086.At-Tariq.mp3",
+   "is_dua": false,
+   "duration_seconds": 176.256,
+   "original": {
+    "bytes": 2824195,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "e81d9eec6b383b7ae329bfa41aa7b16877b330788185d8b81f8fd074bff5be11"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/086.mp3",
+     "bytes": 1057824,
+     "sha256": "11545319e606d08da04dcf0fc223138e31829bd4798327936ef8a949007fbf1c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/086.mp3",
+     "bytes": 705312,
+     "sha256": "80443a109b11965ac3e10a7d76ca7d29965e68ea91b64d97b83168bfdc04f8a1",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 86,
+   "surah_slug": "at-tariq",
+   "surah_name_en": "At-Tariq",
+   "surah_name_ar": "الطارق",
+   "surah_meaning_en": "The Nightcomer",
+   "ayah_count": 17,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 87,
+   "source_file": "087.Al-Ala.mp3",
+   "is_dua": false,
+   "duration_seconds": 196.109,
+   "original": {
+    "bytes": 3141844,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "fd4448a05212ee2deab25b8a3131d61016918742ea9b7e44e71c0264a34f435e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/087.mp3",
+     "bytes": 1176912,
+     "sha256": "ff0838565a643bec48dafa1cffc6af5a1571fb0bfcca90346406cb0ff1284b2c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/087.mp3",
+     "bytes": 784800,
+     "sha256": "4bf8bacbc485ff9fed03b6820fb80903135182797658586df74246f627da3308",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 87,
+   "surah_slug": "al-ala",
+   "surah_name_en": "Al-A'la",
+   "surah_name_ar": "الأعلى",
+   "surah_meaning_en": "The Most High",
+   "ayah_count": 19,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 88,
+   "source_file": "088.Al-Ghashiya.mp3",
+   "is_dua": false,
+   "duration_seconds": 234.3,
+   "original": {
+    "bytes": 3752900,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "3065d4e0346f1f8c084d30ff641a9e1ef1f897cc00d418c205b7c3f1da232a8e"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/088.mp3",
+     "bytes": 1406160,
+     "sha256": "10c5b779bb0a55346f2b89e52009cd5c66bb34a38c51ecf5df5579b75d5f305e",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/088.mp3",
+     "bytes": 937584,
+     "sha256": "f0c8fd6fa13f9095e40dada92a6665e39761efa90bf2aafc557f072c52f89d0c",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 88,
+   "surah_slug": "al-ghashiyah",
+   "surah_name_en": "Al-Ghashiyah",
+   "surah_name_ar": "الغاشية",
+   "surah_meaning_en": "The Overwhelming",
+   "ayah_count": 26,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 89,
+   "source_file": "089.Al-Fajr.mp3",
+   "is_dua": false,
+   "duration_seconds": 357.703,
+   "original": {
+    "bytes": 5727339,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "b02e812f8af75b423cc4583c525e2e88e3f46519db3e8bbf31e4dcdb10e4d0c2"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/089.mp3",
+     "bytes": 2146464,
+     "sha256": "35043f7184e452164a0fb9175826f68247b1e13c3d580d508d9db5f2981a5be4",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/089.mp3",
+     "bytes": 1431072,
+     "sha256": "e8ca3d9fd50fb17bc327a4ec97c696c9907191814a6f1844ddb9ddc2c234593f",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 89,
+   "surah_slug": "al-fajr",
+   "surah_name_en": "Al-Fajr",
+   "surah_name_ar": "الفجر",
+   "surah_meaning_en": "The Dawn",
+   "ayah_count": 30,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 90,
+   "source_file": "090.Al-Balad.mp3",
+   "is_dua": false,
+   "duration_seconds": 211.025,
+   "original": {
+    "bytes": 3380498,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "7dbab8d66da167bd4a909f9b382b6afae76e6225bf25ed348bc7ee0c45b61bc7"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/090.mp3",
+     "bytes": 1266480,
+     "sha256": "702bd077c6e13da348af5d9174824be158656bdca8ecec9d02e0ba97cdf2dc13",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/090.mp3",
+     "bytes": 844416,
+     "sha256": "5a2c9a89142d8bb1f89b7e7e4160e6b304e06b1febffce524e59b0cee2fb1747",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 90,
+   "surah_slug": "al-balad",
+   "surah_name_en": "Al-Balad",
+   "surah_name_ar": "البلد",
+   "surah_meaning_en": "The City",
+   "ayah_count": 20,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 91,
+   "source_file": "091.Ash-Shams.mp3",
+   "is_dua": false,
+   "duration_seconds": 193.863,
+   "original": {
+    "bytes": 3105899,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "76189f8762bf0261d517d3d1683460c5ec90dbc873ee676e97ebc00b7809fa79"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/091.mp3",
+     "bytes": 1163520,
+     "sha256": "b4aec83d880db5938b320df9f73b98d9c2fcf14d846f92766484d404ab3bc5e4",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/091.mp3",
+     "bytes": 775728,
+     "sha256": "ba033da78ad6c8463cfd3b819c271d32f9538a45469964d3705e01efcf37c0b8",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 91,
+   "surah_slug": "ash-shams",
+   "surah_name_en": "Ash-Shams",
+   "surah_name_ar": "الشمس",
+   "surah_meaning_en": "The Sun",
+   "ayah_count": 15,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 92,
+   "source_file": "092.Al-Lail.mp3",
+   "is_dua": false,
+   "duration_seconds": 219.828,
+   "original": {
+    "bytes": 3521351,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "7d7f705e331fa234b89ddbebfea0ec01b6677545a7528fb3521695d90d537af0"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/092.mp3",
+     "bytes": 1319328,
+     "sha256": "464dcc96b8d41cc0c47a886bac44cab3ae2f8cad29d3c2805627d051ea637cfd",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/092.mp3",
+     "bytes": 879696,
+     "sha256": "5c1d6739348630678a9684ee2727b8ff6f86eb358d67605f5aaf9deac2cd72c7",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 92,
+   "surah_slug": "al-layl",
+   "surah_name_en": "Al-Layl",
+   "surah_name_ar": "الليل",
+   "surah_meaning_en": "The Night",
+   "ayah_count": 21,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 93,
+   "source_file": "093.Ad-Dhuha.mp3",
+   "is_dua": false,
+   "duration_seconds": 132.71,
+   "original": {
+    "bytes": 2127457,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ca404262101882d26ef18a3bba9e22ac7e48f61d3c07d6bf3e8b399d13007bed"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/093.mp3",
+     "bytes": 796608,
+     "sha256": "67cb3417e873a856c906c7072d47e7a62987a4518009b18c2cfff69ed2615eb6",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/093.mp3",
+     "bytes": 531216,
+     "sha256": "4c961ef70c7c4d472d6d92de3dd46d842915c209e88fa5c0e1a89cbebff7baca",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 93,
+   "surah_slug": "ad-duha",
+   "surah_name_en": "Ad-Duha",
+   "surah_name_ar": "الضحى",
+   "surah_meaning_en": "The Morning Hours",
+   "ayah_count": 11,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 94,
+   "source_file": "094.Al-Inshirah.mp3",
+   "is_dua": false,
+   "duration_seconds": 96.374,
+   "original": {
+    "bytes": 1546075,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "0350b63787c00e594019a418673522e1e52f81eaf70dabdf9adf38d45dfc7d44"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/094.mp3",
+     "bytes": 578592,
+     "sha256": "58580d30592b534b670175bfa953567a39effa873b93058dc217df3e8d38dc47",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/094.mp3",
+     "bytes": 385776,
+     "sha256": "c509a57ab4da2a9b3e9443a48fd44ea3794da6b2c300bfb83dce92b805afb4c9",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 94,
+   "surah_slug": "ash-sharh",
+   "surah_name_en": "Ash-Sharh",
+   "surah_name_ar": "الشرح",
+   "surah_meaning_en": "The Relief",
+   "ayah_count": 8,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 95,
+   "source_file": "095.At-Tin.mp3",
+   "is_dua": false,
+   "duration_seconds": 120.615,
+   "original": {
+    "bytes": 1933942,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "388e54ac0bbc2777f1c09ec014deb34bac687a2eb4001163c7471c0e2778d4ef"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/095.mp3",
+     "bytes": 724032,
+     "sha256": "50f3292d0e2e1a6fbdb8f3ca9ff9d11af0302c9bd5e2002a68bea622903d3aae",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/095.mp3",
+     "bytes": 482832,
+     "sha256": "2f2ace85e353d3ba87950dd51d13e2cf872cab543fea9c7a472ec0eb0249b9ae",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 95,
+   "surah_slug": "at-tin",
+   "surah_name_en": "At-Tin",
+   "surah_name_ar": "التين",
+   "surah_meaning_en": "The Fig",
+   "ayah_count": 8,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 96,
+   "source_file": "096.Al-Alaq.mp3",
+   "is_dua": false,
+   "duration_seconds": 209.771,
+   "original": {
+    "bytes": 3360436,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "d8cbac0f0b50590a74b06d1108efa2ae91be58bcdd126ca27de522d64101b2de"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/096.mp3",
+     "bytes": 1258992,
+     "sha256": "e244eb2c69c5b978e0cb226bef6935f04006b0cd64bdf8a5de5b19b7dab8239f",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/096.mp3",
+     "bytes": 839376,
+     "sha256": "13e1115fa95890523173401509fdc61418220f86fd6c18842d85f2667417f0b7",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 96,
+   "surah_slug": "al-alaq",
+   "surah_name_en": "Al-Alaq",
+   "surah_name_ar": "العلق",
+   "surah_meaning_en": "The Clot",
+   "ayah_count": 19,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 97,
+   "source_file": "097.Al-Qadr.mp3",
+   "is_dua": false,
+   "duration_seconds": 84.07,
+   "original": {
+    "bytes": 1349217,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "4f60be9dabdc5767d5ca718cfa8f4b945f04580e3a5b32cf148619856c29df46"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/097.mp3",
+     "bytes": 504720,
+     "sha256": "4b52d945abf6264c635f67438d9e89ccf534ece2ce81dfbf21bb1683a6583223",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/097.mp3",
+     "bytes": 336672,
+     "sha256": "aa99686f58130d9c7eded845be26b7bcee45ccf276255f651bf5f28df1daabea",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 97,
+   "surah_slug": "al-qadr",
+   "surah_name_en": "Al-Qadr",
+   "surah_name_ar": "القدر",
+   "surah_meaning_en": "The Power",
+   "ayah_count": 5,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 98,
+   "source_file": "098.Al-Bayyina.mp3",
+   "is_dua": false,
+   "duration_seconds": 232.942,
+   "original": {
+    "bytes": 3731166,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "5fb8ad97636f500e9599aeb4d7f34946c47b26ecf47be599dfd913b9f31592b7"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/098.mp3",
+     "bytes": 1397952,
+     "sha256": "9d8282a6c376aac1fa56551aafeb13a1275814cb8c030d6100654b804ac0ae5d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/098.mp3",
+     "bytes": 932112,
+     "sha256": "0048842aea2f4b3a5dbaeb15e6cb1c07fb9bc867668c6c262214839afe84a711",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 98,
+   "surah_slug": "al-bayyinah",
+   "surah_name_en": "Al-Bayyinah",
+   "surah_name_ar": "البينة",
+   "surah_meaning_en": "The Clear Proof",
+   "ayah_count": 8,
+   "revelation_type": "Medinan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 99,
+   "source_file": "099.Al-Zalzala.mp3",
+   "is_dua": false,
+   "duration_seconds": 119.91,
+   "original": {
+    "bytes": 1922657,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "57f5f27b931599c360885604bd8c8f60679bbdd172910ccc892eb8e1caf5bdd0"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/099.mp3",
+     "bytes": 719712,
+     "sha256": "0e5d106273da22692ee2a5574b60a7cc125d2fa8644750de07f12fe43dca2315",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/099.mp3",
+     "bytes": 479952,
+     "sha256": "6dcc67bbb2846806fb1e4a8cb319164488d8f053d274931a7d72a51dd7dcf93a",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 99,
+   "surah_slug": "az-zalzalah",
+   "surah_name_en": "Az-Zalzalah",
+   "surah_name_ar": "الزلزلة",
+   "surah_meaning_en": "The Earthquake",
+   "ayah_count": 8,
+   "revelation_type": "Medinan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 100,
+   "source_file": "100.Al-Adiyat.mp3",
+   "is_dua": false,
+   "duration_seconds": 130.046,
+   "original": {
+    "bytes": 2084825,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "02bb13cb4de08b1b0340f05916388bbbe49d3163da4c601fd852d78349703286"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/100.mp3",
+     "bytes": 780624,
+     "sha256": "713f3401f530343f9ccdfe8d1e53c520c794098bfe9ec922f933d1a2a137485d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/100.mp3",
+     "bytes": 520560,
+     "sha256": "4617a6fedf19a0693b7109caa3705db4dcb56cd55931b32a762aea8a5aabeb32",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 100,
+   "surah_slug": "al-adiyat",
+   "surah_name_en": "Al-Adiyat",
+   "surah_name_ar": "العاديات",
+   "surah_meaning_en": "The Chargers",
+   "ayah_count": 11,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 101,
+   "source_file": "101.Al-Qaria.mp3",
+   "is_dua": false,
+   "duration_seconds": 115.939,
+   "original": {
+    "bytes": 1859127,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "3dd631e20aaabf61e8be06c1568aa0f85125c1a2be0580675f9f1edbda16044d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/101.mp3",
+     "bytes": 695952,
+     "sha256": "b193fa6023f8b6b4a78ec383a13b5894c62893093c3579cf3666b1aec3fb74b9",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/101.mp3",
+     "bytes": 464112,
+     "sha256": "a4f1d26d3416db63cba1afe0afc916bfdff9e403c76c75b850241ed33823be47",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 101,
+   "surah_slug": "al-qariah",
+   "surah_name_en": "Al-Qari'ah",
+   "surah_name_ar": "القارعة",
+   "surah_meaning_en": "The Calamity",
+   "ayah_count": 11,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 102,
+   "source_file": "102.At-Takathur.mp3",
+   "is_dua": false,
+   "duration_seconds": 111.89,
+   "original": {
+    "bytes": 1794343,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "733c9d4fa69b8e867c42cdc21597f1961d314a68622de60462a5c1c6fccffbeb"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/102.mp3",
+     "bytes": 671616,
+     "sha256": "4159f930f444855fb121d2762010b2851311bca017d2421a366c63a65e6f1d07",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/102.mp3",
+     "bytes": 447840,
+     "sha256": "46ad245b32d5b62eba62267f8b783de1887741aca7ba27da84edfb84586381a7",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 102,
+   "surah_slug": "at-takathur",
+   "surah_name_en": "At-Takathur",
+   "surah_name_ar": "التكاثر",
+   "surah_meaning_en": "Competition",
+   "ayah_count": 8,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 103,
+   "source_file": "103.Al-Asr.mp3",
+   "is_dua": false,
+   "duration_seconds": 60.978,
+   "original": {
+    "bytes": 979741,
+    "bitrate_kbps": 129,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "920a087df7e83a853e14cabcff11035e7c946adce0eefebad45c4959108f634d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/103.mp3",
+     "bytes": 366192,
+     "sha256": "2acfe0ea2ea213e835570f59a42ce634326547f3b9e55fe64b1ae09d7727b537",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/103.mp3",
+     "bytes": 244224,
+     "sha256": "af542018d0e4d58cab303a42e1d14d1ce1eaef6eaf7b782f4243688e8575b1da",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 103,
+   "surah_slug": "al-asr",
+   "surah_name_en": "Al-Asr",
+   "surah_name_ar": "العصر",
+   "surah_meaning_en": "Time",
+   "ayah_count": 3,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 104,
+   "source_file": "104.Al-Humaza.mp3",
+   "is_dua": false,
+   "duration_seconds": 117.585,
+   "original": {
+    "bytes": 1885458,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "2ef5b138bacd7305a1eaf6bc71513073d1070f55bdda373720e96aebee6b67c3"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/104.mp3",
+     "bytes": 705888,
+     "sha256": "182f6067a702fa79dfd979ff1968107b4dc3375f6e408161af36184f50531068",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/104.mp3",
+     "bytes": 470736,
+     "sha256": "2be5f2524955b705d7cc11087e3bc2a8cb6e78af902b497cc6b7773b1e87111b",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 104,
+   "surah_slug": "al-humazah",
+   "surah_name_en": "Al-Humazah",
+   "surah_name_ar": "الهمزة",
+   "surah_meaning_en": "The Slanderer",
+   "ayah_count": 9,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 105,
+   "source_file": "105.Al-Fil.mp3",
+   "is_dua": false,
+   "duration_seconds": 78.114,
+   "original": {
+    "bytes": 1253922,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "eccc9e7246a57ee4f0ca393e198be615170d74d9b143c068a4f47cc70ef40362"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/105.mp3",
+     "bytes": 469008,
+     "sha256": "449df365feec7643aee1461da9c7e8f5866a0b5de2078cf423d9a6efcb88d17d",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/105.mp3",
+     "bytes": 312768,
+     "sha256": "095507049f012c8918a7463c1304d5b5c4f852bdb9de9efa34c06e2724119d4b",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 105,
+   "surah_slug": "al-fil",
+   "surah_name_en": "Al-Fil",
+   "surah_name_ar": "الفيل",
+   "surah_meaning_en": "The Elephant",
+   "ayah_count": 5,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 106,
+   "source_file": "106.Quraish.mp3",
+   "is_dua": false,
+   "duration_seconds": 67.404,
+   "original": {
+    "bytes": 1082559,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "6b58741b3db0b6c6c391f34799a0d7668021bb23ab4a1b7f6876a651aeb1f278"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/106.mp3",
+     "bytes": 404784,
+     "sha256": "c756d898bdb480a8b19e6e98b697b578a1cc89a63759496a477460181bc2f731",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/106.mp3",
+     "bytes": 270000,
+     "sha256": "ab28d1ea7f4d24f88aebdad5d145c825580ce2638f4bff77d3ab694bd37669a0",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 106,
+   "surah_slug": "quraysh",
+   "surah_name_en": "Quraysh",
+   "surah_name_ar": "قريش",
+   "surah_meaning_en": "Quraysh",
+   "ayah_count": 4,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 107,
+   "source_file": "107.Al-Maun.mp3",
+   "is_dua": false,
+   "duration_seconds": 85.585,
+   "original": {
+    "bytes": 1373458,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "aff5812b485f0e3a5a308a11af3871d69895e59a4151d0544bc03b585d1f1ba4"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/107.mp3",
+     "bytes": 513792,
+     "sha256": "6d5edaf98769a24e66115b12293fcfb7ecf01fc58ef1bf0f74c374c4fbb24600",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/107.mp3",
+     "bytes": 342720,
+     "sha256": "3bd7b48030eded73497d8e675035c00bef86ce5353ddfcb6a16967589c29f782",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 107,
+   "surah_slug": "al-maun",
+   "surah_name_en": "Al-Ma'un",
+   "surah_name_ar": "الماعون",
+   "surah_meaning_en": "Small Kindnesses",
+   "ayah_count": 7,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 108,
+   "source_file": "108.Al-Kauther.mp3",
+   "is_dua": false,
+   "duration_seconds": 58.731,
+   "original": {
+    "bytes": 943796,
+    "bitrate_kbps": 129,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "6e797dbffc0dece7e3d19ec67f92f49e83c530ab8b46b8e25184136d6e8e4a61"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/108.mp3",
+     "bytes": 352656,
+     "sha256": "707d3d124cb0198dcb91bb38517e8908d54a27e0120e1ac761d418ee8e59b1ea",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/108.mp3",
+     "bytes": 235296,
+     "sha256": "880ad1bf0c280731617b184c35654e0d8022f5ceb151be3fba9ea6b261f2fd98",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 108,
+   "surah_slug": "al-kawthar",
+   "surah_name_en": "Al-Kawthar",
+   "surah_name_ar": "الكوثر",
+   "surah_meaning_en": "Abundance",
+   "ayah_count": 3,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 109,
+   "source_file": "109.Al-Kafiroon.mp3",
+   "is_dua": false,
+   "duration_seconds": 80.282,
+   "original": {
+    "bytes": 1288613,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "a3321e83db1b70ab6ac8e30af7e552baa3f4c80ce7dff2287d0c821efb536ec8"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/109.mp3",
+     "bytes": 481968,
+     "sha256": "aa7d80d9ccb6777da3170d4e5cdc167d25fdf24a5655a38a405ba7528fd74baf",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/109.mp3",
+     "bytes": 321408,
+     "sha256": "dff83f74ede966592e953562a142967c91ee836ceec714be4594b10d3566635a",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 109,
+   "surah_slug": "al-kafirun",
+   "surah_name_en": "Al-Kafirun",
+   "surah_name_ar": "الكافرون",
+   "surah_meaning_en": "The Disbelievers",
+   "ayah_count": 6,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 110,
+   "source_file": "110.An-Nasr.mp3",
+   "is_dua": false,
+   "duration_seconds": 72.994,
+   "original": {
+    "bytes": 1172002,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "611fe57baf928106d057962d4bceb581183209764c626278b48e905aa6c7f9db"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/110.mp3",
+     "bytes": 438336,
+     "sha256": "c0195de5a8fef3b05c388b9f858e4cf61ce3c4c8ac02c537f6d9f2dca808ab41",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/110.mp3",
+     "bytes": 292320,
+     "sha256": "d557ac861ba9730bcf19129ed68fcfc403cbdb38ec6a2ba05f3cb522fa384448",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 110,
+   "surah_slug": "an-nasr",
+   "surah_name_en": "An-Nasr",
+   "surah_name_ar": "النصر",
+   "surah_meaning_en": "Divine Support",
+   "ayah_count": 3,
+   "revelation_type": "Medinan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 111,
+   "source_file": "111.Lahab.mp3",
+   "is_dua": false,
+   "duration_seconds": 80.883,
+   "original": {
+    "bytes": 1298226,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "2e0c81b985d6d9a5ceae80d71161bdbb28ebaf920b7bbb0e583b8f06a7529ac3"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/111.mp3",
+     "bytes": 485568,
+     "sha256": "3a7d52f53f1963683e7a7730e4555186a62fa18e118cd50357355bc2370a0b7c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/111.mp3",
+     "bytes": 323856,
+     "sha256": "682747af87f066d544bd855064589fadd1dae772cf852f75f56928a05dab4bad",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 111,
+   "surah_slug": "al-masad",
+   "surah_name_en": "Al-Masad",
+   "surah_name_ar": "المسد",
+   "surah_meaning_en": "The Palm Fibre",
+   "ayah_count": 5,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 112,
+   "source_file": "112.Al-Ikhlas.mp3",
+   "is_dua": false,
+   "duration_seconds": 58.235,
+   "original": {
+    "bytes": 935855,
+    "bitrate_kbps": 129,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "ad6b3a1553dee24abadea55bcd0ae21ea978a6597b2555e4b0c5bb67e5f7e4e6"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/112.mp3",
+     "bytes": 349776,
+     "sha256": "c1c824756668e14fac73fdf6ae6e62f54acb9a8866d32834aea989dadf699c55",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/112.mp3",
+     "bytes": 233280,
+     "sha256": "a12f2fccbbc11a511f8a14e62ea713cf758c38533943ada4c288d0bae3cd3f6f",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 112,
+   "surah_slug": "al-ikhlas",
+   "surah_name_en": "Al-Ikhlas",
+   "surah_name_ar": "الإخلاص",
+   "surah_meaning_en": "Sincerity",
+   "ayah_count": 4,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 113,
+   "source_file": "113.Al-falaq.mp3",
+   "is_dua": false,
+   "duration_seconds": 74.901,
+   "original": {
+    "bytes": 1202513,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "1aa6c5a76a42bfd68afd358e36a8a6c4218b3c16755d76200910247fde24ef42"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/113.mp3",
+     "bytes": 449712,
+     "sha256": "5989a2a2dc378c73f549bc11604e63446feb16162479702a16792a88a825ee7c",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/113.mp3",
+     "bytes": 299952,
+     "sha256": "d57111261f5762a79fcff7dfb0a349d0572f34180603184d9a39b44ff3926d21",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 113,
+   "surah_slug": "al-falaq",
+   "surah_name_en": "Al-Falaq",
+   "surah_name_ar": "الفلق",
+   "surah_meaning_en": "Daybreak",
+   "ayah_count": 5,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 114,
+   "source_file": "114.An-Nas.mp3",
+   "is_dua": false,
+   "duration_seconds": 89.138,
+   "original": {
+    "bytes": 1430301,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "0ae20a64ae2047b8254b276ec7bedd7887755386ccf4faed8fd6d293ccbe7ad0"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/114.mp3",
+     "bytes": 535104,
+     "sha256": "edd71bb93cfa7a53d2703ca1a88d0ac93667487e8031a3d2689480b657868d03",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/114.mp3",
+     "bytes": 356832,
+     "sha256": "46d0731bb8686dc4edfd0510aac74ae6fec54ab04793fef24a6943d9f46dc460",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_number": 114,
+   "surah_slug": "an-nas",
+   "surah_name_en": "An-Nas",
+   "surah_name_ar": "الناس",
+   "surah_meaning_en": "Mankind",
+   "ayah_count": 6,
+   "revelation_type": "Meccan",
+   "juz_start": 30,
+   "juz_end": 30
+  },
+  {
+   "number": 115,
+   "source_file": "115.Dua.mp3",
+   "is_dua": true,
+   "duration_seconds": 570.574,
+   "original": {
+    "bytes": 9133288,
+    "bitrate_kbps": 128,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "sha256": "0d60ca3d8e287b7178fcd2631d9da1f2b0e93d0e69a19bc0b58c03d729fbb57d"
+   },
+   "audio": {
+    "48k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/115-dua.mp3",
+     "bytes": 3423744,
+     "sha256": "fbb947307fe3ca0f04e31b709bb6eb5e21b9569d31e18f954032303f48124e00",
+     "bitrate_kbps": 48,
+     "sample_rate_hz": 24000,
+     "channels": 1
+    },
+    "32k": {
+     "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/115-dua.mp3",
+     "bytes": 2282688,
+     "sha256": "464ffd2593840e08cecc289502ce8b61e0905930d66309101c6939ef659b1e46",
+     "bitrate_kbps": 32,
+     "sample_rate_hz": 16000,
+     "channels": 1
+    }
+   },
+   "surah_name_en": "Dua (supplication after completion)",
+   "surah_name_ar": "دعاء"
+  }
+ ]
+}

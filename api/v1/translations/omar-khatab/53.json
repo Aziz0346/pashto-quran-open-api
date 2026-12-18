@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 53,
+ "source_file": "053.An-Najm.mp3",
+ "is_dua": false,
+ "duration_seconds": 937.987,
+ "original": {
+  "bytes": 15011884,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "6adc6d9b7820bd1cdc328d10a52bb530bc358ec7bc35592858d2bdcb3b9bd562"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/053.mp3",
+   "bytes": 5628240,
+   "sha256": "677170288275a5ef26bcc38d46ad605c5401db669ef8ce7a77d4f4e30ce009e8",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/053.mp3",
+   "bytes": 3752208,
+   "sha256": "c966c64036c67740e91f7b097831587a67848f2ef88b57959d172490d5ddc584",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 53,
+ "surah_slug": "an-najm",
+ "surah_name_en": "An-Najm",
+ "surah_name_ar": "النجم",
+ "surah_meaning_en": "The Star",
+ "ayah_count": 62,
+ "revelation_type": "Meccan",
+ "juz_start": 27,
+ "juz_end": 27
+}

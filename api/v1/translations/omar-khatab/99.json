@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 99,
+ "source_file": "099.Al-Zalzala.mp3",
+ "is_dua": false,
+ "duration_seconds": 119.91,
+ "original": {
+  "bytes": 1922657,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "57f5f27b931599c360885604bd8c8f60679bbdd172910ccc892eb8e1caf5bdd0"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/099.mp3",
+   "bytes": 719712,
+   "sha256": "0e5d106273da22692ee2a5574b60a7cc125d2fa8644750de07f12fe43dca2315",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/099.mp3",
+   "bytes": 479952,
+   "sha256": "6dcc67bbb2846806fb1e4a8cb319164488d8f053d274931a7d72a51dd7dcf93a",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 99,
+ "surah_slug": "az-zalzalah",
+ "surah_name_en": "Az-Zalzalah",
+ "surah_name_ar": "الزلزلة",
+ "surah_meaning_en": "The Earthquake",
+ "ayah_count": 8,
+ "revelation_type": "Medinan",
+ "juz_start": 30,
+ "juz_end": 30
+}

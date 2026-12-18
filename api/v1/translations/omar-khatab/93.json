@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 93,
+ "source_file": "093.Ad-Dhuha.mp3",
+ "is_dua": false,
+ "duration_seconds": 132.71,
+ "original": {
+  "bytes": 2127457,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ca404262101882d26ef18a3bba9e22ac7e48f61d3c07d6bf3e8b399d13007bed"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/093.mp3",
+   "bytes": 796608,
+   "sha256": "67cb3417e873a856c906c7072d47e7a62987a4518009b18c2cfff69ed2615eb6",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/093.mp3",
+   "bytes": 531216,
+   "sha256": "4c961ef70c7c4d472d6d92de3dd46d842915c209e88fa5c0e1a89cbebff7baca",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 93,
+ "surah_slug": "ad-duha",
+ "surah_name_en": "Ad-Duha",
+ "surah_name_ar": "الضحى",
+ "surah_meaning_en": "The Morning Hours",
+ "ayah_count": 11,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

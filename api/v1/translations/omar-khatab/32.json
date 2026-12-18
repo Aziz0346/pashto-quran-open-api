@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 32,
+ "source_file": "032.As-Sajda.mp3",
+ "is_dua": false,
+ "duration_seconds": 830.049,
+ "original": {
+  "bytes": 13284877,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "9823d021780a0ccb881e4f29d744a90d56efd0e7e0e704b242d1652cc01fe68e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/032.mp3",
+   "bytes": 4980672,
+   "sha256": "397291154e2c38807d8a3598603777c4ed8c4995838428fdd1f452f915a2c2a1",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/032.mp3",
+   "bytes": 3320496,
+   "sha256": "1333b44cade3279d6f90ac93645d83a74254075bcba507a7fd31b4fb9d588f5b",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 32,
+ "surah_slug": "as-sajdah",
+ "surah_name_en": "As-Sajdah",
+ "surah_name_ar": "السجدة",
+ "surah_meaning_en": "The Prostration",
+ "ayah_count": 30,
+ "revelation_type": "Meccan",
+ "juz_start": 21,
+ "juz_end": 21
+}

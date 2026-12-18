@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 40,
+ "source_file": "040.Momen.mp3",
+ "is_dua": false,
+ "duration_seconds": 2590.754,
+ "original": {
+  "bytes": 41456162,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ee2e8066804e5daaffbfba06aa953a19aefd22a19609ee5e56a14eb98b173856"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/040.mp3",
+   "bytes": 15544800,
+   "sha256": "d463d7d2f0208e99aac926592edba9fad32d1b15e3b17aa8aacc913e7baad368",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/040.mp3",
+   "bytes": 10363392,
+   "sha256": "b9e033fefa912df4a46e822b03e869555d71324224e108a6286fc4b887d27f7d",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 40,
+ "surah_slug": "ghafir",
+ "surah_name_en": "Ghafir",
+ "surah_name_ar": "غافر",
+ "surah_meaning_en": "The Forgiver",
+ "ayah_count": 85,
+ "revelation_type": "Meccan",
+ "juz_start": 24,
+ "juz_end": 24
+}

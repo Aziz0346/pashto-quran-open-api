@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 100,
+ "source_file": "100.Al-Adiyat.mp3",
+ "is_dua": false,
+ "duration_seconds": 130.046,
+ "original": {
+  "bytes": 2084825,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "02bb13cb4de08b1b0340f05916388bbbe49d3163da4c601fd852d78349703286"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/100.mp3",
+   "bytes": 780624,
+   "sha256": "713f3401f530343f9ccdfe8d1e53c520c794098bfe9ec922f933d1a2a137485d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/100.mp3",
+   "bytes": 520560,
+   "sha256": "4617a6fedf19a0693b7109caa3705db4dcb56cd55931b32a762aea8a5aabeb32",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 100,
+ "surah_slug": "al-adiyat",
+ "surah_name_en": "Al-Adiyat",
+ "surah_name_ar": "العاديات",
+ "surah_meaning_en": "The Chargers",
+ "ayah_count": 11,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

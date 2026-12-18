@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 33,
+ "source_file": "033.Al-Ahzab.mp3",
+ "is_dua": false,
+ "duration_seconds": 2759.218,
+ "original": {
+  "bytes": 44151581,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "d441a81e5a44fd0c8d56dc98f89c729533baf1019ce882d7b7fcebfee074bad6"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/033.mp3",
+   "bytes": 16555680,
+   "sha256": "170df649df33c27d37fe448b241a462cd3e1dfe86905e44eddc3b94cd4670744",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/033.mp3",
+   "bytes": 11037168,
+   "sha256": "2165b7dcbf83d1b1a85276d281cab264853dbdd436b82ca6f1847a8ecd49a3b4",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 33,
+ "surah_slug": "al-ahzab",
+ "surah_name_en": "Al-Ahzab",
+ "surah_name_ar": "الأحزاب",
+ "surah_meaning_en": "The Combined Forces",
+ "ayah_count": 73,
+ "revelation_type": "Medinan",
+ "juz_start": 21,
+ "juz_end": 22
+}

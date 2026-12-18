@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 47,
+ "source_file": "047.Mohammad.mp3",
+ "is_dua": false,
+ "duration_seconds": 1223.087,
+ "original": {
+  "bytes": 19573491,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8ecb0c8b0666d3665d088f28d13e7568ba9086dbca445c949261fe0b547a9c93"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/047.mp3",
+   "bytes": 7338816,
+   "sha256": "6b21f939f08d827c55b576fcd0455f7f87d9fa9616cd77c649ee8ac4adb5d688",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/047.mp3",
+   "bytes": 4892688,
+   "sha256": "38d341cbe2ea78a7299af0e95e80cc98dfd4dfe4c0dc91b9c966282f4c19c9f9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 47,
+ "surah_slug": "muhammad",
+ "surah_name_en": "Muhammad",
+ "surah_name_ar": "محمد",
+ "surah_meaning_en": "Muhammad",
+ "ayah_count": 38,
+ "revelation_type": "Medinan",
+ "juz_start": 26,
+ "juz_end": 26
+}

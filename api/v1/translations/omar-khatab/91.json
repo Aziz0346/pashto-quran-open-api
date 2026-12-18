@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 91,
+ "source_file": "091.Ash-Shams.mp3",
+ "is_dua": false,
+ "duration_seconds": 193.863,
+ "original": {
+  "bytes": 3105899,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "76189f8762bf0261d517d3d1683460c5ec90dbc873ee676e97ebc00b7809fa79"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/091.mp3",
+   "bytes": 1163520,
+   "sha256": "b4aec83d880db5938b320df9f73b98d9c2fcf14d846f92766484d404ab3bc5e4",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/091.mp3",
+   "bytes": 775728,
+   "sha256": "ba033da78ad6c8463cfd3b819c271d32f9538a45469964d3705e01efcf37c0b8",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 91,
+ "surah_slug": "ash-shams",
+ "surah_name_en": "Ash-Shams",
+ "surah_name_ar": "الشمس",
+ "surah_meaning_en": "The Sun",
+ "ayah_count": 15,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

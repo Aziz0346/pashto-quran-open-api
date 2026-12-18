@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 112,
+ "source_file": "112.Al-Ikhlas.mp3",
+ "is_dua": false,
+ "duration_seconds": 58.235,
+ "original": {
+  "bytes": 935855,
+  "bitrate_kbps": 129,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ad6b3a1553dee24abadea55bcd0ae21ea978a6597b2555e4b0c5bb67e5f7e4e6"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/112.mp3",
+   "bytes": 349776,
+   "sha256": "c1c824756668e14fac73fdf6ae6e62f54acb9a8866d32834aea989dadf699c55",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/112.mp3",
+   "bytes": 233280,
+   "sha256": "a12f2fccbbc11a511f8a14e62ea713cf758c38533943ada4c288d0bae3cd3f6f",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 112,
+ "surah_slug": "al-ikhlas",
+ "surah_name_en": "Al-Ikhlas",
+ "surah_name_ar": "الإخلاص",
+ "surah_meaning_en": "Sincerity",
+ "ayah_count": 4,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

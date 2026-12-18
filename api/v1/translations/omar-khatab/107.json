@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 107,
+ "source_file": "107.Al-Maun.mp3",
+ "is_dua": false,
+ "duration_seconds": 85.585,
+ "original": {
+  "bytes": 1373458,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "aff5812b485f0e3a5a308a11af3871d69895e59a4151d0544bc03b585d1f1ba4"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/107.mp3",
+   "bytes": 513792,
+   "sha256": "6d5edaf98769a24e66115b12293fcfb7ecf01fc58ef1bf0f74c374c4fbb24600",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/107.mp3",
+   "bytes": 342720,
+   "sha256": "3bd7b48030eded73497d8e675035c00bef86ce5353ddfcb6a16967589c29f782",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 107,
+ "surah_slug": "al-maun",
+ "surah_name_en": "Al-Ma'un",
+ "surah_name_ar": "الماعون",
+ "surah_meaning_en": "Small Kindnesses",
+ "ayah_count": 7,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

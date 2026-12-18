@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 72,
+ "source_file": "072.Al-Jinn.mp3",
+ "is_dua": false,
+ "duration_seconds": 596.331,
+ "original": {
+  "bytes": 9545396,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "9d99a17e60c7c56a7232c5a6c25b8f2533c7885cdb085538d0cf85588296bd4c"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/072.mp3",
+   "bytes": 3578256,
+   "sha256": "c56c45428bbb8f29492794734cd77747c22af772a4cd6ca55be3fadf303d3a89",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/072.mp3",
+   "bytes": 2385648,
+   "sha256": "9e2bfa360e476553cb56728e924fdbdc6841290827096610e1f1179d60afc8e8",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 72,
+ "surah_slug": "al-jinn",
+ "surah_name_en": "Al-Jinn",
+ "surah_name_ar": "الجن",
+ "surah_meaning_en": "The Jinn",
+ "ayah_count": 28,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

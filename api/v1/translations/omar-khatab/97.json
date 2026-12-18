@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 97,
+ "source_file": "097.Al-Qadr.mp3",
+ "is_dua": false,
+ "duration_seconds": 84.07,
+ "original": {
+  "bytes": 1349217,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4f60be9dabdc5767d5ca718cfa8f4b945f04580e3a5b32cf148619856c29df46"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/097.mp3",
+   "bytes": 504720,
+   "sha256": "4b52d945abf6264c635f67438d9e89ccf534ece2ce81dfbf21bb1683a6583223",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/097.mp3",
+   "bytes": 336672,
+   "sha256": "aa99686f58130d9c7eded845be26b7bcee45ccf276255f651bf5f28df1daabea",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 97,
+ "surah_slug": "al-qadr",
+ "surah_name_en": "Al-Qadr",
+ "surah_name_ar": "القدر",
+ "surah_meaning_en": "The Power",
+ "ayah_count": 5,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

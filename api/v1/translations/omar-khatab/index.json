@@ -1,0 +1,48 @@
+{
+ "id": "omar-khatab",
+ "name": "Omar Khatab Pashto translation with Qari Barkatullah Salim",
+ "language": "Pashto",
+ "includes_arabic_recitation": true,
+ "granularity": "surah",
+ "qari": "Qari Barkatullah Salim",
+ "translator": "Omar Khatab",
+ "narrator": "Omar Khatab",
+ "source": "kabirstori.com",
+ "source_url": "https://kabirstori.com/quran-sharif-pa-pakhto/",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "license": "Free to use in any application, commercial or non-commercial, with attribution to Omar Khatab, Qari Barkatullah Salim and kabirstori.com. Redistributed with the permission of Omar Khatab / the site owner.",
+ "counts": {
+  "surahs": 114,
+  "dua": 1,
+  "files": 115,
+  "duration_seconds": 172431.9,
+  "duration_hours": 47.9,
+  "bytes_48k": 1034626752,
+  "bytes_32k": 689765328,
+  "original_bytes": 2759381369
+ },
+ "renditions": {
+  "48k": {
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1,
+   "format": "mp3",
+   "url_template": "https://api.pushtodictionary.com/audio/omar-khatab/48k/{surah:03d}.mp3",
+   "example": "https://api.pushtodictionary.com/audio/omar-khatab/48k/112.mp3"
+  },
+  "32k": {
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1,
+   "format": "mp3",
+   "url_template": "https://api.pushtodictionary.com/audio/omar-khatab/32k/{surah:03d}.mp3",
+   "example": "https://api.pushtodictionary.com/audio/omar-khatab/32k/112.mp3"
+  }
+ },
+ "endpoints": {
+  "index": "https://api.pushtodictionary.com/v1/translations/omar-khatab/index.json",
+  "surahs": "https://api.pushtodictionary.com/v1/translations/omar-khatab/surahs.json",
+  "surah": "https://api.pushtodictionary.com/v1/translations/omar-khatab/{surah}.json"
+ },
+ "notes": "Each MP3 is one full surah: Arabic recitation and Pashto translation alternating ayah by ayah inside the file. No per-ayah timestamps; for ayah-by-ayah playback use the default translation endpoints. Offline: download individual surah MP3s (sizes and SHA-256 in surahs.json); no single full-Quran ZIP is hosted."
+}

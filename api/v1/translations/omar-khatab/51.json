@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 51,
+ "source_file": "051.Adh-Dhariyat.mp3",
+ "is_dua": false,
+ "duration_seconds": 867.195,
+ "original": {
+  "bytes": 13879215,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "1fb4f52c075a538578f47129ced4e3092421514eb5e6ff2451aa47a37ae003cc"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/051.mp3",
+   "bytes": 5203440,
+   "sha256": "77596defe7e55cb01a9caf6f8ad3b7cb4bade1168cb8d860ed326bbfd96c85d7",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/051.mp3",
+   "bytes": 3469104,
+   "sha256": "317ef683fce2d991070445b6bbd7f5d4347cc234e73196f493383c2ff57e1461",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 51,
+ "surah_slug": "adh-dhariyat",
+ "surah_name_en": "Adh-Dhariyat",
+ "surah_name_ar": "الذاريات",
+ "surah_meaning_en": "The Winnowing Winds",
+ "ayah_count": 60,
+ "revelation_type": "Meccan",
+ "juz_start": 26,
+ "juz_end": 27
+}

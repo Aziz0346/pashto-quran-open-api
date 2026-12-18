@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 18,
+ "source_file": "018.Al-Kahf.mp3",
+ "is_dua": false,
+ "duration_seconds": 3366.33,
+ "original": {
+  "bytes": 53865370,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "84c19fe4f2ca743ee0664466fe227c6d0072d4ced5f7ab0bf0af7ecfed89f820"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/018.mp3",
+   "bytes": 20198304,
+   "sha256": "9d18f45185f79de91329be77c27661e43969dd3f55fd4c30c9531a6d791810b5",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/018.mp3",
+   "bytes": 13465584,
+   "sha256": "54755a6fea654800a0541d6a27838bebb1f27d10a00e3eedddddb20797e522f1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 18,
+ "surah_slug": "al-kahf",
+ "surah_name_en": "Al-Kahf",
+ "surah_name_ar": "الكهف",
+ "surah_meaning_en": "The Cave",
+ "ayah_count": 110,
+ "revelation_type": "Meccan",
+ "juz_start": 15,
+ "juz_end": 16
+}

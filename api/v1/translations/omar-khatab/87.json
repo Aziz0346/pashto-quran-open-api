@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 87,
+ "source_file": "087.Al-Ala.mp3",
+ "is_dua": false,
+ "duration_seconds": 196.109,
+ "original": {
+  "bytes": 3141844,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "fd4448a05212ee2deab25b8a3131d61016918742ea9b7e44e71c0264a34f435e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/087.mp3",
+   "bytes": 1176912,
+   "sha256": "ff0838565a643bec48dafa1cffc6af5a1571fb0bfcca90346406cb0ff1284b2c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/087.mp3",
+   "bytes": 784800,
+   "sha256": "4bf8bacbc485ff9fed03b6820fb80903135182797658586df74246f627da3308",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 87,
+ "surah_slug": "al-ala",
+ "surah_name_en": "Al-A'la",
+ "surah_name_ar": "الأعلى",
+ "surah_meaning_en": "The Most High",
+ "ayah_count": 19,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

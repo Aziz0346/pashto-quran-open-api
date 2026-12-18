@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 84,
+ "source_file": "084.Al-Inshiqaq.mp3",
+ "is_dua": false,
+ "duration_seconds": 297.308,
+ "original": {
+  "bytes": 4761017,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8f3d2d1c1cac1c4ce13d54675fdf6294a77681ee99627caa5e1c5ab39e9b32ed"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/084.mp3",
+   "bytes": 1784160,
+   "sha256": "32bb4321121d5586273b9280112235bf6e11046536c904d1da2a27b7e3a59d51",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/084.mp3",
+   "bytes": 1189584,
+   "sha256": "f2c2adadb132b38a5fdb1198eda78012e759e3b7fbcf4c95bdc54405ee23846f",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 84,
+ "surah_slug": "al-inshiqaq",
+ "surah_name_en": "Al-Inshiqaq",
+ "surah_name_ar": "الانشقاق",
+ "surah_meaning_en": "The Splitting Open",
+ "ayah_count": 25,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 34,
+ "source_file": "034.Saba.mp3",
+ "is_dua": false,
+ "duration_seconds": 1793.758,
+ "original": {
+  "bytes": 28704227,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "9708e31939bbcc05199b85f8c72141ca4cf24d9ac124240541a3f53fde039c49"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/034.mp3",
+   "bytes": 10762848,
+   "sha256": "417dd8cfaf2987514760b74eab4609afe044bd2f9dd9db50eb0c0687cb8e797e",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/034.mp3",
+   "bytes": 7175376,
+   "sha256": "2451a7fcb1e0da1acb62886b10a4b774d73a2a20266e1ebde3a26dce09478dae",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 34,
+ "surah_slug": "saba",
+ "surah_name_en": "Saba",
+ "surah_name_ar": "سبإ",
+ "surah_meaning_en": "Sheba",
+ "ayah_count": 54,
+ "revelation_type": "Meccan",
+ "juz_start": 22,
+ "juz_end": 22
+}

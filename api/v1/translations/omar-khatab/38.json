@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 38,
+ "source_file": "038.Sad.mp3",
+ "is_dua": false,
+ "duration_seconds": 1757.239,
+ "original": {
+  "bytes": 28119920,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "e0bd485c69c0b51017074c02feb76fcd442453ab1db3c4098ad2aad97d646261"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/038.mp3",
+   "bytes": 10543680,
+   "sha256": "8ef59c852c62b663cc3ff4dc036b85e13c06f5f57022516abe6a0ccd51019ac1",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/038.mp3",
+   "bytes": 7029216,
+   "sha256": "5cbf5e47fba27656f31fa9d1b9cdddefbff9ecb05969c7299f616c90232e1ddb",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 38,
+ "surah_slug": "sad",
+ "surah_name_en": "Sad",
+ "surah_name_ar": "ص",
+ "surah_meaning_en": "Sad",
+ "ayah_count": 88,
+ "revelation_type": "Meccan",
+ "juz_start": 23,
+ "juz_end": 23
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 42,
+ "source_file": "042.Ash-Shura.mp3",
+ "is_dua": false,
+ "duration_seconds": 1827.796,
+ "original": {
+  "bytes": 29248828,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "2084072b9018893bf39f282d4aba2c37ca45165bada81c15c6f5b9bbad6b945f"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/042.mp3",
+   "bytes": 10967040,
+   "sha256": "d0c0e612c31a2c61fa2695b71f74212ab5c73381a06df3afe5a8a37a41695cbe",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/042.mp3",
+   "bytes": 7311456,
+   "sha256": "9165fc2809082d6d2819d5933aa646e1393f04d02c3f6b527185c802898c7dc1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 42,
+ "surah_slug": "ash-shura",
+ "surah_name_en": "Ash-Shura",
+ "surah_name_ar": "الشورى",
+ "surah_meaning_en": "Consultation",
+ "ayah_count": 53,
+ "revelation_type": "Meccan",
+ "juz_start": 25,
+ "juz_end": 25
+}

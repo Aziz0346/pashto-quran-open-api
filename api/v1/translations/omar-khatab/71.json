@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 71,
+ "source_file": "071.Noh.mp3",
+ "is_dua": false,
+ "duration_seconds": 489.203,
+ "original": {
+  "bytes": 7831346,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "42fe48248a97cf15a5216620e47bf7f69e5be77aac124ca8c862ce9547d2651c"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/071.mp3",
+   "bytes": 2935584,
+   "sha256": "5469f541663e28d63aca4ae7a4a668a18db1e0c777036ea49eacf09b6cba7cb1",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/071.mp3",
+   "bytes": 1957104,
+   "sha256": "e797cf6fee8bc9a1f0f5cec67e8d93c98e8460699323ff458ae76241378ad97e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 71,
+ "surah_slug": "nuh",
+ "surah_name_en": "Nuh",
+ "surah_name_ar": "نوح",
+ "surah_meaning_en": "Noah",
+ "ayah_count": 28,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

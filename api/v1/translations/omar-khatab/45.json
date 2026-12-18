@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 45,
+ "source_file": "045.Al-Jathiya.mp3",
+ "is_dua": false,
+ "duration_seconds": 1042.059,
+ "original": {
+  "bytes": 16677034,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ab9378b8d83b5419ed6b1410fd6d56f3f07c44604416fd657f01e23e658368d7"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/045.mp3",
+   "bytes": 6252624,
+   "sha256": "9eda34812cb747d514041ac1718070e41580b6fbd1ed2e791b4850f78be9a7c9",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/045.mp3",
+   "bytes": 4168512,
+   "sha256": "1f4127bfbb264f4761220a4c26b00f89cb7447bf1953d8f968050ea747d94a1d",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 45,
+ "surah_slug": "al-jathiyah",
+ "surah_name_en": "Al-Jathiyah",
+ "surah_name_ar": "الجاثية",
+ "surah_meaning_en": "The Crouching",
+ "ayah_count": 37,
+ "revelation_type": "Meccan",
+ "juz_start": 25,
+ "juz_end": 25
+}

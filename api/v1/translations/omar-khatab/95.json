@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 95,
+ "source_file": "095.At-Tin.mp3",
+ "is_dua": false,
+ "duration_seconds": 120.615,
+ "original": {
+  "bytes": 1933942,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "388e54ac0bbc2777f1c09ec014deb34bac687a2eb4001163c7471c0e2778d4ef"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/095.mp3",
+   "bytes": 724032,
+   "sha256": "50f3292d0e2e1a6fbdb8f3ca9ff9d11af0302c9bd5e2002a68bea622903d3aae",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/095.mp3",
+   "bytes": 482832,
+   "sha256": "2f2ace85e353d3ba87950dd51d13e2cf872cab543fea9c7a472ec0eb0249b9ae",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 95,
+ "surah_slug": "at-tin",
+ "surah_name_en": "At-Tin",
+ "surah_name_ar": "التين",
+ "surah_meaning_en": "The Fig",
+ "ayah_count": 8,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

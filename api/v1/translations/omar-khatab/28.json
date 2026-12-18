@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 28,
+ "source_file": "028.Al-Qasas.mp3",
+ "is_dua": false,
+ "duration_seconds": 2959.917,
+ "original": {
+  "bytes": 47362761,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "f54f1ca14b1320d358af1eb02e92a5bed17f680f204d03928d3cca4b8ba9fe47"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/028.mp3",
+   "bytes": 17759808,
+   "sha256": "6ec1debfe7d9474c76bde40965d9775b743cc54684dfed49d9b85830211e4d84",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/028.mp3",
+   "bytes": 11839968,
+   "sha256": "62e8a3e3f793c75556cc8128e040acd50744896a32a4f2ebf130c72b536df0eb",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 28,
+ "surah_slug": "al-qasas",
+ "surah_name_en": "Al-Qasas",
+ "surah_name_ar": "القصص",
+ "surah_meaning_en": "The Stories",
+ "ayah_count": 88,
+ "revelation_type": "Meccan",
+ "juz_start": 20,
+ "juz_end": 20
+}

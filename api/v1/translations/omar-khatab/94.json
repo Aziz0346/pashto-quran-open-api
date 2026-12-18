@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 94,
+ "source_file": "094.Al-Inshirah.mp3",
+ "is_dua": false,
+ "duration_seconds": 96.374,
+ "original": {
+  "bytes": 1546075,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "0350b63787c00e594019a418673522e1e52f81eaf70dabdf9adf38d45dfc7d44"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/094.mp3",
+   "bytes": 578592,
+   "sha256": "58580d30592b534b670175bfa953567a39effa873b93058dc217df3e8d38dc47",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/094.mp3",
+   "bytes": 385776,
+   "sha256": "c509a57ab4da2a9b3e9443a48fd44ea3794da6b2c300bfb83dce92b805afb4c9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 94,
+ "surah_slug": "ash-sharh",
+ "surah_name_en": "Ash-Sharh",
+ "surah_name_ar": "الشرح",
+ "surah_meaning_en": "The Relief",
+ "ayah_count": 8,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

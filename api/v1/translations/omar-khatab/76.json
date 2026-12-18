@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 76,
+ "source_file": "076.Al-Dahar.mp3",
+ "is_dua": false,
+ "duration_seconds": 598.212,
+ "original": {
+  "bytes": 9575489,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "8344aaaaffe455aab17d3c62ec6a8ee34da76c802b7d00f166cde961cc35c91d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/076.mp3",
+   "bytes": 3589632,
+   "sha256": "ff523033c72ef77ecd6ddf4af631f14602c2c25b4873eb575ab58033ced8e32f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/076.mp3",
+   "bytes": 2393136,
+   "sha256": "6ce1c037046fdbb6cae8b305ba4021650e5ef9c877201418fb68db62d46bd7f1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 76,
+ "surah_slug": "al-insan",
+ "surah_name_en": "Al-Insan",
+ "surah_name_ar": "الإنسان",
+ "surah_meaning_en": "Man",
+ "ayah_count": 31,
+ "revelation_type": "Medinan",
+ "juz_start": 29,
+ "juz_end": 29
+}

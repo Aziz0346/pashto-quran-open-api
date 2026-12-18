@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 67,
+ "source_file": "067.Al-Mulk.mp3",
+ "is_dua": false,
+ "duration_seconds": 671.721,
+ "original": {
+  "bytes": 10751626,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "de874a1a73f1d73122f4043997622d653e8e59671414d7328e23a54f7f71f1da"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/067.mp3",
+   "bytes": 4030704,
+   "sha256": "ea0d5d76c3e209a9129f8fafd6116c4a53349610d4fe71cde559d38aa281af66",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/067.mp3",
+   "bytes": 2687184,
+   "sha256": "b84b4ff4d35648e3fd6ddca0bf2d48135c9891a5ae7a102f3ab002c04b3e635e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 67,
+ "surah_slug": "al-mulk",
+ "surah_name_en": "Al-Mulk",
+ "surah_name_ar": "الملك",
+ "surah_meaning_en": "The Sovereignty",
+ "ayah_count": 30,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

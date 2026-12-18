@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 68,
+ "source_file": "068.Al-Qalam.mp3",
+ "is_dua": false,
+ "duration_seconds": 671.982,
+ "original": {
+  "bytes": 10755806,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "cef53a0f0b12b8a75c52ca3ded7f5cfe237b4cf4f7e4ab0c4ca37102f129d883"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/068.mp3",
+   "bytes": 4032144,
+   "sha256": "8bef66e899eaf453cb05861e7d12866bed240d4b709f405be9588796155908c0",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/068.mp3",
+   "bytes": 2688192,
+   "sha256": "186b5b01f9b56ee50c9478c8b238f2a014ed4a2b1f6682ed724d51ffe5c18569",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 68,
+ "surah_slug": "al-qalam",
+ "surah_name_en": "Al-Qalam",
+ "surah_name_ar": "القلم",
+ "surah_meaning_en": "The Pen",
+ "ayah_count": 52,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

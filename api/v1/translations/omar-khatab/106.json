@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 106,
+ "source_file": "106.Quraish.mp3",
+ "is_dua": false,
+ "duration_seconds": 67.404,
+ "original": {
+  "bytes": 1082559,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "6b58741b3db0b6c6c391f34799a0d7668021bb23ab4a1b7f6876a651aeb1f278"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/106.mp3",
+   "bytes": 404784,
+   "sha256": "c756d898bdb480a8b19e6e98b697b578a1cc89a63759496a477460181bc2f731",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/106.mp3",
+   "bytes": 270000,
+   "sha256": "ab28d1ea7f4d24f88aebdad5d145c825580ce2638f4bff77d3ab694bd37669a0",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 106,
+ "surah_slug": "quraysh",
+ "surah_name_en": "Quraysh",
+ "surah_name_ar": "قريش",
+ "surah_meaning_en": "Quraysh",
+ "ayah_count": 4,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

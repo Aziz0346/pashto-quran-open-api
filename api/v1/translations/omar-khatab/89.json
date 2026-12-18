@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 89,
+ "source_file": "089.Al-Fajr.mp3",
+ "is_dua": false,
+ "duration_seconds": 357.703,
+ "original": {
+  "bytes": 5727339,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "b02e812f8af75b423cc4583c525e2e88e3f46519db3e8bbf31e4dcdb10e4d0c2"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/089.mp3",
+   "bytes": 2146464,
+   "sha256": "35043f7184e452164a0fb9175826f68247b1e13c3d580d508d9db5f2981a5be4",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/089.mp3",
+   "bytes": 1431072,
+   "sha256": "e8ca3d9fd50fb17bc327a4ec97c696c9907191814a6f1844ddb9ddc2c234593f",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 89,
+ "surah_slug": "al-fajr",
+ "surah_name_en": "Al-Fajr",
+ "surah_name_ar": "الفجر",
+ "surah_meaning_en": "The Dawn",
+ "ayah_count": 30,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

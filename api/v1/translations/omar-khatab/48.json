@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 48,
+ "source_file": "048.Al-Fath.mp3",
+ "is_dua": false,
+ "duration_seconds": 1236.383,
+ "original": {
+  "bytes": 19786232,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "79b86f498d8b4c4a002ee6982ba565df9581548061824ebd2ab68ba592faabcc"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/048.mp3",
+   "bytes": 7418592,
+   "sha256": "85e92faa8bebe46d073f88822c9f4a125a94e86d381b34b16cec8cb89c97b17d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/048.mp3",
+   "bytes": 4945824,
+   "sha256": "2580df3bef224852b3135c86276655b2418f6a5d90d88a410476480675d53a09",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 48,
+ "surah_slug": "al-fath",
+ "surah_name_en": "Al-Fath",
+ "surah_name_ar": "الفتح",
+ "surah_meaning_en": "The Victory",
+ "ayah_count": 29,
+ "revelation_type": "Medinan",
+ "juz_start": 26,
+ "juz_end": 26
+}

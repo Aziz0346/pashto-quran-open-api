@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 25,
+ "source_file": "025.Al-Furqan.mp3",
+ "is_dua": false,
+ "duration_seconds": 2010.235,
+ "original": {
+  "bytes": 32167855,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "812c2b2a09f31291a0cd2386119e948bca8b25a82fa0a437ab766d7dd5244389"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/025.mp3",
+   "bytes": 12061728,
+   "sha256": "7f2ab1943c73c3bd77a5af5d92ac039716c71bd205064c6ce8bcddc98b75b64d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/025.mp3",
+   "bytes": 8041248,
+   "sha256": "e2114998dee64e336060c4c9d78cc3bbef1a57729249f90a03cc3315d175435a",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 25,
+ "surah_slug": "al-furqan",
+ "surah_name_en": "Al-Furqan",
+ "surah_name_ar": "الفرقان",
+ "surah_meaning_en": "The Criterion",
+ "ayah_count": 77,
+ "revelation_type": "Meccan",
+ "juz_start": 18,
+ "juz_end": 19
+}

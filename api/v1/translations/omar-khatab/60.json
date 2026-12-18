@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 60,
+ "source_file": "060.Al-Mumtahina.mp3",
+ "is_dua": false,
+ "duration_seconds": 787.887,
+ "original": {
+  "bytes": 12610291,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "931731cbb378598c3a77e6c0933379947128f3d76ec042fb093cb862a146b202"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/060.mp3",
+   "bytes": 4727664,
+   "sha256": "51126407bfef639d10fc53a5feae1b0806e9450d2e9b6afa2e47e3e14d1aec1f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/060.mp3",
+   "bytes": 3151872,
+   "sha256": "039e5ea49ef335ada48ea45965c145a44611b3efa680d93ad04a1304449eca55",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 60,
+ "surah_slug": "al-mumtahanah",
+ "surah_name_en": "Al-Mumtahanah",
+ "surah_name_ar": "الممتحنة",
+ "surah_meaning_en": "She That Is To Be Examined",
+ "ayah_count": 13,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

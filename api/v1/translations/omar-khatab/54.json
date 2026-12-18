@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 54,
+ "source_file": "054.Al-Qamar.mp3",
+ "is_dua": false,
+ "duration_seconds": 847.969,
+ "original": {
+  "bytes": 13571597,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "bf1027d291dabeb454e223cacd4d69fa14e10860c7c390392f289dfb824e4e5d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/054.mp3",
+   "bytes": 5088096,
+   "sha256": "88f375b6dfb6ad5485bb1f91166df4739280c6751527375caf5700921845c002",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/054.mp3",
+   "bytes": 3392208,
+   "sha256": "81c23e94aa86cbb25c024b8fa3ff9deefe88d2a4cd70f05875a5141c02f289cc",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 54,
+ "surah_slug": "al-qamar",
+ "surah_name_en": "Al-Qamar",
+ "surah_name_ar": "القمر",
+ "surah_meaning_en": "The Moon",
+ "ayah_count": 55,
+ "revelation_type": "Meccan",
+ "juz_start": 27,
+ "juz_end": 27
+}

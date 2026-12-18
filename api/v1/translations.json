@@ -1,0 +1,29 @@
+{
+ "count": 2,
+ "translations": [
+  {
+   "id": "pashto-ayah",
+   "name": "Pashto translation (ayah by ayah)",
+   "granularity": "ayah",
+   "language": "Pashto",
+   "includes_arabic_recitation": false,
+   "audio_url_template": "https://api.pushtodictionary.com/audio/{surah:03d}/{surah:03d}{ayah:03d}.mp3",
+   "combined_playlist": "https://api.pushtodictionary.com/v1/combined/{surah}.json",
+   "surahs": "https://api.pushtodictionary.com/v1/surahs.json",
+   "ayah": "https://api.pushtodictionary.com/v1/ayahs/{surah}/{ayah}.json"
+  },
+  {
+   "id": "omar-khatab",
+   "name": "Omar Khatab Pashto translation with Qari Barkatullah Salim",
+   "granularity": "surah",
+   "language": "Pashto",
+   "includes_arabic_recitation": true,
+   "qari": "Qari Barkatullah Salim",
+   "translator": "Omar Khatab",
+   "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+   "index": "https://api.pushtodictionary.com/v1/translations/omar-khatab/index.json",
+   "surahs": "https://api.pushtodictionary.com/v1/translations/omar-khatab/surahs.json",
+   "surah": "https://api.pushtodictionary.com/v1/translations/omar-khatab/{surah}.json"
+  }
+ ]
+}

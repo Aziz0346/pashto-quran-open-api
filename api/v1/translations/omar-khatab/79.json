@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 79,
+ "source_file": "079.An-Naziat.mp3",
+ "is_dua": false,
+ "duration_seconds": 456.367,
+ "original": {
+  "bytes": 7305971,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "1d3bbeeb9ffd6d14054bec6fac0d628ac2be5aa396e0d7fb391fd8b25f07e3a2"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/079.mp3",
+   "bytes": 2738448,
+   "sha256": "c6f0cbe22fea535fb7dc07e3da9aaed107cae787bdf349ed81b37a85e95de708",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/079.mp3",
+   "bytes": 1825776,
+   "sha256": "8c137dc9e5097a17e320c711593eaf8a2ef47dab4e1b7cf04c20a4b6940512d9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 79,
+ "surah_slug": "an-naziat",
+ "surah_name_en": "An-Nazi'at",
+ "surah_name_ar": "النازعات",
+ "surah_meaning_en": "Those Who Drag Forth",
+ "ayah_count": 46,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

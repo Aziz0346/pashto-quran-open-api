@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 4,
+ "source_file": "004.An-Nisa.mp3",
+ "is_dua": false,
+ "duration_seconds": 8104.864,
+ "original": {
+  "bytes": 129681912,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "e03268b3c3432d48b77f8021b16216c739cf5bc18ecbfc6e9bc8d57d3a756569"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/004.mp3",
+   "bytes": 48629520,
+   "sha256": "7f00a15961073dc1842b18803228a915f42f1079543cb2ae766081713591c425",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/004.mp3",
+   "bytes": 32419728,
+   "sha256": "6400062c668218e4f54a360f477ea1e35c7a53b7dc08f2aa2227f6b173271608",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 4,
+ "surah_slug": "an-nisa",
+ "surah_name_en": "An-Nisa",
+ "surah_name_ar": "النساء",
+ "surah_meaning_en": "The Women",
+ "ayah_count": 176,
+ "revelation_type": "Medinan",
+ "juz_start": 4,
+ "juz_end": 6
+}

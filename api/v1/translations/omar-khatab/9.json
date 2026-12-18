@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 9,
+ "source_file": "009.Al-Tawba.mp3",
+ "is_dua": false,
+ "duration_seconds": 5770.797,
+ "original": {
+  "bytes": 92336960,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4222e9c016e2f0f48c96ec4503e1e928f0aa8221d4bedb24faa7c91fd5759215"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/009.mp3",
+   "bytes": 34625088,
+   "sha256": "59403db3bb5c30f502d1b3638407396ef0f530aec51bdb0a4aa609e32ecbf7e5",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/009.mp3",
+   "bytes": 23083488,
+   "sha256": "c5f4e36c593558164f1198bf157460781513107d8fc0fcceb28af64c9712e32f",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 9,
+ "surah_slug": "at-tawbah",
+ "surah_name_en": "At-Tawbah",
+ "surah_name_ar": "التوبة",
+ "surah_meaning_en": "The Repentance",
+ "ayah_count": 129,
+ "revelation_type": "Medinan",
+ "juz_start": 10,
+ "juz_end": 11
+}

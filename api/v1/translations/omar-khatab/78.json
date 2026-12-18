@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 78,
+ "source_file": "078.An-Naba.mp3",
+ "is_dua": false,
+ "duration_seconds": 457.229,
+ "original": {
+  "bytes": 7319764,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "b27fdc52b8cc6d89368cfd27100a16ba03906eab4e822916ec1de7c0836b857b"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/078.mp3",
+   "bytes": 2743632,
+   "sha256": "ed20b0a21068247b2cb439c4a5aceb3d59552c77dee55973660e71d6254b92cd",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/078.mp3",
+   "bytes": 1829232,
+   "sha256": "bb640ecc2288b601b3c22e44d0737751f380205ed54a784ed39f2cdc3e3d2c63",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 78,
+ "surah_slug": "an-naba",
+ "surah_name_en": "An-Naba",
+ "surah_name_ar": "النبأ",
+ "surah_meaning_en": "The Tidings",
+ "ayah_count": 40,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

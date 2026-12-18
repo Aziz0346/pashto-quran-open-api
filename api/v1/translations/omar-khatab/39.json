@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 39,
+ "source_file": "039.Az-Zumar.mp3",
+ "is_dua": false,
+ "duration_seconds": 2436.135,
+ "original": {
+  "bytes": 38982262,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "f601c56376471eee148876e46d46f9deb04a9bc0431fa386f8646edd5285c49a"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/039.mp3",
+   "bytes": 14617152,
+   "sha256": "dbd12ed97556f4909c4c18aeeaf8fd992e1012b4f32ad602befe045f79bc8b65",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/039.mp3",
+   "bytes": 9744912,
+   "sha256": "af0a298018c19afb72ba52e0d2a57694bd304356ce9050d8e8fa61aa6dc7ddee",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 39,
+ "surah_slug": "az-zumar",
+ "surah_name_en": "Az-Zumar",
+ "surah_name_ar": "الزمر",
+ "surah_meaning_en": "The Troops",
+ "ayah_count": 75,
+ "revelation_type": "Meccan",
+ "juz_start": 23,
+ "juz_end": 24
+}

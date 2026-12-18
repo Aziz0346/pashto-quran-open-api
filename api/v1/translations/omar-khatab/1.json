@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 1,
+ "source_file": "001.Al-Fatiha.mp3",
+ "is_dua": false,
+ "duration_seconds": 94.728,
+ "original": {
+  "bytes": 1519744,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "5e0ea968b00f0a62e6b716c91d56ad5477a2c71104a4b22b889f542c4bac9e99"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/001.mp3",
+   "bytes": 568656,
+   "sha256": "447f5a4d37efb97bd07dd5905bb3998b58f63534ebf8f76aa566b359b49041e3",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/001.mp3",
+   "bytes": 379296,
+   "sha256": "d0b9cde5abb6ad037275e709ba1d299911d6c14369bc3d150bbcbd78d97fc381",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 1,
+ "surah_slug": "al-fatihah",
+ "surah_name_en": "Al-Fatihah",
+ "surah_name_ar": "الفاتحة",
+ "surah_meaning_en": "The Opening",
+ "ayah_count": 7,
+ "revelation_type": "Meccan",
+ "juz_start": 1,
+ "juz_end": 1
+}

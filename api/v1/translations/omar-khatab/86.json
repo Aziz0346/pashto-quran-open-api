@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 86,
+ "source_file": "086.At-Tariq.mp3",
+ "is_dua": false,
+ "duration_seconds": 176.256,
+ "original": {
+  "bytes": 2824195,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "e81d9eec6b383b7ae329bfa41aa7b16877b330788185d8b81f8fd074bff5be11"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/086.mp3",
+   "bytes": 1057824,
+   "sha256": "11545319e606d08da04dcf0fc223138e31829bd4798327936ef8a949007fbf1c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/086.mp3",
+   "bytes": 705312,
+   "sha256": "80443a109b11965ac3e10a7d76ca7d29965e68ea91b64d97b83168bfdc04f8a1",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 86,
+ "surah_slug": "at-tariq",
+ "surah_name_en": "At-Tariq",
+ "surah_name_ar": "الطارق",
+ "surah_meaning_en": "The Nightcomer",
+ "ayah_count": 17,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

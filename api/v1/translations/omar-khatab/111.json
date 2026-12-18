@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 111,
+ "source_file": "111.Lahab.mp3",
+ "is_dua": false,
+ "duration_seconds": 80.883,
+ "original": {
+  "bytes": 1298226,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "2e0c81b985d6d9a5ceae80d71161bdbb28ebaf920b7bbb0e583b8f06a7529ac3"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/111.mp3",
+   "bytes": 485568,
+   "sha256": "3a7d52f53f1963683e7a7730e4555186a62fa18e118cd50357355bc2370a0b7c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/111.mp3",
+   "bytes": 323856,
+   "sha256": "682747af87f066d544bd855064589fadd1dae772cf852f75f56928a05dab4bad",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 111,
+ "surah_slug": "al-masad",
+ "surah_name_en": "Al-Masad",
+ "surah_name_ar": "المسد",
+ "surah_meaning_en": "The Palm Fibre",
+ "ayah_count": 5,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 61,
+ "source_file": "061.As-Saff.mp3",
+ "is_dua": false,
+ "duration_seconds": 498.294,
+ "original": {
+  "bytes": 7976795,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "2524d5de93aff620df5d5fa7ded38fe627f8e299878dbe99dbc22c2d130e9d35"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/061.mp3",
+   "bytes": 2990016,
+   "sha256": "88d9f86705397bdc0b9b8d43fdc524064def9a36eee609a3df5ff245a89a72a9",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/061.mp3",
+   "bytes": 1993536,
+   "sha256": "66359b6a09a0f6384aeb247ae8f68bc299dc2a9d06d43c07494cb41f60ee492e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 61,
+ "surah_slug": "as-saff",
+ "surah_name_en": "As-Saff",
+ "surah_name_ar": "الصف",
+ "surah_meaning_en": "The Ranks",
+ "ayah_count": 14,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

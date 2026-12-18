@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 102,
+ "source_file": "102.At-Takathur.mp3",
+ "is_dua": false,
+ "duration_seconds": 111.89,
+ "original": {
+  "bytes": 1794343,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "733c9d4fa69b8e867c42cdc21597f1961d314a68622de60462a5c1c6fccffbeb"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/102.mp3",
+   "bytes": 671616,
+   "sha256": "4159f930f444855fb121d2762010b2851311bca017d2421a366c63a65e6f1d07",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/102.mp3",
+   "bytes": 447840,
+   "sha256": "46ad245b32d5b62eba62267f8b783de1887741aca7ba27da84edfb84586381a7",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 102,
+ "surah_slug": "at-takathur",
+ "surah_name_en": "At-Takathur",
+ "surah_name_ar": "التكاثر",
+ "surah_meaning_en": "Competition",
+ "ayah_count": 8,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

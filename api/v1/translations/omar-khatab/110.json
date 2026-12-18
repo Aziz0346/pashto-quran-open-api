@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 110,
+ "source_file": "110.An-Nasr.mp3",
+ "is_dua": false,
+ "duration_seconds": 72.994,
+ "original": {
+  "bytes": 1172002,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "611fe57baf928106d057962d4bceb581183209764c626278b48e905aa6c7f9db"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/110.mp3",
+   "bytes": 438336,
+   "sha256": "c0195de5a8fef3b05c388b9f858e4cf61ce3c4c8ac02c537f6d9f2dca808ab41",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/110.mp3",
+   "bytes": 292320,
+   "sha256": "d557ac861ba9730bcf19129ed68fcfc403cbdb38ec6a2ba05f3cb522fa384448",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 110,
+ "surah_slug": "an-nasr",
+ "surah_name_en": "An-Nasr",
+ "surah_name_ar": "النصر",
+ "surah_meaning_en": "Divine Support",
+ "ayah_count": 3,
+ "revelation_type": "Medinan",
+ "juz_start": 30,
+ "juz_end": 30
+}

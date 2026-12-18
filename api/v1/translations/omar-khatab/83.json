@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 83,
+ "source_file": "083.Al-Mutaffifin.mp3",
+ "is_dua": false,
+ "duration_seconds": 407.309,
+ "original": {
+  "bytes": 6521044,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "77b0d28a1b28ccc36df83b33b81f455bcf4cd6b053b244d81b6a97117be9dd3d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/083.mp3",
+   "bytes": 2444112,
+   "sha256": "d92266d1475341f0cab823e5ce776eed97ba80f2f2d85293d29c050cb2722e18",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/083.mp3",
+   "bytes": 1629504,
+   "sha256": "652118fa6da77828e4129633107e31361b5abf7c22f50f7170b7acc8ed1c5b07",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 83,
+ "surah_slug": "al-mutaffifin",
+ "surah_name_en": "Al-Mutaffifin",
+ "surah_name_ar": "المطففين",
+ "surah_meaning_en": "Defrauding",
+ "ayah_count": 36,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

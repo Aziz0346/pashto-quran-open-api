@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 27,
+ "source_file": "027.Al-Naml.mp3",
+ "is_dua": false,
+ "duration_seconds": 2526.832,
+ "original": {
+  "bytes": 40433416,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "d5e6879310c1435237cc8e387d6939fbb302a5dc58e4565e0df469125da9ea0a"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/027.mp3",
+   "bytes": 15161328,
+   "sha256": "d5062e00af6c1d7ab129aca63cc1ccac56a27beb16e8a23e070fa6f35996d80c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/027.mp3",
+   "bytes": 10107648,
+   "sha256": "641ad222bdf1c0a12e9c01727cb4e16b8466965ed093ef684e2a5232e09b55d3",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 27,
+ "surah_slug": "an-naml",
+ "surah_name_en": "An-Naml",
+ "surah_name_ar": "النمل",
+ "surah_meaning_en": "The Ant",
+ "ayah_count": 93,
+ "revelation_type": "Meccan",
+ "juz_start": 19,
+ "juz_end": 20
+}

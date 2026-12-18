@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 80,
+ "source_file": "080.Abasa.mp3",
+ "is_dua": false,
+ "duration_seconds": 354.908,
+ "original": {
+  "bytes": 5682617,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "82fc501ce51d7c3eb67115677790bf9c50aef34a14e8781c70bbaa51f75156c0"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/080.mp3",
+   "bytes": 2129760,
+   "sha256": "1240f3a1a230288a4c8f2201da5f908e7d16226904856b6e73e5bf1ffc0078e5",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/080.mp3",
+   "bytes": 1419984,
+   "sha256": "96684a698a4438e013c1166589ad85e5a5d105d9631dd2f00ee6ccf60b9ec668",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 80,
+ "surah_slug": "abasa",
+ "surah_name_en": "Abasa",
+ "surah_name_ar": "عبس",
+ "surah_meaning_en": "He Frowned",
+ "ayah_count": 42,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

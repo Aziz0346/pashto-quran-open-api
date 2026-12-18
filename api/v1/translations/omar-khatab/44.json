@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 44,
+ "source_file": "044.Ad-Dukhan.mp3",
+ "is_dua": false,
+ "duration_seconds": 857.712,
+ "original": {
+  "bytes": 13727496,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "96c04b3a932a3fb021a14d0160cfb0c2aaa5fe0a1c1d54cd3bb38cdd60e85a3d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/044.mp3",
+   "bytes": 5146560,
+   "sha256": "818aef7c7be9a103f1aea9701f6d87b061df28c2ecfd2ac3116a378f7b3771c7",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/044.mp3",
+   "bytes": 3431232,
+   "sha256": "e251edd2ea1ee911cba2c137de82c9482f9db109ca3dbe591957f2ff86c07ec4",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 44,
+ "surah_slug": "ad-dukhan",
+ "surah_name_en": "Ad-Dukhan",
+ "surah_name_ar": "الدخان",
+ "surah_meaning_en": "The Smoke",
+ "ayah_count": 59,
+ "revelation_type": "Meccan",
+ "juz_start": 25,
+ "juz_end": 25
+}

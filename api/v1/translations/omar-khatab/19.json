@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 19,
+ "source_file": "019.Maryam.mp3",
+ "is_dua": false,
+ "duration_seconds": 2075.828,
+ "original": {
+  "bytes": 33217351,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "845b544ebb5c7ba292bbffbb850afaa2d107bf739a90d2be3f990e050475aac8"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/019.mp3",
+   "bytes": 12455280,
+   "sha256": "fd9f7a735508e747d97192dca44e7c59c9e5c2050bde72c6965fc776e66e78db",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/019.mp3",
+   "bytes": 8303616,
+   "sha256": "6821de09af4f35f584b863ee0ef5cb930971fa66f11fc316c92dbb25ec5a3901",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 19,
+ "surah_slug": "maryam",
+ "surah_name_en": "Maryam",
+ "surah_name_ar": "مريم",
+ "surah_meaning_en": "Mary",
+ "ayah_count": 98,
+ "revelation_type": "Meccan",
+ "juz_start": 16,
+ "juz_end": 16
+}

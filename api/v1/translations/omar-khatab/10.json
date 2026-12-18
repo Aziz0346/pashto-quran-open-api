@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 10,
+ "source_file": "010.Yunus.mp3",
+ "is_dua": false,
+ "duration_seconds": 4004.24,
+ "original": {
+  "bytes": 64071933,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "a7037266e551aa7369714adf127ca7d4ab07141ccd825f68be54df3f8cef546e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/010.mp3",
+   "bytes": 24025680,
+   "sha256": "e45688394dfe62815bf3bdfe1d7074dc41d394db6ef5c3245122c15e5060232a",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/010.mp3",
+   "bytes": 16017264,
+   "sha256": "4b7a00a6a1233b2c83a423341ccc3cebaf442951a9ad349012ca5cc6f0e77559",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 10,
+ "surah_slug": "yunus",
+ "surah_name_en": "Yunus",
+ "surah_name_ar": "يونس",
+ "surah_meaning_en": "Jonah",
+ "ayah_count": 109,
+ "revelation_type": "Meccan",
+ "juz_start": 11,
+ "juz_end": 11
+}

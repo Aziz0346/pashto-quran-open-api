@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 108,
+ "source_file": "108.Al-Kauther.mp3",
+ "is_dua": false,
+ "duration_seconds": 58.731,
+ "original": {
+  "bytes": 943796,
+  "bitrate_kbps": 129,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "6e797dbffc0dece7e3d19ec67f92f49e83c530ab8b46b8e25184136d6e8e4a61"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/108.mp3",
+   "bytes": 352656,
+   "sha256": "707d3d124cb0198dcb91bb38517e8908d54a27e0120e1ac761d418ee8e59b1ea",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/108.mp3",
+   "bytes": 235296,
+   "sha256": "880ad1bf0c280731617b184c35654e0d8022f5ceb151be3fba9ea6b261f2fd98",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 108,
+ "surah_slug": "al-kawthar",
+ "surah_name_en": "Al-Kawthar",
+ "surah_name_ar": "الكوثر",
+ "surah_meaning_en": "Abundance",
+ "ayah_count": 3,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

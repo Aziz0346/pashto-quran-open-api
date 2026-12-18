@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 70,
+ "source_file": "070.Al-Maarij.mp3",
+ "is_dua": false,
+ "duration_seconds": 504.615,
+ "original": {
+  "bytes": 8077942,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "c078950ae34e8995ac9f0939b75c8c227836ca4aa02ef19b86da3bf9e1d5cfe3"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/070.mp3",
+   "bytes": 3028032,
+   "sha256": "d1baaf3dae7fff1941a8b94dc8c287f98f25c1b64339404a8d4556c40a4fc2e7",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/070.mp3",
+   "bytes": 2018736,
+   "sha256": "4f3d1d6b3ff0a7fe75bf13d629a3d50f33430486ae7677b10937f5f652316516",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 70,
+ "surah_slug": "al-maarij",
+ "surah_name_en": "Al-Ma'arij",
+ "surah_name_ar": "المعارج",
+ "surah_meaning_en": "The Ascending Stairways",
+ "ayah_count": 44,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 12,
+ "source_file": "012.Yusuf.mp3",
+ "is_dua": false,
+ "duration_seconds": 3827.365,
+ "original": {
+  "bytes": 61241932,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4d25be0ef06bc621745bd7661ff062245252a2d35ae34bdb1da9bedc4597a15b"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/012.mp3",
+   "bytes": 22964544,
+   "sha256": "9703d1d220ce908c423a69e198ef9b4077217c4d69c8fc48f00e1a3ff651c0fd",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/012.mp3",
+   "bytes": 15309792,
+   "sha256": "2b417c5583b179afe6deb2205a733552074b874709463c4f65c4c54c7641cf37",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 12,
+ "surah_slug": "yusuf",
+ "surah_name_en": "Yusuf",
+ "surah_name_ar": "يوسف",
+ "surah_meaning_en": "Joseph",
+ "ayah_count": 111,
+ "revelation_type": "Meccan",
+ "juz_start": 12,
+ "juz_end": 13
+}

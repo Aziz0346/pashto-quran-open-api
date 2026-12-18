@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 7,
+ "source_file": "007.Al-Araf.mp3",
+ "is_dua": false,
+ "duration_seconds": 7366.356,
+ "original": {
+  "bytes": 117865788,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "5f248e31b7792435e701d24e95fb0fb1717f0024e15a0eac6e2bda20ba93e43d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/007.mp3",
+   "bytes": 44198496,
+   "sha256": "c5a60887827d87be75c1e79250356f4209a927920aa4640f6e982afe1efdd09e",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/007.mp3",
+   "bytes": 29465712,
+   "sha256": "f5c6dca046677baf606423d6197306b3ff9de861e212ebc534366daf36a24b2c",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 7,
+ "surah_slug": "al-araf",
+ "surah_name_en": "Al-A'raf",
+ "surah_name_ar": "الأعراف",
+ "surah_meaning_en": "The Heights",
+ "ayah_count": 206,
+ "revelation_type": "Meccan",
+ "juz_start": 8,
+ "juz_end": 9
+}

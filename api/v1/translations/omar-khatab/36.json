@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 36,
+ "source_file": "036.Ya-Seen.mp3",
+ "is_dua": false,
+ "duration_seconds": 1607.166,
+ "original": {
+  "bytes": 25718745,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "73ed3c294b3c04e658880783a0ed5eedcee32673c50085a0332a1624823404e2"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/036.mp3",
+   "bytes": 9643248,
+   "sha256": "5442a373ed2474e9fb90790c30a18967bae65a326225128e01e472271407c0ad",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/036.mp3",
+   "bytes": 6429024,
+   "sha256": "dec42ccf0a0d289e614003b2b73e76f40b22f8765afea01ccddb517522636ced",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 36,
+ "surah_slug": "ya-sin",
+ "surah_name_en": "Ya-Sin",
+ "surah_name_ar": "يس",
+ "surah_meaning_en": "Ya-Sin",
+ "ayah_count": 83,
+ "revelation_type": "Meccan",
+ "juz_start": 22,
+ "juz_end": 23
+}

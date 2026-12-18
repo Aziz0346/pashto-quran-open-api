@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 77,
+ "source_file": "077.Al-Mursalat.mp3",
+ "is_dua": false,
+ "duration_seconds": 469.507,
+ "original": {
+  "bytes": 7516204,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "25a1a7d64ee6fa8e502c4ea864f090faaae39905747aeeff8dc760dfcb791d56"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/077.mp3",
+   "bytes": 2817360,
+   "sha256": "30207b8330769703dc9c59490a12a0006a11fb8f3d066a0c6dd9634cdf4d7142",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/077.mp3",
+   "bytes": 1878336,
+   "sha256": "c718e9a650bded110bcf5aa193aeb4762ad7da6c0d777359de6433b477936ae8",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 77,
+ "surah_slug": "al-mursalat",
+ "surah_name_en": "Al-Mursalat",
+ "surah_name_ar": "المرسلات",
+ "surah_meaning_en": "The Emissaries",
+ "ayah_count": 50,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

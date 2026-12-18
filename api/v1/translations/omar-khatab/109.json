@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 109,
+ "source_file": "109.Al-Kafiroon.mp3",
+ "is_dua": false,
+ "duration_seconds": 80.282,
+ "original": {
+  "bytes": 1288613,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "a3321e83db1b70ab6ac8e30af7e552baa3f4c80ce7dff2287d0c821efb536ec8"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/109.mp3",
+   "bytes": 481968,
+   "sha256": "aa7d80d9ccb6777da3170d4e5cdc167d25fdf24a5655a38a405ba7528fd74baf",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/109.mp3",
+   "bytes": 321408,
+   "sha256": "dff83f74ede966592e953562a142967c91ee836ceec714be4594b10d3566635a",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 109,
+ "surah_slug": "al-kafirun",
+ "surah_name_en": "Al-Kafirun",
+ "surah_name_ar": "الكافرون",
+ "surah_meaning_en": "The Disbelievers",
+ "ayah_count": 6,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

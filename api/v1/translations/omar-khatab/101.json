@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 101,
+ "source_file": "101.Al-Qaria.mp3",
+ "is_dua": false,
+ "duration_seconds": 115.939,
+ "original": {
+  "bytes": 1859127,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "3dd631e20aaabf61e8be06c1568aa0f85125c1a2be0580675f9f1edbda16044d"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/101.mp3",
+   "bytes": 695952,
+   "sha256": "b193fa6023f8b6b4a78ec383a13b5894c62893093c3579cf3666b1aec3fb74b9",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/101.mp3",
+   "bytes": 464112,
+   "sha256": "a4f1d26d3416db63cba1afe0afc916bfdff9e403c76c75b850241ed33823be47",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 101,
+ "surah_slug": "al-qariah",
+ "surah_name_en": "Al-Qari'ah",
+ "surah_name_ar": "القارعة",
+ "surah_meaning_en": "The Calamity",
+ "ayah_count": 11,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

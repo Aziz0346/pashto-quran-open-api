@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 8,
+ "source_file": "008.Al-Anfal.mp3",
+ "is_dua": false,
+ "duration_seconds": 2903.518,
+ "original": {
+  "bytes": 46460387,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "fba034e54f533231c5b4f0326cfd76bf73d5132fb0316e6242c04f39c05532fe"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/008.mp3",
+   "bytes": 17421408,
+   "sha256": "4f7be171644db0d2f53425bb17c3b21d47849888281e602b6a292ff3bcb32468",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/008.mp3",
+   "bytes": 11614464,
+   "sha256": "4d60acf01ee98683f7826a9648e0624a5638743b3bb5a52dd03f6491027dcae8",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 8,
+ "surah_slug": "al-anfal",
+ "surah_name_en": "Al-Anfal",
+ "surah_name_ar": "الأنفال",
+ "surah_meaning_en": "The Spoils of War",
+ "ayah_count": 75,
+ "revelation_type": "Medinan",
+ "juz_start": 9,
+ "juz_end": 10
+}

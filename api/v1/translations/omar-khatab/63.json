@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 63,
+ "source_file": "063.Al-Munafiqoon.mp3",
+ "is_dua": false,
+ "duration_seconds": 414.493,
+ "original": {
+  "bytes": 6635982,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ca9c5bb4d65d2326db43a336d5aeefe95cc2b914fc8e3f33e1226d331a8cce75"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/063.mp3",
+   "bytes": 2487312,
+   "sha256": "311f5cf44290db3e285ecfae16f4ae44c08586dab096ee2a6548a415971014ee",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/063.mp3",
+   "bytes": 1658304,
+   "sha256": "e854197437d96552e3decfff38071864568e6a71e6bac8400ed8fa03a25386a7",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 63,
+ "surah_slug": "al-munafiqun",
+ "surah_name_en": "Al-Munafiqun",
+ "surah_name_ar": "المنافقون",
+ "surah_meaning_en": "The Hypocrites",
+ "ayah_count": 11,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

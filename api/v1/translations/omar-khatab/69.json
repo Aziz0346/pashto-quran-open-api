@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 69,
+ "source_file": "069.Al-Haaqqa.mp3",
+ "is_dua": false,
+ "duration_seconds": 582.774,
+ "original": {
+  "bytes": 9328475,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "614c7134c89c401cf7ca29cad6c3c1806dfb8eb1977e516d73de14e5a42c4531"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/069.mp3",
+   "bytes": 3496896,
+   "sha256": "ec3e72cb1e5f855628cfbf3841a87033dd460a19447096649bffabc25509257a",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/069.mp3",
+   "bytes": 2331360,
+   "sha256": "0e75097cd9a28c5601c42cba9d9f1de103c751ce12759cfdb6d282f0a08fd469",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 69,
+ "surah_slug": "al-haqqah",
+ "surah_name_en": "Al-Haqqah",
+ "surah_name_ar": "الحاقة",
+ "surah_meaning_en": "The Reality",
+ "ayah_count": 52,
+ "revelation_type": "Meccan",
+ "juz_start": 29,
+ "juz_end": 29
+}

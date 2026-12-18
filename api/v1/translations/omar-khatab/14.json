@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 14,
+ "source_file": "014.Ibrahim.mp3",
+ "is_dua": false,
+ "duration_seconds": 1868.625,
+ "original": {
+  "bytes": 29902098,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "53bcb55e9e24d75057e3f8039a1fcb2265f62a06c3f50717e61ed9cffa9acc6c"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/014.mp3",
+   "bytes": 11212128,
+   "sha256": "3e7e2b1817580ba87a5152d74b61142a67fa2ed122cf4a431e86ee00a6931faf",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/014.mp3",
+   "bytes": 7474896,
+   "sha256": "daecb7436af2f7e53262f233f1430780c2b5897a56aad969bf08448a95c68636",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 14,
+ "surah_slug": "ibrahim",
+ "surah_name_en": "Ibrahim",
+ "surah_name_ar": "إبراهيم",
+ "surah_meaning_en": "Abraham",
+ "ayah_count": 52,
+ "revelation_type": "Meccan",
+ "juz_start": 13,
+ "juz_end": 13
+}

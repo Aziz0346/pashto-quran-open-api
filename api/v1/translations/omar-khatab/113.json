@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 113,
+ "source_file": "113.Al-falaq.mp3",
+ "is_dua": false,
+ "duration_seconds": 74.901,
+ "original": {
+  "bytes": 1202513,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "1aa6c5a76a42bfd68afd358e36a8a6c4218b3c16755d76200910247fde24ef42"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/113.mp3",
+   "bytes": 449712,
+   "sha256": "5989a2a2dc378c73f549bc11604e63446feb16162479702a16792a88a825ee7c",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/113.mp3",
+   "bytes": 299952,
+   "sha256": "d57111261f5762a79fcff7dfb0a349d0572f34180603184d9a39b44ff3926d21",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 113,
+ "surah_slug": "al-falaq",
+ "surah_name_en": "Al-Falaq",
+ "surah_name_ar": "الفلق",
+ "surah_meaning_en": "Daybreak",
+ "ayah_count": 5,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

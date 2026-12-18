@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 85,
+ "source_file": "085.Al-Burooj.mp3",
+ "is_dua": false,
+ "duration_seconds": 276.462,
+ "original": {
+  "bytes": 4427486,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "ccc545e0af52d440e0d7ce9e8f520a30b5616704a87a922fb8f4bbd6ed74fef0"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/085.mp3",
+   "bytes": 1659024,
+   "sha256": "1f2384b50a6859edd6bf44edb3d7602c1e33a81740e56a00306c9077d853db50",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/085.mp3",
+   "bytes": 1106208,
+   "sha256": "1fda843305e3e8b5b054edb50fa2ff6be066efd651bd48dfebc71fe438cb1190",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 85,
+ "surah_slug": "al-buruj",
+ "surah_name_en": "Al-Buruj",
+ "surah_name_ar": "البروج",
+ "surah_meaning_en": "The Mansions of the Stars",
+ "ayah_count": 22,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

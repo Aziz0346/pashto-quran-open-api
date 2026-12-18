@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 5,
+ "source_file": "005.Al-Maeda.mp3",
+ "is_dua": false,
+ "duration_seconds": 5933.435,
+ "original": {
+  "bytes": 94939055,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "b956d505c833e628017e080d4b3d7085e8314d551fd7544f0c2be836b441ffda"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/005.mp3",
+   "bytes": 35600976,
+   "sha256": "383f1427ced949f63cc95e20ab14723ac6e9068ba6f293f31843775a40b6460d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/005.mp3",
+   "bytes": 23734080,
+   "sha256": "f9c06200bf93d361daa047064bc6f0386ca21736d5077a8568127b0cf5be4fc9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 5,
+ "surah_slug": "al-maidah",
+ "surah_name_en": "Al-Ma'idah",
+ "surah_name_ar": "المائدة",
+ "surah_meaning_en": "The Table Spread",
+ "ayah_count": 120,
+ "revelation_type": "Medinan",
+ "juz_start": 6,
+ "juz_end": 7
+}

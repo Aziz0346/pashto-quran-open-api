@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 15,
+ "source_file": "015.Al-Hijr.mp3",
+ "is_dua": false,
+ "duration_seconds": 1534.075,
+ "original": {
+  "bytes": 24549295,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "a01cf4cfb40312cf41366f75b4c25450da94d5d85bfdef913072157e1d0584d9"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/015.mp3",
+   "bytes": 9204768,
+   "sha256": "f991a196b6fe5d26e787467606726f28ee8a4cceb168796e99690228f28088c7",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/015.mp3",
+   "bytes": 6136560,
+   "sha256": "fcc17aa25550787250713de9db57a76aaac37461b2d5e45c3bab762ab496274e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 15,
+ "surah_slug": "al-hijr",
+ "surah_name_en": "Al-Hijr",
+ "surah_name_ar": "الحجر",
+ "surah_meaning_en": "The Rocky Tract",
+ "ayah_count": 99,
+ "revelation_type": "Meccan",
+ "juz_start": 14,
+ "juz_end": 14
+}

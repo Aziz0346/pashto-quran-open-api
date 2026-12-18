@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 20,
+ "source_file": "020.Ta-Ha.mp3",
+ "is_dua": false,
+ "duration_seconds": 2828.286,
+ "original": {
+  "bytes": 45256665,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "82fd91b1c8400707816b0d849eac4fb45c00d1534867eefb5bd5c4bd17269e83"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/020.mp3",
+   "bytes": 16969968,
+   "sha256": "d02d9e8e5a04fb984e9befd81b0c6c150072027dbedb01861f8f5728d9df150f",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/020.mp3",
+   "bytes": 11313504,
+   "sha256": "3f1f1cb4b6a199dff560d7286dccf608bb04ff67c9ac8a904611d659cedc029e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 20,
+ "surah_slug": "ta-ha",
+ "surah_name_en": "Ta-Ha",
+ "surah_name_ar": "طه",
+ "surah_meaning_en": "Ta-Ha",
+ "ayah_count": 135,
+ "revelation_type": "Meccan",
+ "juz_start": 16,
+ "juz_end": 16
+}

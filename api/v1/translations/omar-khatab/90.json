@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 90,
+ "source_file": "090.Al-Balad.mp3",
+ "is_dua": false,
+ "duration_seconds": 211.025,
+ "original": {
+  "bytes": 3380498,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "7dbab8d66da167bd4a909f9b382b6afae76e6225bf25ed348bc7ee0c45b61bc7"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/090.mp3",
+   "bytes": 1266480,
+   "sha256": "702bd077c6e13da348af5d9174824be158656bdca8ecec9d02e0ba97cdf2dc13",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/090.mp3",
+   "bytes": 844416,
+   "sha256": "5a2c9a89142d8bb1f89b7e7e4160e6b304e06b1febffce524e59b0cee2fb1747",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 90,
+ "surah_slug": "al-balad",
+ "surah_name_en": "Al-Balad",
+ "surah_name_ar": "البلد",
+ "surah_meaning_en": "The City",
+ "ayah_count": 20,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

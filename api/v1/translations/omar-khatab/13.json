@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 13,
+ "source_file": "013.Al-Rad.mp3",
+ "is_dua": false,
+ "duration_seconds": 1934.01,
+ "original": {
+  "bytes": 30948250,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "4cb04eb25cc294d220b04440adbbfc6467b12a47f65574f9512fb8470edd63ba"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/013.mp3",
+   "bytes": 11604384,
+   "sha256": "083c04400b80727255f1cca2ea99cd32800cfa6c10d5d8e24b2e517cec4d0018",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/013.mp3",
+   "bytes": 7736400,
+   "sha256": "cedae61c255a48109ab5ce3ee0afffd026f463413fe25c3c3e427b66408291b9",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 13,
+ "surah_slug": "ar-rad",
+ "surah_name_en": "Ar-Ra'd",
+ "surah_name_ar": "الرعد",
+ "surah_meaning_en": "The Thunder",
+ "ayah_count": 43,
+ "revelation_type": "Medinan",
+ "juz_start": 13,
+ "juz_end": 13
+}

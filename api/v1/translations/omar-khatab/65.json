@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 65,
+ "source_file": "065.At-Talaq.mp3",
+ "is_dua": false,
+ "duration_seconds": 607.172,
+ "original": {
+  "bytes": 9718849,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "872bfcd93c88adf8a1d6686916a41ed834a2eaf388a869b4acc2d554c9c94141"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/065.mp3",
+   "bytes": 3643344,
+   "sha256": "5fd1d0c4f095f842855e5fc8897a7f9202cb3d2b646c1c943c63e8f846ac9bee",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/065.mp3",
+   "bytes": 2428992,
+   "sha256": "91d51a273ff9ca74d02a5f83a6aec0867c119eab8d02024aac9124addaec57dc",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 65,
+ "surah_slug": "at-talaq",
+ "surah_name_en": "At-Talaq",
+ "surah_name_ar": "الطلاق",
+ "surah_meaning_en": "Divorce",
+ "ayah_count": 12,
+ "revelation_type": "Medinan",
+ "juz_start": 28,
+ "juz_end": 28
+}

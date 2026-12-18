@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 3,
+ "source_file": "003.Al-E-Imran.mp3",
+ "is_dua": false,
+ "duration_seconds": 7811.874,
+ "original": {
+  "bytes": 124994082,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "07383d21a85047b11ca49b65b3a9b8c2c68de81a583bb41e24ce87420105027a"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/003.mp3",
+   "bytes": 46871568,
+   "sha256": "a8011449f34c24afd1ab867d26fbb671f065f7a9407c56c6acacc04acb38639d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/003.mp3",
+   "bytes": 31247856,
+   "sha256": "e75f42210c15fc12da184608ac280783d586c8d803c6b52ef886e7ef63b7a690",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 3,
+ "surah_slug": "ali-imran",
+ "surah_name_en": "Ali 'Imran",
+ "surah_name_ar": "آل عمران",
+ "surah_meaning_en": "Family of Imran",
+ "ayah_count": 200,
+ "revelation_type": "Medinan",
+ "juz_start": 3,
+ "juz_end": 4
+}

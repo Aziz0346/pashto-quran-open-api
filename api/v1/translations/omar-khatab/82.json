@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 82,
+ "source_file": "082.Al-Infitar.mp3",
+ "is_dua": false,
+ "duration_seconds": 204.39,
+ "original": {
+  "bytes": 3274337,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "0d2bbf80143224125982898c0bf63c8dcda18012f67d39c680de7fc2cc09d6b4"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/082.mp3",
+   "bytes": 1226592,
+   "sha256": "bf4c8b271158f3dd4c4dd75ec21327a997cc3227340d5919c28cf2bcd2182a93",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/082.mp3",
+   "bytes": 817920,
+   "sha256": "57f0dde18a57b5c88c36205bdc4fde0dcb7a600032e136a1bf2f3ebca05f2e75",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 82,
+ "surah_slug": "al-infitar",
+ "surah_name_en": "Al-Infitar",
+ "surah_name_ar": "الانفطار",
+ "surah_meaning_en": "The Cleaving",
+ "ayah_count": 19,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

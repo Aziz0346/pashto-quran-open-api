@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 17,
+ "source_file": "017.Bani-Israel.mp3",
+ "is_dua": false,
+ "duration_seconds": 3343.368,
+ "original": {
+  "bytes": 53497984,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "c8d79649671bcd53a660bb9c81ed7352d8b8ebac09c3765eb2096744f68123ac"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/017.mp3",
+   "bytes": 20060496,
+   "sha256": "521a726f15e1c74df454297e6db34348fc844445189bc0c677efabea0f99ae51",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/017.mp3",
+   "bytes": 13373856,
+   "sha256": "0dce228a47e234397e2764458b0f2b88ab6911d7e5792b890f0a5cfb69c06982",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 17,
+ "surah_slug": "al-isra",
+ "surah_name_en": "Al-Isra",
+ "surah_name_ar": "الإسراء",
+ "surah_meaning_en": "The Night Journey",
+ "ayah_count": 111,
+ "revelation_type": "Meccan",
+ "juz_start": 15,
+ "juz_end": 15
+}

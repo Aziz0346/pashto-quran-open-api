@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 105,
+ "source_file": "105.Al-Fil.mp3",
+ "is_dua": false,
+ "duration_seconds": 78.114,
+ "original": {
+  "bytes": 1253922,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "eccc9e7246a57ee4f0ca393e198be615170d74d9b143c068a4f47cc70ef40362"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/105.mp3",
+   "bytes": 469008,
+   "sha256": "449df365feec7643aee1461da9c7e8f5866a0b5de2078cf423d9a6efcb88d17d",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/105.mp3",
+   "bytes": 312768,
+   "sha256": "095507049f012c8918a7463c1304d5b5c4f852bdb9de9efa34c06e2724119d4b",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 105,
+ "surah_slug": "al-fil",
+ "surah_name_en": "Al-Fil",
+ "surah_name_ar": "الفيل",
+ "surah_meaning_en": "The Elephant",
+ "ayah_count": 5,
+ "revelation_type": "Meccan",
+ "juz_start": 30,
+ "juz_end": 30
+}

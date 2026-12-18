@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 56,
+ "source_file": "056.Al-Waqia.mp3",
+ "is_dua": false,
+ "duration_seconds": 937.203,
+ "original": {
+  "bytes": 14999346,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "aade1298661178f215a867453a81cbc7ed8d7444d9102facd354a5afd484499e"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/056.mp3",
+   "bytes": 5623488,
+   "sha256": "53e4124e1154dadd49d59438a893e1e1165228b5bd9a72c46b09d66e7a7342b0",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/056.mp3",
+   "bytes": 3749184,
+   "sha256": "ad1b27b8cda08d57610c8dd1b4cd98c3b28c8fcc34cea372aeadbe31ccb2323e",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 56,
+ "surah_slug": "al-waqiah",
+ "surah_name_en": "Al-Waqi'ah",
+ "surah_name_ar": "الواقعة",
+ "surah_meaning_en": "The Inevitable",
+ "ayah_count": 96,
+ "revelation_type": "Meccan",
+ "juz_start": 27,
+ "juz_end": 27
+}

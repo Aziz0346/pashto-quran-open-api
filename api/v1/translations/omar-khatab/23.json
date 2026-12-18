@@ -1,0 +1,42 @@
+{
+ "translation": "omar-khatab",
+ "attribution": "Arabic recitation by Qari Barkatullah Salim; Pashto translation by Omar Khatab; source: kabirstori.com",
+ "number": 23,
+ "source_file": "023.Al-Mumenoon.mp3",
+ "is_dua": false,
+ "duration_seconds": 2247.819,
+ "original": {
+  "bytes": 35969194,
+  "bitrate_kbps": 128,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "sha256": "adbdc112c02a07fb432144a5554b2329cb633422b662c01bdaf3be5f02063eff"
+ },
+ "audio": {
+  "48k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/48k/023.mp3",
+   "bytes": 13487184,
+   "sha256": "83f941937825a0596b79140b3a0431bda503e74374deb9c4dba6977a49c62ff4",
+   "bitrate_kbps": 48,
+   "sample_rate_hz": 24000,
+   "channels": 1
+  },
+  "32k": {
+   "url": "https://api.pushtodictionary.com/audio/omar-khatab/32k/023.mp3",
+   "bytes": 8991648,
+   "sha256": "14cdc12396f58d6f2f8fc920c513e788a4a88173d78ca0de91b81a5e5f97641c",
+   "bitrate_kbps": 32,
+   "sample_rate_hz": 16000,
+   "channels": 1
+  }
+ },
+ "surah_number": 23,
+ "surah_slug": "al-muminun",
+ "surah_name_en": "Al-Mu'minun",
+ "surah_name_ar": "المؤمنون",
+ "surah_meaning_en": "The Believers",
+ "ayah_count": 118,
+ "revelation_type": "Meccan",
+ "juz_start": 18,
+ "juz_end": 18
+}
