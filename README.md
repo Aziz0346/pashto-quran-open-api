@@ -1,6 +1,8 @@
 # Pashto Quran Open API
 
-Free, open-source, ayah-by-ayah Pashto Quran translation API.
+Free, open-source Pashto Quran translation API with two Pashto voices:
+ayah-by-ayah audio, plus Omar Khatab's surah-level translation with
+Qari Barkatullah Salim's Arabic recitation.
 No API key, no account — use it in any app, commercial or
 non-commercial, with attribution to
 [Pushto Dictionary](https://pushtodictionary.com).
