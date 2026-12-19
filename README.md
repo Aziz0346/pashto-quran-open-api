@@ -51,7 +51,8 @@ new Audio(surah.ayahs[0].audio.url).play();
 - [Player guide](docs/PLAYER.md) — start at any ayah, combine with a qari
 - [Offline downloads](docs/OFFLINE.md) — per-surah packs, Android flow
 - [Highlighting sync](docs/HIGHLIGHTING.md) — ayah highlighting with Media3
-- [Android example](examples/android-player.kt)
+- [Android example](examples/android-player.kt) — ayah-by-ayah voice
+- [Android Omar Khatab example](examples/android-omar-khatab.kt) — surah-level voice, 48k/32k quality, resume, offline verify
 
 ## Self-hosting
 
